@@ -20,7 +20,7 @@
 
 - **给 AI 项目做预算** · 用[四类成本对三类收益](07_value/7.3_cost_benefit.md)列出一个项目的成本与收益，再用[试点、扩展与规模化的预算量级](07_value/7.4_budget.md)检查预算是否合理。
 - **启动第一个试点** · 按[起步五步法](09_landing/9.4_five_steps.md)选择一个场景、定下基线和验收指标，并用[止损的纪律](09_landing/9.6_exit_discipline.md)设定退出条件。
-- **学习或教授 MBA / EMBA 课程** · 按[12 周与 16 周课程地图](13_appendix/teaching_guide.md)安排阅读与研讨，选一道[分章讨论题](13_appendix/discussion.md)或一则[量化案例练习](13_appendix/quantitative_cases.md)作为课堂任务。
+- **学习或教授 MBA / EMBA 课程** · 按[12 周与 16 周课程地图](13_appendix/teaching_guide.md)安排阅读与研讨，选一道[分章讨论题](13_appendix/discussion.md)或一则[量化案例练习](13_appendix/quantitative_cases.md)作为课堂任务。试教可从 TCO-01 入手，让学生先算客服智能体三年总成本，再用[教师答案与评分要点](13_appendix/quantitative_case_answers.md#tco-01)核对成本口径和遗漏的风险。
 
 <details>
 
