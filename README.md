@@ -6,6 +6,8 @@
 
 [全书目录（GitHub）](https://github.com/yeasy/ai_for_business_school/blob/main/SUMMARY.md) · [正式 PDF（发布页）](https://github.com/yeasy/ai_for_business_school/releases/latest)
 
+<img src="cover.png" width="210" alt="《商学院 AI 必修课》封面">
+
 ## 关于本书
 
 > 能回答的只是助手，能交付的才是员工。AI 不会淘汰企业，但善用 AI 的对手会。
