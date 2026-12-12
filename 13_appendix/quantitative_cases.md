@@ -1,6 +1,6 @@
 ## 量化案例练习：把 AI 项目算成可复核的账
 
-以下四题对应第七章的成本、收益与预算判断。金额均为人民币，现金流发生在年末；除题面明确列出的项目外，不自行补入税、通胀或残值。先写公式，再代入数字，并说明至少一项会改变结论的假设。机器可读输入见 [`data/quantitative_cases.json`](data/quantitative_cases.json)，教师用答案见[量化案例答案](quantitative_case_answers.md)。
+以下四题对应第七章的成本、收益与预算判断。金额均为人民币，现金流发生在年末；除题面明确列出的项目外，不自行补入税、通胀或残值。先写公式，再代入数字，并说明至少一项会改变结论的假设。机器可读输入见 [`quantitative_cases.json`](https://github.com/yeasy/ai_for_business_school/blob/main/13_appendix/data/quantitative_cases.json)，教师用答案见[量化案例答案](quantitative_case_answers.md)。
 
 ### TCO-01：客服智能体三年总拥有成本
 
