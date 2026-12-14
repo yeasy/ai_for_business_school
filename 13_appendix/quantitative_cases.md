@@ -1,6 +1,6 @@
 ## 量化案例练习：把 AI 项目算成可复核的账
 
-以下四题对应第七章的成本、收益与预算判断。金额均为人民币，现金流发生在年末；除题面明确列出的项目外，不自行补入税、通胀或残值。先写公式，再代入数字，并说明至少一项会改变结论的假设。机器可读输入见 [`quantitative_cases.json`](https://github.com/yeasy/ai_for_business_school/blob/main/13_appendix/data/quantitative_cases.json)，教师用答案见[量化案例答案](quantitative_case_answers.md)。
+以下四题对应第七章的成本、收益与预算判断。金额均为人民币。除题面明确列出的项目外，不自行补入税、通胀或残值。先写公式，再代入数字，并说明至少一项会改变结论的假设。机器可读输入见 [`quantitative_cases.json`](https://github.com/yeasy/ai_for_business_school/blob/main/13_appendix/data/quantitative_cases.json)，教师用答案见[量化案例答案](quantitative_case_answers.md)。
 
 ### TCO-01：客服智能体三年总拥有成本
 
@@ -12,7 +12,7 @@
 
 ### BE-01：单据审核项目回本月
 
-项目初始投入 80 万元；每月可核验收益 18 万元，每月运营成本 6 万元。忽略折现且假设每月净收益稳定，计算累计净现金流首次不为负的月份。再说明若收益爬坡，答案会向哪个方向变化。
+项目初始投入 80 万元；每月末收到 18 万元收益，支付 6 万元运营成本。忽略折现且假设每月净收益稳定，计算累计净现金流首次不为负的月份。若月收益从较低水平逐步升至 18 万元，运营成本不变，什么情况下回本月会推迟？
 
 ### EL-01：风险成本年度期望损失
 
