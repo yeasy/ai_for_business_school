@@ -4,7 +4,7 @@ A guide to selecting AI projects, measuring returns, and scaling up successful p
 
 **[Read online](https://baohua.ai/books/ai_for_business_school/en/)** · [Chinese edition](https://baohua.ai/books/ai_for_business_school/) · [GitBook (Chinese)](https://yeasy.gitbook.io/ai_for_business_school/di-yi-bu-fen-ren-zhi-pian-kan-dong-zhi-neng-ti-lang-chao/01_essence)
 
-[Contents on GitHub](https://github.com/yeasy/ai_for_business_school/blob/main/en/SUMMARY.md) · [PDF releases (Chinese)](https://github.com/yeasy/ai_for_business_school/releases/latest)
+[Contents on GitHub](https://github.com/yeasy/ai_for_business_school/blob/main/en/SUMMARY.md) · [Download PDF](https://github.com/yeasy/ai_for_business_school/releases/download/preview-pdf/ai-for-business-school-en.pdf)
 
 <img src="cover.png" width="210" alt="Cover of AI for Business School">
 
