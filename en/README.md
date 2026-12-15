@@ -6,7 +6,7 @@ A guide to selecting AI projects, measuring returns, and scaling up successful p
 
 [Contents on GitHub](https://github.com/yeasy/ai_for_business_school/blob/main/en/SUMMARY.md) · [PDF releases (Chinese)](https://github.com/yeasy/ai_for_business_school/releases/latest)
 
-<img src="../cover.png" width="210" alt="Cover of AI for Business School">
+<img src="cover.png" width="210" alt="Cover of AI for Business School">
 
 ## About This Book
 
