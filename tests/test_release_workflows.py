@@ -76,6 +76,7 @@ UPLOAD_RELEASE_COMMAND = [
     "upload",
     "preview-pdf",
     "dist/ai-for-business-school.pdf",
+    "dist/ai-for-business-school-en.pdf",
     "dist/ai-for-business-school.html",
     "dist/SHA256SUMS",
     "--clobber",
@@ -127,7 +128,7 @@ create_release = [
     "--latest=false", "--verify-tag",
 ]
 upload_release = [
-    "release", "upload", "preview-pdf", "dist/ai-for-business-school.pdf",
+    "release", "upload", "preview-pdf", "dist/ai-for-business-school.pdf", "dist/ai-for-business-school-en.pdf",
     "dist/ai-for-business-school.html", "dist/SHA256SUMS", "--clobber",
 ]
 
