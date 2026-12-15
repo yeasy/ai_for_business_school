@@ -1,0 +1,9 @@
+# Chapter 1 The Business Fundamentals of AI
+
+AI changes almost weekly. Managers need a way to judge what matters beyond the next release. What has changed in the work machines can do? How would an economist classify a large language model? Which tasks can a company safely delegate? Where are managers most likely to misjudge the opportunity?
+
+Section 1.1 traces three advances in AI, from recognizing patterns to generating content and carrying out assignments. The third can change both the cost of work and the way a company organizes it. Section 1.2 compares language models with other general-purpose technologies, including the steam engine and electricity. The slow productivity gains from electrification help explain the 95% finding on AI pilots discussed in Chapter 9.
+
+Section 1.3 asks whether a business can specify a process and verify the result. Section 2.4 turns these questions into practical tests. Chapter 4 describes how models work and Section 4.3 explains why they make mistakes. Section 7.5 assesses whether a project makes economic sense. Chapters 8 and 9 cover the evidence and methods for implementation.
+
+Section 1.4 examines five common misconceptions and three signs that an AI project is delivering results. It introduces a central argument of this book. As more companies gain access to the same models, industry expertise and proprietary data become increasingly valuable.

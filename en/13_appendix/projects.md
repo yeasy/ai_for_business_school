@@ -1,0 +1,75 @@
+## Open-Source Projects and Platforms
+
+This list provides a quick reference to the open-source projects, commercial platforms, and standard protocols discussed in the book. **The agent ecosystem changes rapidly. This list reflects the state of the field as of mid-2026. Star counts, version numbers, product lines, and even the projects themselves may change within six months. Check each project's official site for current information before making a decision.** All links come from the main text. Where the text provides no official link, look up the project and verify the details independently.
+
+### Open-Source Frameworks and Development Tools
+
+For details, see [Section 6.1, A Map of Open-Source Frameworks](../06_ecosystem/6.1_opensource.md), and [Section 5.3, RAG](../05_agent_tech/5.3_rag.md). Open-source frameworks provide scaffolding for common engineering tasks such as tool calling, state management, and multi-agent collaboration. Choosing a framework often determines the skills you'll need to hire for, the ecosystem you'll depend on, and the cost of ongoing maintenance.
+
+| Name | Type | Overview | Best suited for | Links |
+|---|---|---|---|---|
+| LangChain / LangGraph | Open-source framework | The most widely adopted pairing among enterprises. LangChain provides general-purpose components for language model applications. LangGraph focuses on agent orchestration and excels at persistent state management and human-in-the-loop workflows. | Teams with dedicated developers preparing for production deployment | [GitHub](https://github.com/langchain-ai/langgraph)｜[Website](https://www.langchain.com) |
+| CrewAI | Open-source framework | A multi-agent collaboration framework that organizes agents into teams by role. The approach is intuitive for managers and easy to learn. | Quickly testing how to divide work among multiple roles | [GitHub](https://github.com/crewAIInc/crewAI)｜[Website](https://www.crewai.com) |
+| Microsoft Agent Framework | Open-source framework | Microsoft's agent framework combines AutoGen and Semantic Kernel. Version 1.0 was released in April 2026. | Enterprises using .NET / Azure | [GitHub](https://github.com/microsoft/agent-framework)｜[Documentation](https://learn.microsoft.com/en-us/agent-framework/overview/) |
+| OpenAI Agents SDK | Open-source framework | A lightweight agent framework with built-in handoffs, guardrails, and tracing. It integrates most smoothly with OpenAI models and tools. | Teams already committed to OpenAI models | [GitHub](https://github.com/openai/openai-agents-python)｜[Documentation](https://openai.github.io/openai-agents-python/) |
+| Dify | Open-source framework (low-code) | An open-source visual low-code platform developed in China. It provides a drag-and-drop canvas for model integration, RAG, and workflows. It has over 150,000 GitHub stars. | Business teams building prototypes and lightweight applications | [GitHub](https://github.com/langgenius/dify)｜[Website](https://dify.ai) |
+| Coze Studio | Open-source framework (low-code) | The core engine of ByteDance's Coze platform, released under the Apache 2.0 license in July 2025. | No-code development and access to a plugin ecosystem (for the commercial offering, see Coze in the next table) | [GitHub](https://github.com/coze-dev/coze-studio) |
+| LlamaIndex | Open-source framework | Focuses on data ingestion and retrieval. | Data engineering for RAG | [GitHub](https://github.com/run-llama/llama_index) |
+| Google ADK | Open-source framework | Google's agent development kit, closely integrated with Google's model ecosystem. | Teams working in the Google Cloud ecosystem | [GitHub](https://github.com/google/adk-python) |
+| Claude Agent SDK | Open-source framework | Anthropic's agent development kit, closely integrated with the Claude model ecosystem. | Teams using Anthropic models | [GitHub](https://github.com/anthropics/claude-agent-sdk-python) |
+| GraphRAG | Open-source framework (retrieval) | Released as open source by Microsoft in 2024. It extracts knowledge graphs from documents to answer questions about relationships across documents and provide overviews of an entire collection. | Applications involving complex relationships among facts. Build and maintenance costs are substantially higher. | [Documentation](https://microsoft.github.io/graphrag/) |
+
+### Commercial Agent Platforms
+
+For details, see [Section 6.2, The Commercial Platform Landscape](../06_ecosystem/6.2_platforms.md). **Let your existing technology stack guide your choice.** Ask “Where is my data, and where do my employees work?” before asking “Which platform gives the best demo?” Before the pilot, clarify how each vendor measures usage for billing and how pricing tiers change as usage grows.
+
+| Name | Type | Overview | Best suited for | Links |
+|---|---|---|---|---|
+| Salesforce Agentforce | Commercial platform | Agents built directly into the CRM, with native access to customer data and sales and service workflows. | Enterprises that store customer data in Salesforce, particularly those automating sales and customer service workflows | [Website](https://www.salesforce.com/agentforce/) |
+| Microsoft Copilot Studio | Commercial platform | Low-code agent development in the M365 ecosystem, with direct deployment to Teams and Outlook. Professional developers use Azure AI Foundry. | Enterprises using Microsoft productivity software, particularly for employee assistants and workplace collaboration | [Website](https://www.microsoft.com/en-us/microsoft-365-copilot/microsoft-copilot-studio) |
+| Google Gemini Enterprise | Commercial platform | Combines a single point of access with agent orchestration. In April 2026, Vertex AI evolved into Gemini Enterprise Agent Platform. Together, the two products form a unified enterprise agent platform. Google strongly promotes the A2A protocol. | Google Cloud / Workspace users and cross-system orchestration | [Website](https://cloud.google.com/gemini-enterprise) |
+| AWS Bedrock AgentCore | Commercial platform | An infrastructure-neutral managed runtime that lets you bring your own framework, model, and protocol. It includes security, memory, and observability features. | Organizations with substantial in-house technical expertise that use multiple clouds and models | [Website](https://aws.amazon.com/bedrock/agentcore/) |
+| Alibaba Cloud Model Studio (Bailian) | Commercial platform | An integrated platform for model services and agent development built on the Qwen model family, with broad enterprise integration capabilities. | Enterprise application development in China | [Website](https://www.aliyun.com/product/bailian) |
+| ByteDance Coze | Commercial platform | Known for no-code development and its plugin ecosystem. ByteDance has open-sourced the core engine and offers both a commercial platform and an open-source project. | Lightweight applications and distribution to customers | [Website](https://www.coze.cn) |
+| Baidu Qianfan | Commercial platform | A platform built on the ERNIE model family that covers the entire process from model development to application development. | Enterprise application development in China | [Website](https://cloud.baidu.com/product-s/qianfan_home) |
+| Tencent Yuanqi | Commercial platform | Supports lightweight agent development and distribution through WeChat. Tencent Cloud Agent Development Platform serves enterprise use cases. (The product lineup has changed several times. Check the official site for current information.) | Lightweight applications and reaching users through WeChat | [Website](https://yuanqi.tencent.com) |
+| SAP Joule / ServiceNow AI Agents and others | Commercial platform (embedded in SaaS) | Agent capabilities built directly into SaaS products. Chinese vendors such as Yonyou and Kingdee are also adding agents to their ERP and financial software through version upgrades. | Before buying a standalone AI product, review your current software vendors' agent roadmaps to avoid paying twice for the same capabilities. | — (see individual product pages) |
+
+### Protocols and Standards
+
+For details, see [Section 5.5, MCP and A2A](../05_agent_tech/5.5_mcp_a2a.md), and [Section 5.6, Security Boundaries](../05_agent_tech/5.6_security.md). Add one question to your selection checklist. Does the platform support MCP (and A2A) natively? Factor higher switching costs into your assessment of platforms that lack support for open protocols.
+
+| Name | Type | Overview | Best suited for | Links |
+|---|---|---|---|---|
+| MCP (Model Context Protocol) | Protocol standard | A standard interface for connecting agents to tools and data sources (“USB-C for AI applications”). Anthropic open-sourced it in November 2024 and donated it to the Linux Foundation's Agentic AI Foundation in December 2025. By mid-2026, it had become the de facto industry standard. | Vertical integration, connecting agents to enterprise systems and data | [Launch announcement](https://www.anthropic.com/news/model-context-protocol)｜[Donation announcement](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation) |
+| A2A (Agent2Agent) | Protocol standard | A collaboration protocol that lets agents discover one another, delegate tasks, and track progress. Google released it in April 2025 and donated it to the Linux Foundation that June. More than 150 organizations have joined the effort. The specification reached v1.0 in March 2026 and v1.0.1 in May 2026. Real-world examples of collaboration across companies remain less common than with MCP. | Horizontal collaboration among agents from different vendors and frameworks | [Launch announcement](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/)｜[Foundation announcement](https://www.linuxfoundation.org/press/linux-foundation-launches-the-agent2agent-protocol-project-to-enable-secure-intelligent-communication-between-ai-agents)｜[First-year progress report](https://www.linuxfoundation.org/press/a2a-protocol-surpasses-150-organizations-lands-in-major-cloud-platforms-and-sees-enterprise-production-use-in-first-year) |
+| OWASP Top 10 for LLM Applications | Security standard | An authoritative list of security risks for LLM applications. Prompt injection ranked first (LLM01) in two consecutive editions. | A checklist for agent security reviews | [Official page](https://genai.owasp.org/llm-top-10/) |
+
+Keep one trade-off in mind. Every third-party MCP server you connect adds a supply chain dependency. Security teams publicly demonstrated “tool poisoning” attacks in 2025 (see [5.6](../05_agent_tech/5.6_security.md)). Review each server before connecting it and monitor updates afterward.
+
+### Evaluation and Operations Tools
+
+For details, see [Section 6.5, Evaluation and Operations](../06_ecosystem/6.5_evaluation.md). Agent quality assurance is a continuous process that spans the entire agent lifecycle (AgentOps). A gold-standard evaluation set is a corporate asset. It also gives the enterprise a concrete basis for retaining control over evaluation when negotiating acceptance criteria.
+
+| Name | Type | Overview | Best suited for | Links |
+|---|---|---|---|---|
+| LangSmith | Evaluation tool (commercial) | LangChain's commercial debugging and evaluation platform, built around execution tracing. | Agent debugging, evaluation, and tracing | [Website](https://www.langchain.com) |
+| Langfuse | Evaluation tool | A tracing tool discussed alongside LangSmith. It records every reasoning step and the full sequence of tool calls. | Pinpointing problems and preserving audit evidence | — |
+
+The main text cites two official guides to building an evaluation system. Anthropic's [Demystifying evals for AI agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) recommends starting with 20–50 tasks drawn from actual failures. OpenAI's [Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices) recommends first calibrating LLM judges against human annotations.
+
+### Open-Weight Models
+
+For details, see [Section 4.4, Business Considerations in Model Selection](../04_llm/4.4_model_choice.md), [Section 5.1, Chain of Thought and Reasoning Models](../05_agent_tech/5.1_cot.md), and [Section 6.4, Deployment and Data Security](../06_ecosystem/6.4_deployment.md). The most striking feature of the 2026 landscape is that Chinese vendors supply most of the leading open-weight models. Private deployment, once a compromise on capability, is now a routine option that can meet application needs. Vendors use different benchmarking methods, so base your decision on tests with your own tasks.
+
+| Name | Type | Overview | Best suited for | Links |
+|---|---|---|---|---|
+| DeepSeek V3 / R1 | Open weights | DeepSeek released the weights and training methods under the MIT license. The R1 paper passed peer review at *Nature* and appeared on the cover. The work substantially lowered industry estimates of training costs. | Private deployment and low-cost inference | [R1 paper](https://arxiv.org/abs/2501.12948)｜[*Nature* paper](https://www.nature.com/articles/s41586-025-09422-z) |
+| Qwen | Open weights | A full family of models ranging from small to large, licensed under Apache 2.0. By Hugging Face's count, it is among the open-source model families with the most derivatives worldwide. | Private deployment and combining models of different sizes to suit individual tasks | — |
+| Zhipu GLM, Moonshot AI Kimi | Open weights | Chinese model families whose developers continue to release the weights of flagship models. | Alternatives for private deployment | — |
+| Meta Llama | Open weights | A prominent open-weight model family outside China. As the main text notes, the pace and visibility of new releases have declined considerably since 2025. | Applications requiring compatibility with model ecosystems outside China | — |
+| OpenAI gpt-oss | Open weights | OpenAI returned to open-weight models with this series in August 2025. | An alternative for open-source deployment | — |
+
+### Three Things to Keep in Mind When Using This List
+
+First, choosing a framework commits you to a talent pool and an ecosystem. Microsoft's stack requires .NET/Azure expertise. Choosing LangGraph puts you in competition for Python engineers. The tools your technical team finds easiest to use carry implicit recruiting and retention costs. Second, low-code tools and code-based frameworks can work together. A common approach is for a business team to validate the value of a use case with a tool such as Dify. Once the approach works, engineers rebuild it with a framework such as LangGraph to create a production system they can monitor and roll back. Third, a prominent project can become part of a new framework in as little as two and a half years, as AutoGen did. The layered framework for analysis and the criteria for making decisions will outlast any individual project name. When choosing a technology, revisit the method in [Chapter 6](../06_ecosystem/README.md) and check the latest official documentation.

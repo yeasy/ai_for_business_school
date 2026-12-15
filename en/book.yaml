@@ -1,0 +1,14 @@
+book:
+  title: "AI for Business School"
+  author: "Baohua Yang"
+  language: "en-US"
+  description: "A guide to selecting AI projects, measuring returns, and scaling up successful pilots."
+
+style:
+  theme: "elegant"
+  page_size: "A4"
+
+output:
+  toc: true
+  toc_chapter_numbers: false
+  cover: true
