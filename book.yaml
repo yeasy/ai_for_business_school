@@ -7,8 +7,6 @@ book:
   author: "杨保华"
   version: "1.2.1"
   language: "zh-CN"
-  cover:
-    background: "#0f2942"
 
 # No chapters section required. Chapters are loaded from SUMMARY.md
 
