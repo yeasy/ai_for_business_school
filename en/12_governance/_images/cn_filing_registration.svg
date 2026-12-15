@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="492" viewBox="0 0 920 492" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Generative AI filings and registrations in China</title>
+  <desc>Filings Generative AI services 796, Registrations Applications and features 481</desc>
+  <rect x="0" y="0" width="920" height="492" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
+  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">Generative AI filings and registrations in China</text>
+  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M116 354L889 354" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="100" y="361" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">0</text>
+  <path d="M116 298.25L889 298.25" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="100" y="305.25" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">200</text>
+  <path d="M116 242.5L889 242.5" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="100" y="249.5" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">400</text>
+  <path d="M116 186.75L889 186.75" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="100" y="193.75" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">600</text>
+  <path d="M116 131L889 131" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="100" y="138" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">800</text>
+  <rect x="185" y="132.12" width="250" height="221.88" fill="#122f4b" rx="0" stroke="#122f4b" stroke-width="2"/>
+  <text x="310" y="120.12" font-size="28" font-weight="700" fill="#122f4b" text-anchor="middle">796</text>
+  <text x="310" y="389" font-size="23" font-weight="500" fill="#122f4b" text-anchor="middle">Filings</text>
+  <text x="310" y="419" font-size="23" font-weight="500" fill="#122f4b" text-anchor="middle">Generative AI services</text>
+  <rect x="572" y="219.92" width="250" height="134.08" fill="#eaf1f8" rx="0" stroke="#285785" stroke-width="2"/>
+  <text x="697" y="207.92" font-size="28" font-weight="700" fill="#122f4b" text-anchor="middle">481</text>
+  <text x="697" y="389" font-size="23" font-weight="500" fill="#122f4b" text-anchor="middle">Registrations</text>
+  <text x="697" y="419" font-size="23" font-weight="500" fill="#122f4b" text-anchor="middle">Applications and features</text>
+  <path d="M30 449L890 449" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="30" y="474" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">Source: Cyberspace Administration of China. Cumulative totals through February 2026.</text>
+</svg>

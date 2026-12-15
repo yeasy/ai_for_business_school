@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="495" viewBox="0 0 920 495" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>How investment affects measured productivity</title>
+  <rect x="0" y="0" width="920" height="495" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
+  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">How investment affects measured productivity</text>
+  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M92 387L870.4 387" stroke="#425c73" stroke-width="2" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(880 387) rotate(0)" d="M0 0L-12 -7.2V7.2Z" fill="#425c73"/>
+  <path d="M92 387L92 95.6" stroke="#425c73" stroke-width="2" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(92 86) rotate(-90)" d="M0 0L-12 -7.2V7.2Z" fill="#425c73"/>
+  <text x="36" y="240" font-size="22" font-weight="500" fill="#425c73" text-anchor="middle" transform="rotate(-90 36 240)">Productivity gains</text>
+  <path d="M92 268L880 268" stroke="#425c73" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="7 5"/>
+  <text x="77" y="276" font-size="21" font-weight="400" fill="#425c73" text-anchor="end">0</text>
+  <path d="M110 277 C195 290 234 368 326 364 C442 358 592 291 860 90" stroke="#122f4b" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <circle cx="326" cy="364" r="7" fill="#ba4d28" stroke="none" stroke-width="2"/>
+  <text x="121" y="132" font-size="24" font-weight="700" fill="#ba4d28" text-anchor="start">Initial investment</text>
+  <text x="121" y="167" font-size="21" font-weight="400" fill="#243e56" text-anchor="start">Costs appear before the gains.</text>
+  <text x="121" y="193" font-size="21" font-weight="400" fill="#243e56" text-anchor="start">Many pilots look unsuccessful</text>
+  <text x="121" y="219" font-size="21" font-weight="400" fill="#243e56" text-anchor="start">at this stage.</text>
+  <path d="M278 231L326 350" stroke="#ba4d28" stroke-width="1.8" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="474" y="123" font-size="24" font-weight="700" fill="#087b74" text-anchor="start">Productivity rises</text>
+  <text x="474" y="156" font-size="21" font-weight="400" fill="#243e56" text-anchor="start">New processes, better data</text>
+  <text x="474" y="182" font-size="21" font-weight="400" fill="#243e56" text-anchor="start">and skills begin to pay off.</text>
+  <path d="M655 193L700 198" stroke="#087b74" stroke-width="1.8" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="495" y="420" font-size="22" font-weight="500" fill="#122f4b" text-anchor="middle">Time</text>
+  <path d="M30 452L890 452" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="30" y="477" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">Illustration based on the productivity J-curve in Brynjolfsson, Rock and Syverson (2021).</text>
+</svg>

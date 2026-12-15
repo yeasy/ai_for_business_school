@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="487" viewBox="0 0 920 487" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>AI adoption among industrial firms in China</title>
+  <desc>2024 9.6%, 2025 47.5%</desc>
+  <rect x="0" y="0" width="920" height="487" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
+  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">AI adoption among industrial firms in China</text>
+  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M116 354L889 354" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="100" y="361" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">0%</text>
+  <path d="M116 309.4L889 309.4" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="100" y="316.4" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">10%</text>
+  <path d="M116 264.8L889 264.8" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="100" y="271.8" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">20%</text>
+  <path d="M116 220.2L889 220.2" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="100" y="227.2" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">30%</text>
+  <path d="M116 175.6L889 175.6" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="100" y="182.6" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">40%</text>
+  <path d="M116 131L889 131" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="100" y="138" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">50%</text>
+  <rect x="185" y="311.18" width="250" height="42.82" fill="#eaf1f8" rx="0" stroke="#285785" stroke-width="2"/>
+  <text x="310" y="299.18" font-size="28" font-weight="700" fill="#122f4b" text-anchor="middle">9.6%</text>
+  <text x="310" y="389" font-size="23" font-weight="500" fill="#122f4b" text-anchor="middle">2024</text>
+  <rect x="572" y="142.15" width="250" height="211.85" fill="#122f4b" rx="0" stroke="#122f4b" stroke-width="2"/>
+  <text x="697" y="130.15" font-size="28" font-weight="700" fill="#122f4b" text-anchor="middle">47.5%</text>
+  <text x="697" y="389" font-size="23" font-weight="500" fill="#122f4b" text-anchor="middle">2025</text>
+  <path d="M30 419L890 419" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="30" y="444" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">Source: IDC, first half of 2025. The survey counted firms using or testing foundation models</text>
+  <text x="30" y="469" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">and agents in at least one operation, including small pilots.</text>
+</svg>

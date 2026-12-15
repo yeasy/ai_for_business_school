@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="593" viewBox="0 0 920 593" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>AI budgets by stage of deployment</title>
+  <rect x="0" y="0" width="920" height="593" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
+  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">AI budgets by stage of deployment</text>
+  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="33" y="100" font-size="22" font-weight="400" fill="#425c73" text-anchor="start">Indicative spending in yuan (log scale)</text>
+  <path d="M141 418L887 418" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="127" y="425" font-size="19" font-weight="400" fill="#425c73" text-anchor="end">10,000</text>
+  <path d="M141 348L887 348" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="127" y="355" font-size="19" font-weight="400" fill="#425c73" text-anchor="end">100,000</text>
+  <path d="M141 278L887 278" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="127" y="285" font-size="19" font-weight="400" fill="#425c73" text-anchor="end">1 million</text>
+  <path d="M141 208L887 208" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="127" y="215" font-size="19" font-weight="400" fill="#425c73" text-anchor="end">10 million</text>
+  <path d="M141 138L887 138" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="127" y="145" font-size="19" font-weight="400" fill="#425c73" text-anchor="end">100 million</text>
+  <rect x="175" y="299.07" width="170" height="118.93" fill="#eaf1f8" rx="0" stroke="#285785" stroke-width="2"/>
+  <text x="260" y="456" font-size="24" font-weight="700" fill="#122f4b" text-anchor="middle">Pilot</text>
+  <text x="260" y="488" font-size="21" font-weight="400" fill="#425c73" text-anchor="middle">2–6 weeks</text>
+  <rect x="426" y="229.07" width="170" height="70" fill="#087b74" rx="0" stroke="#087b74" stroke-width="2"/>
+  <text x="511" y="456" font-size="24" font-weight="700" fill="#122f4b" text-anchor="middle">Expansion</text>
+  <text x="511" y="488" font-size="21" font-weight="400" fill="#425c73" text-anchor="middle">Project budget</text>
+  <rect x="677" y="159.07" width="170" height="70" fill="#122f4b" rx="0" stroke="#122f4b" stroke-width="2"/>
+  <text x="762" y="456" font-size="24" font-weight="700" fill="#122f4b" text-anchor="middle">At scale</text>
+  <text x="762" y="488" font-size="21" font-weight="400" fill="#425c73" text-anchor="middle">Annual budget</text>
+  <path d="M30 525L890 525" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="30" y="550" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">Planning ranges for midsize and large companies in China, 2026. See Section 7.4.</text>
+  <text x="30" y="575" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">Moving from prototype to production often takes more than eight months.</text>
+</svg>

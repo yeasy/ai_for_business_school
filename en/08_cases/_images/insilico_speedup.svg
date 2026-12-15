@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="379" viewBox="0 0 920 379" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Preclinical drug discovery for IPF</title>
+  <desc>Insilico Medicine 18 months, Conventional 60 months.</desc>
+  <rect x="0" y="0" width="920" height="379" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
+  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">Preclinical drug discovery for IPF</text>
+  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M140 154L140 222" stroke="#ccd8e3" stroke-width="1.4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="140" y="252" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">18 months</text>
+  <path d="M322.86 154L322.86 222" stroke="#ccd8e3" stroke-width="1.4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="322.86" y="252" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">30 months</text>
+  <path d="M475.24 154L475.24 222" stroke="#ccd8e3" stroke-width="1.4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="475.24" y="252" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">40 months</text>
+  <path d="M627.62 154L627.62 222" stroke="#ccd8e3" stroke-width="1.4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="627.62" y="252" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">50 months</text>
+  <path d="M780 154L780 222" stroke="#ccd8e3" stroke-width="1.4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="780" y="252" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">60 months</text>
+  <path d="M140 190L780 190" stroke="#ccd8e3" stroke-width="6" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="140" y="110" font-size="23" font-weight="700" fill="#122f4b" text-anchor="middle">Insilico Medicine</text>
+  <text x="140" y="148" font-size="30" font-weight="700" fill="#087b74" text-anchor="middle">18 months</text>
+  <circle cx="140" cy="190" r="12" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+  <text x="780" y="110" font-size="23" font-weight="700" fill="#122f4b" text-anchor="middle">Conventional</text>
+  <text x="780" y="148" font-size="30" font-weight="700" fill="#285785" text-anchor="middle">60 months</text>
+  <circle cx="780" cy="190" r="12" fill="#285785" stroke="#ffffff" stroke-width="2"/>
+  <path d="M30 286L890 286" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="30" y="311" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">Sources: Insilico Medicine prospectus and industry estimates. AI-assisted discovery cost</text>
+  <text x="30" y="336" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">under $2.7 million. The 60-month benchmark is a lower bound. Both estimates exclude</text>
+  <text x="30" y="361" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">clinical trials and regulatory review.</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="445" viewBox="0 0 920 445" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Estimated cost of two tasks in US dollars</title>
+  <rect x="0" y="0" width="920" height="445" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
+  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">Estimated cost of two tasks in US dollars</text>
+  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <rect x="33" y="91" width="18" height="18" fill="#087b74" rx="4" stroke="none" stroke-width="1.5"/>
+  <text x="63" y="108" font-size="21" font-weight="400" fill="#122f4b" text-anchor="start">Agent tokens</text>
+  <rect x="291" y="91" width="18" height="18" fill="#285785" rx="4" stroke="none" stroke-width="1.5"/>
+  <text x="321" y="108" font-size="21" font-weight="400" fill="#122f4b" text-anchor="start">Human labor</text>
+  <path d="M320 140L320 319" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="320" y="349" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">$0</text>
+  <path d="M419 140L419 319" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="419" y="349" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">$200</text>
+  <path d="M518 140L518 319" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="518" y="349" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">$400</text>
+  <path d="M617 140L617 319" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="617" y="349" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">$600</text>
+  <path d="M716 140L716 319" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="716" y="349" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">$800</text>
+  <path d="M815 140L815 319" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="815" y="349" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">$1,000</text>
+  <text x="32" y="196" font-size="23" font-weight="500" fill="#122f4b" text-anchor="start">Research report</text>
+  <path d="M330.39 188L815 188" stroke="#ccd8e3" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <circle cx="330.39" cy="188" r="10" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+  <text x="330.39" y="170" font-size="22" font-weight="700" fill="#087b74" text-anchor="middle">$21</text>
+  <circle cx="815" cy="188" r="10" fill="#285785" stroke="#ffffff" stroke-width="2"/>
+  <text x="815" y="170" font-size="22" font-weight="700" fill="#285785" text-anchor="middle">$1,000</text>
+  <text x="32" y="285" font-size="23" font-weight="500" fill="#122f4b" text-anchor="start">Financial report</text>
+  <text x="32" y="315" font-size="23" font-weight="500" fill="#122f4b" text-anchor="start">summary</text>
+  <path d="M321.39 292L419 292" stroke="#ccd8e3" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <circle cx="321.39" cy="292" r="10" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+  <text x="321.39" y="274" font-size="22" font-weight="700" fill="#087b74" text-anchor="middle">$2.80</text>
+  <circle cx="419" cy="292" r="10" fill="#285785" stroke="#ffffff" stroke-width="2"/>
+  <text x="419" y="274" font-size="22" font-weight="700" fill="#285785" text-anchor="middle">$200</text>
+  <path d="M30 377L890 377" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="30" y="402" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">Labor assumes $50 an hour. Agent costs cover tokens only, excluding review, accountability</text>
+  <text x="30" y="427" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">and the cost of redoing failed work. The estimates indicate orders of magnitude.</text>
+</svg>

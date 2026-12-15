@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="487" viewBox="0 0 920 487" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Token use within a single model tier</title>
+  <desc>Standard conversation 1×, Multi-agent research 15×</desc>
+  <rect x="0" y="0" width="920" height="487" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
+  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">Token use within a single model tier</text>
+  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M116 354L889 354" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="100" y="361" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">0×</text>
+  <path d="M116 298.25L889 298.25" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="100" y="305.25" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">4×</text>
+  <path d="M116 242.5L889 242.5" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="100" y="249.5" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">8×</text>
+  <path d="M116 186.75L889 186.75" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="100" y="193.75" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">12×</text>
+  <path d="M116 131L889 131" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="100" y="138" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">16×</text>
+  <rect x="185" y="340.06" width="250" height="13.94" fill="#eaf1f8" rx="0" stroke="#285785" stroke-width="2"/>
+  <text x="310" y="328.06" font-size="28" font-weight="700" fill="#122f4b" text-anchor="middle">1×</text>
+  <text x="310" y="389" font-size="23" font-weight="500" fill="#122f4b" text-anchor="middle">Standard conversation</text>
+  <rect x="572" y="144.94" width="250" height="209.06" fill="#122f4b" rx="0" stroke="#122f4b" stroke-width="2"/>
+  <text x="697" y="132.94" font-size="28" font-weight="700" fill="#122f4b" text-anchor="middle">15×</text>
+  <text x="697" y="389" font-size="23" font-weight="500" fill="#122f4b" text-anchor="middle">Multi-agent research</text>
+  <path d="M30 419L890 419" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="30" y="444" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">Source: Anthropic, June 2025. Internal evaluation.</text>
+  <text x="30" y="469" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">The comparison measures token use. Actual charges depend on pricing.</text>
+</svg>

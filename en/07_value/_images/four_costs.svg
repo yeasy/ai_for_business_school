@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="539" viewBox="0 0 920 539" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Four types of AI project costs</title>
+  <rect x="0" y="0" width="920" height="539" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
+  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">Four types of AI project costs</text>
+  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <rect x="37" y="84" width="846" height="89" fill="#122f4b" rx="3" stroke="none" stroke-width="1.5"/>
+  <text x="460" y="119" font-size="23" font-weight="700" fill="#ffffff" text-anchor="middle">Data  ·  Usually the largest expense</text>
+  <text x="460" y="151" font-size="20" font-weight="400" fill="#ffffff" text-anchor="middle">Cleaning, governance, connections and access rights</text>
+  <rect x="95" y="183" width="730" height="89" fill="#285785" rx="3" stroke="none" stroke-width="1.5"/>
+  <text x="460" y="218" font-size="23" font-weight="700" fill="#ffffff" text-anchor="middle">Operations  ·  Easy to underestimate</text>
+  <text x="460" y="250" font-size="20" font-weight="400" fill="#ffffff" text-anchor="middle">Monitoring, evaluation, upgrades and spot checks</text>
+  <rect x="155" y="282" width="610" height="89" fill="#087b74" rx="3" stroke="none" stroke-width="1.5"/>
+  <text x="460" y="317" font-size="23" font-weight="700" fill="#ffffff" text-anchor="middle">Implementation  ·  Often the smallest expense</text>
+  <text x="460" y="349" font-size="20" font-weight="400" fill="#ffffff" text-anchor="middle">Models, development and integration</text>
+  <rect x="236" y="381" width="448" height="89" fill="#fff1dc" rx="3" stroke="none" stroke-width="1.5"/>
+  <text x="460" y="416" font-size="23" font-weight="700" fill="#122f4b" text-anchor="middle">Risk  ·  Rare but potentially costly</text>
+  <text x="460" y="448" font-size="20" font-weight="400" fill="#122f4b" text-anchor="middle">A single incident can erase a year’s gains.</text>
+  <path d="M30 496L890 496" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="30" y="521" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">Bar lengths illustrate the relative size of routine costs. See Section 7.3.</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="591" viewBox="0 0 920 591" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Choosing an AI investment strategy</title>
+  <rect x="0" y="0" width="920" height="591" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
+  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">Choosing an AI investment strategy</text>
+  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="34" y="250" font-size="22" font-weight="500" fill="#425c73" text-anchor="middle" transform="rotate(-90 34 250)">Strategic impact</text>
+  <text x="72" y="153" font-size="20" font-weight="700" fill="#425c73" text-anchor="middle" transform="rotate(-90 72 153)">High</text>
+  <text x="72" y="336" font-size="20" font-weight="700" fill="#425c73" text-anchor="middle" transform="rotate(-90 72 336)">Low</text>
+  <rect x="96" y="84" width="393" height="154" fill="#fff1dc" rx="2" stroke="none" stroke-width="1.5"/>
+  <text x="292" y="133" font-size="26" font-weight="700" fill="#122f4b" text-anchor="middle">Run a small pilot</text>
+  <text x="292" y="172" font-size="22" font-weight="400" fill="#122f4b" text-anchor="middle">Limit exposure and track</text>
+  <text x="292" y="200" font-size="22" font-weight="400" fill="#122f4b" text-anchor="middle">data quality and risk closely.</text>
+  <rect x="496" y="84" width="393" height="154" fill="#122f4b" rx="2" stroke="none" stroke-width="1.5"/>
+  <text x="692" y="133" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">Retain control</text>
+  <text x="692" y="172" font-size="22" font-weight="400" fill="#ffffff" text-anchor="middle">Build in-house to protect core</text>
+  <text x="692" y="200" font-size="22" font-weight="400" fill="#ffffff" text-anchor="middle">processes and proprietary data.</text>
+  <rect x="96" y="245" width="393" height="154" fill="#eaf1f8" rx="2" stroke="none" stroke-width="1.5"/>
+  <text x="292" y="294" font-size="26" font-weight="700" fill="#122f4b" text-anchor="middle">Defer</text>
+  <text x="292" y="333" font-size="22" font-weight="400" fill="#122f4b" text-anchor="middle">Watch for changes in the market</text>
+  <text x="292" y="361" font-size="22" font-weight="400" fill="#122f4b" text-anchor="middle">and in technical capabilities.</text>
+  <rect x="496" y="245" width="393" height="154" fill="#dff3ee" rx="2" stroke="none" stroke-width="1.5"/>
+  <text x="692" y="294" font-size="26" font-weight="700" fill="#087b74" text-anchor="middle">Buy off the shelf</text>
+  <text x="692" y="333" font-size="22" font-weight="400" fill="#087b74" text-anchor="middle">Choose proven tools that</text>
+  <text x="692" y="361" font-size="22" font-weight="400" fill="#087b74" text-anchor="middle">you can replace easily.</text>
+  <text x="291" y="436" font-size="22" font-weight="400" fill="#122f4b" text-anchor="middle">Difficult to implement and verify</text>
+  <text x="692" y="436" font-size="22" font-weight="400" fill="#122f4b" text-anchor="middle">Easy to implement and verify</text>
+  <path d="M99 460L875.4 460" stroke="#425c73" stroke-width="2" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(885 460) rotate(0)" d="M0 0L-12 -7.2V7.2Z" fill="#425c73"/>
+  <text x="490" y="498" font-size="23" font-weight="600" fill="#425c73" text-anchor="middle">Feasibility and ease of verification</text>
+  <path d="M30 523L890 523" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="30" y="548" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">Consider the sensitivity of the data, the importance of the process and whether you can</text>
+  <text x="30" y="573" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">measure results and reverse a decision. Keep control of data, workflows and evaluation.</text>
+</svg>

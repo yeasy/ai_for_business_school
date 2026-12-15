@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="487" viewBox="0 0 920 487" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Share of AI pilots that reached production</title>
+  <desc>Specialist vendor 67%, In-house team 33%</desc>
+  <rect x="0" y="0" width="920" height="487" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
+  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">Share of AI pilots that reached production</text>
+  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M116 354L889 354" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="100" y="361" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">0%</text>
+  <path d="M116 298.25L889 298.25" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="100" y="305.25" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">20%</text>
+  <path d="M116 242.5L889 242.5" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="100" y="249.5" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">40%</text>
+  <path d="M116 186.75L889 186.75" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="100" y="193.75" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">60%</text>
+  <path d="M116 131L889 131" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="100" y="138" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">80%</text>
+  <rect x="185" y="167.24" width="250" height="186.76" fill="#122f4b" rx="0" stroke="#122f4b" stroke-width="2"/>
+  <text x="310" y="155.24" font-size="28" font-weight="700" fill="#122f4b" text-anchor="middle">67%</text>
+  <text x="310" y="389" font-size="23" font-weight="500" fill="#122f4b" text-anchor="middle">Specialist vendor</text>
+  <rect x="572" y="262.01" width="250" height="91.99" fill="#eaf1f8" rx="0" stroke="#285785" stroke-width="2"/>
+  <text x="697" y="250.01" font-size="28" font-weight="700" fill="#122f4b" text-anchor="middle">33%</text>
+  <text x="697" y="389" font-size="23" font-weight="500" fill="#122f4b" text-anchor="middle">In-house team</text>
+  <path d="M30 419L890 419" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="30" y="444" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">Source: MIT NANDA, 2025. Interviewees reported these deployment rates.</text>
+  <text x="30" y="469" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">The average time from prototype to production exceeded eight months.</text>
+</svg>

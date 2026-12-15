@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="640" viewBox="0 0 920 640" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>The cost of established and frontier capabilities</title>
+  <rect x="0" y="0" width="920" height="640" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
+  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">The cost of established and frontier capabilities</text>
+  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="106" y="101" font-size="22" font-weight="400" fill="#425c73" text-anchor="start">Relative cost on a logarithmic scale (late 2022 = 100)</text>
+  <path d="M104 493L885 493" stroke="#ccd8e3" stroke-width="1.4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="90" y="500" font-size="21" font-weight="400" fill="#425c73" text-anchor="end">0.1</text>
+  <path d="M104 417L885 417" stroke="#ccd8e3" stroke-width="1.4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="90" y="424" font-size="21" font-weight="400" fill="#425c73" text-anchor="end">1</text>
+  <path d="M104 341L425 341" stroke="#ccd8e3" stroke-width="1.4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="90" y="348" font-size="21" font-weight="400" fill="#425c73" text-anchor="end">10</text>
+  <path d="M104 265L885 265" stroke="#425c73" stroke-width="1.4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="90" y="272" font-size="21" font-weight="400" fill="#425c73" text-anchor="end">100</text>
+  <path d="M449 189L885 189" stroke="#ccd8e3" stroke-width="1.4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="90" y="196" font-size="21" font-weight="400" fill="#425c73" text-anchor="end">1,000</text>
+  <path d="M155.95 526L155.95 534" stroke="#425c73" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="155.95" y="565" font-size="21" font-weight="400" fill="#122f4b" text-anchor="middle">2023</text>
+  <path d="M328.95 526L328.95 534" stroke="#425c73" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="328.95" y="565" font-size="21" font-weight="400" fill="#122f4b" text-anchor="middle">2024</text>
+  <path d="M501.95 526L501.95 534" stroke="#425c73" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="501.95" y="565" font-size="21" font-weight="400" fill="#122f4b" text-anchor="middle">2025</text>
+  <path d="M674.95 526L674.95 534" stroke="#425c73" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="674.95" y="565" font-size="21" font-weight="400" fill="#122f4b" text-anchor="middle">2026</text>
+  <path d="M104 527L885 527" stroke="#ccd8e3" stroke-width="2" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M130 265L843 141.63" stroke="#122f4b" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M130 265L476 450.98" stroke="#087b74" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M476 450.98L843 502.5" stroke="#087b74" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <circle cx="130" cy="265" r="6" fill="#122f4b" stroke="none" stroke-width="2"/>
+  <circle cx="476" cy="450.98" r="6" fill="#087b74" stroke="none" stroke-width="2"/>
+  <text x="126" y="139" font-size="24" font-weight="700" fill="#122f4b" text-anchor="start">Frontier tasks</text>
+  <text x="126" y="166" font-size="20" font-weight="400" fill="#122f4b" text-anchor="start">Long reasoning tasks can cost</text>
+  <text x="126" y="193" font-size="20" font-weight="400" fill="#122f4b" text-anchor="start">tens to thousands of dollars.</text>
+  <text x="441" y="307" font-size="24" font-weight="700" fill="#087b74" text-anchor="start">Fixed level of performance</text>
+  <text x="441" y="340" font-size="21" font-weight="400" fill="#087b74" text-anchor="start">GPT-3.5-level inference on MMLU cost</text>
+  <text x="441" y="367" font-size="21" font-weight="400" fill="#087b74" text-anchor="start">about 1/280 as much after two years.</text>
+  <path d="M30 597L890 597" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="30" y="622" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">Illustrative trends. See Section 3.2 for benchmarks and sources.</text>
+</svg>
