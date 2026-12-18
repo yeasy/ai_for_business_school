@@ -102,19 +102,19 @@ Each chapter closes with a summary. Key figures include their sources and method
 
 This book focuses on business decisions and covers technical details only as needed. To explore how agents are implemented, how models work internally, or what security attacks and defenses involve, see the following open-source books by the author. All are available free on GitHub.
 
-- [*Agentic AI Guide*](https://github.com/yeasy/agentic_ai_guide) examines advanced agent technologies in depth, expanding on Chapters 2 and 5.
-- [*Harness Engineering Guide*](https://github.com/yeasy/harness_engineering_guide) explains the engineering principles and implementation behind “agent = language model + harness,” expanding on Chapters 5 and 6.
-- [*LLM Internals*](https://github.com/yeasy/llm_internals) covers the principles behind Chapter 4, from the Transformer architecture to training and deployment.
+- [*Agentic AI Guide*](https://baohua.ai/books/agentic_ai_guide/en/) examines advanced agent technologies in depth, expanding on Chapters 2 and 5.
+- [*Harness Engineering Guide*](https://baohua.ai/books/harness_engineering_guide/en/) explains the engineering principles and implementation behind “agent = language model + harness,” expanding on Chapters 5 and 6.
+- [*LLM Internals*](https://baohua.ai/books/llm_internals/en/) covers the principles behind Chapter 4, from the Transformer architecture to training and deployment.
 
 <details>
 
 <summary>Other books by the author</summary>
 
-- [*Context Engineering Guide*](https://github.com/yeasy/context_engineering_guide) covers engineering practices for RAG, memory, and supplying context, expanding on Sections 5.3 and 5.4.
-- [*Prompt Engineering Guide*](https://github.com/yeasy/prompt_engineering_guide) explains how to communicate effectively with language models and provides technical background for Section 4.2.
-- [*AI Security Guide*](https://github.com/yeasy/ai_security_guide) covers attacks and defenses throughout the language model lifecycle, providing the technical foundations for Section 5.6 and Chapter 12.
-- [*AI for Beginners*](https://github.com/yeasy/ai_beginner_guide) introduces AI to a general audience and is suitable for nontechnical colleagues.
-- [*Claude Technical Guide*](https://github.com/yeasy/claude_guide) is a hands-on guide to developing agents using Claude as an example.
+- [*Context Engineering Guide*](https://baohua.ai/books/context_engineering_guide/en/) covers engineering practices for RAG, memory, and supplying context, expanding on Sections 5.3 and 5.4.
+- [*Prompt Engineering Guide*](https://baohua.ai/books/prompt_engineering_guide/en/) explains how to communicate effectively with language models and provides technical background for Section 4.2.
+- [*AI Security Guide*](https://baohua.ai/books/ai_security_guide/en/) covers attacks and defenses throughout the language model lifecycle, providing the technical foundations for Section 5.6 and Chapter 12.
+- [*AI for Beginners*](https://baohua.ai/books/ai_beginner_guide/en/) introduces AI to a general audience and is suitable for nontechnical colleagues.
+- [*Claude Technical Guide*](https://baohua.ai/books/claude_guide/en/) is a hands-on guide to developing agents using Claude as an example.
 
 </details>
 
