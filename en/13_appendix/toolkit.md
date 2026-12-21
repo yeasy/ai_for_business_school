@@ -75,7 +75,7 @@ Quick reference for the three budget tiers (rough benchmarks as of mid-2026 for 
 
 Each transition requires a review. From pilot to expansion, ask, “Can we measure the benefits? Is the data ready?” From expansion to deployment at scale, ask, “Do the unit economics work? Can we reuse these capabilities across use cases?” If the project fails a review, follow the [exit procedure](../09_landing/9.6_exit_discipline.md).
 
-Three budget checks: Model API fees typically account for less than 20% of total cost of ownership in production projects. Data engineering and staffing together typically account for more than half. The hidden costs of moving from pilot to production (security hardening, compliance reviews, and evaluation systems) often run several times the cost of prototype development. A budget dominated by model and software licenses probably omits the largest costs.
+Three budget questions: Can you derive model API fees from task volume, tokens per task, and unit price, and how does the total change if usage doubles? Are data engineering and staffing listed separately, with a named owner for each? Do the costs of moving from pilot to production (security hardening, compliance reviews, and evaluation systems) and of ongoing operations each have an amount? If model and software licenses dominate the budget, check for omissions first.
 
 ### Five-Step Checklist for Getting Started
 

@@ -123,6 +123,12 @@
 - 【官方】Walmart：《Walmart Unveils New AI-Powered Tools To Empower 1.5 Million Associates》（公司公告），2025 年。<https://corporate.walmart.com/news/2025/06/24/walmart-unveils-new-ai-powered-tools-to-empower-1-5-million-associates>
 - 【官方】英矽智能（Insilico Medicine）：rentosertib 临床进展公司公告，2025 年。<https://insilico.com/news_sc/dt2e5ogh61-rentosertib>
 - 【媒体】新浪财经：邮储银行 AI 交易机器人“邮小宝”相关报道，2025 年。<https://finance.sina.com.cn/jjxw/2025-05-09/doc-inevysvr8980965.shtml>
+- 【官方】Klarna：《Klarna AI assistant handles two-thirds of customer service chats in its first month》（公司公告），2024 年。<https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/>
+- 【官方】Klarna：《Klarna accelerates global momentum in Q1 2025 and unlocks large gains from AI innovation》（公司新闻稿），2025 年。<https://www.klarna.com/international/press/klarna-accelerates-global-momentum-in-q1-2025-and-unlocks-large-gains-from/>
+- 【官方】Klarna Group plc：2025 年年度报告（Form 20-F），2026 年。<https://s205.q4cdn.com/644747736/files/doc_financials/2025/q4/Klarna-Group-plc-20-F-2025.pdf>
+- 【媒体】CX Dive：《Klarna changes its AI tune and again recruits humans for customer service》，2025 年。<https://www.customerexperiencedive.com/news/klarna-reinvests-human-talent-customer-service-AI-chatbot/747586/>
+- 【媒体】CX Dive：《Klarna credits AI for slashing customer service costs》，2025 年。<https://www.customerexperiencedive.com/news/klarna-ai-slash-customer-service-costs/748647/>
+- 【媒体】Fortune：Klarna 重新招募人工客服报道（转述彭博社对 CEO 的采访），2025 年。<https://fortune.com/2025/05/09/klarna-ai-humans-return-on-investment/>
 
 ### 第九章 落地方法论：从试点到规模化
 
@@ -143,6 +149,7 @@
 ### 第十二章 治理、合规与未来
 
 - 【政策】国家互联网信息办公室等四部门：《人工智能生成合成内容标识办法》，2025 年。<https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm>
+- 【政策】国家互联网信息办公室等五部门：《人工智能拟人化互动服务管理暂行办法》，2026 年。<https://www.cac.gov.cn/2026-04/10/c_1777558395078289.htm>
 - 【政策】国家互联网信息办公室：《关于发布生成式人工智能服务已备案信息的公告（2026 年 5 月至 6 月）》（正文累计数，截至 2026 年 6 月 30 日），2026 年。<https://www.cac.gov.cn/2026-07/10/c_1785427810632554.htm>
 - 【政策】国家互联网信息办公室：《关于发布生成式人工智能服务已备案信息的公告（2026 年 1 月至 2 月）》（图 12-2 数据，截至 2026 年 2 月 28 日），2026 年。<https://www.cac.gov.cn/2026-03/17/c_1775482074695536.htm>
 - 【政策】欧盟：《人工智能法案》（Regulation (EU) 2024/1689），2024 年。<https://eur-lex.europa.eu/eli/reg/2024/1689/oj>

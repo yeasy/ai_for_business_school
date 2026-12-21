@@ -123,6 +123,12 @@ Open-source projects and product homepages (all accessed mid-2026; for a systema
 - [Official] Walmart. “Walmart Unveils New AI-Powered Tools To Empower 1.5 Million Associates” (company announcement), 2025. <https://corporate.walmart.com/news/2025/06/24/walmart-unveils-new-ai-powered-tools-to-empower-1-5-million-associates>
 - [Official] Insilico Medicine. Company announcement on clinical progress with rentosertib, 2025. <https://insilico.com/news_sc/dt2e5ogh61-rentosertib>
 - [Media] Sina Finance. Coverage of Youxiaobao, Postal Savings Bank of China’s AI trading bot, 2025. <https://finance.sina.com.cn/jjxw/2025-05-09/doc-inevysvr8980965.shtml>
+- [Official] Klarna. “Klarna AI assistant handles two-thirds of customer service chats in its first month” (company announcement), 2024. <https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/>
+- [Official] Klarna. “Klarna accelerates global momentum in Q1 2025 and unlocks large gains from AI innovation” (press release), 2025. <https://www.klarna.com/international/press/klarna-accelerates-global-momentum-in-q1-2025-and-unlocks-large-gains-from/>
+- [Official] Klarna Group plc. 2025 annual report (Form 20-F), 2026. <https://s205.q4cdn.com/644747736/files/doc_financials/2025/q4/Klarna-Group-plc-20-F-2025.pdf>
+- [Media] CX Dive. “Klarna changes its AI tune and again recruits humans for customer service,” 2025. <https://www.customerexperiencedive.com/news/klarna-reinvests-human-talent-customer-service-AI-chatbot/747586/>
+- [Media] CX Dive. “Klarna credits AI for slashing customer service costs,” 2025. <https://www.customerexperiencedive.com/news/klarna-ai-slash-customer-service-costs/748647/>
+- [Media] Fortune. Coverage of Klarna hiring human agents again (citing Bloomberg’s interview with the CEO), 2025. <https://fortune.com/2025/05/09/klarna-ai-humans-return-on-investment/>
 
 ### Chapter 9 Implementation: From Pilot to Scale
 
@@ -143,6 +149,7 @@ Open-source projects and product homepages (all accessed mid-2026; for a systema
 ### Chapter 12 Governance, Compliance, and the Future
 
 - [Policy] Cyberspace Administration of China and three other agencies. “Measures for Labeling AI-Generated and Synthetic Content,” 2025. <https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm>
+- [Policy] Cyberspace Administration of China and four other agencies. “Interim Measures for the Administration of Human-like Interactive AI Services,” 2026. <https://www.cac.gov.cn/2026-04/10/c_1777558395078289.htm>
 - [Policy] Cyberspace Administration of China. “Announcement of Registered Generative AI Services (May–June 2026)” (cumulative figures cited in the text, as of June 30, 2026), 2026. <https://www.cac.gov.cn/2026-07/10/c_1785427810632554.htm>
 - [Policy] Cyberspace Administration of China. “Announcement of Registered Generative AI Services (January–February 2026)” (data for Figure 12-2, as of February 28, 2026), 2026. <https://www.cac.gov.cn/2026-03/17/c_1775482074695536.htm>
 - [Policy] European Union. Artificial Intelligence Act (Regulation (EU) 2024/1689), 2024. <https://eur-lex.europa.eu/eli/reg/2024/1689/oj>
