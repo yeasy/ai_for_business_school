@@ -162,7 +162,7 @@ Open-source projects and product homepages (all accessed mid-2026; for a systema
 - [Media] Jingjijie. Coverage of WuXi AppTec’s statement that it does not develop new drugs or use AI to do so (in Chinese). <https://www.huaxjr.com/12121.html>
 - [Institution] BCG. “Biopharma Trends 2025,” 2025. <https://www.bcg.com/publications/2025/biopharma-trends>
 - [Media] Sina Finance. Coverage of Youxiaobao, Postal Savings Bank of China’s AI trading bot, 2025. <https://finance.sina.com.cn/jjxw/2025-05-09/doc-inevysvr8980965.shtml>
-- [Institution] FinTech Innovation Society. Suning Bank case study on customer service assistants built on language models (archived, in Chinese), 2024. <https://web.archive.org/web/20250124120809/http://www.fintechinchina.com/cases/7073>
+- [Institution] FinTech Innovation Society. Suning Bank (now Sushang Bank) case study on customer service assistants built on language models (archived, in Chinese), 2024. <https://web.archive.org/web/20250124120809/http://www.fintechinchina.com/cases/7073>
 - [Official] JPMorganChase. Letter to shareholders from Jennifer A. Piepszak, Annual Report 2024, 2025. <https://www.jpmorganchase.com/ir/annual-report/2024/ar-ceo-letter-jennifer-piepszak>
 - [Media] CNBC. Coverage of JPMorgan Chase’s blueprint for a fully AI-powered megabank, 2025. <https://www.cnbc.com/2025/09/30/jpmorgan-chase-fully-ai-connected-megabank.html>
 - [Official] OpenAI. “Morgan Stanley uses AI evals to shape the future of financial services” (customer case study). <https://openai.com/index/morgan-stanley/>
@@ -206,6 +206,7 @@ Open-source projects and product homepages (all accessed mid-2026; for a systema
 - [Policy] Cyberspace Administration of China and three other agencies. “Measures for Labeling AI-Generated and Synthetic Content,” 2025. <https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm>
 - [Policy] Cyberspace Administration of China and four other agencies. “Interim Measures for the Administration of Human-like Interactive AI Services,” 2026. <https://www.cac.gov.cn/2026-04/10/c_1777558395078289.htm>
 - [Policy] Cyberspace Administration of China, National Development and Reform Commission, and Ministry of Industry and Information Technology. “Implementation Opinions on the Standardized Application and Innovative Development of Agents,” 2026. <https://www.cac.gov.cn/2026-05/08/c_1779979789523320.htm>
+- [Media] Stdaily.com. Report on the council of chairpersons’ meeting that set the proposed agenda for the late-December 2026 session of the NPC Standing Committee (in Chinese), 2026. <https://www.stdaily.com/web/2026-12/21/content_633692.html>
 - [Policy] Cyberspace Administration of China. “Announcement of Registered Generative AI Services (September–October 2026)” (data for the text and Figure 12-2, as of October 31, 2026), 2026. <https://www.cac.gov.cn/2026-11/20/c_1796918603542950.htm>
 - [Policy] Cyberspace Administration of China. “Announcement of Registered Generative AI Services (January–February 2026)” (starting data for Figure 12-2, as of February 28, 2026), 2026. <https://www.cac.gov.cn/2026-03/17/c_1775482074695536.htm>
 - [Policy] European Union. Artificial Intelligence Act (Regulation (EU) 2024/1689), 2024. <https://eur-lex.europa.eu/eli/reg/2024/1689/oj>
@@ -215,6 +216,8 @@ Open-source projects and product homepages (all accessed mid-2026; for a systema
 - [Policy] European Commission. “Transparency obligations under Article 50 AI Act” (official FAQ), 2026. <https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act>
 - [Policy] State of Texas. HB 149 (Texas Responsible Artificial Intelligence Governance Act), 2025. <https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00149F.htm>
 - [Policy] State of Colorado. SB26-189 (Automated Decision-Making Technology), 2026. <https://leg.colorado.gov/bills/SB26-189>
+- [Institution] White & Case. “California Enacts Landmark AI Transparency Law: The Transparency in Frontier Artificial Intelligence Act” (analysis of SB 53), 2025. <https://www.whitecase.com/insight-alert/california-enacts-landmark-ai-transparency-law-transparency-frontier-artificial>
+- [Institution] McDermott Will & Schulte. “Colorado AI law in flux: Comprehensive replacement bill signed after federal court blocks predecessor’s enforcement,” 2026. <https://www.mcdermottlaw.com/insights/colorado-ai-law-in-flux-comprehensive-replacement-bill-signed-after-federal-court-blocks-predecessors-enforcement/>
 - [Institution] U.S. National Institute of Standards and Technology (NIST). “AI Risk Management Framework” (AI RMF 1.0), 2023. A draft of version 2.0, renamed the Super Intelligence RMF, was released for comment in December 2026. <https://www.nist.gov/itl/ai-risk-management-framework>
 - [Institution] International Organization for Standardization. “ISO/IEC 42001:2023 — Artificial intelligence management system,” 2023. <https://www.iso.org/standard/81230.html>
 - [Policy] “Recommendations of the Central Committee of the Communist Party of China for Formulating the 15th Five-Year Plan for National Economic and Social Development,” 2025. <https://www.gov.cn/zhengce/202510/content_7046052.htm>

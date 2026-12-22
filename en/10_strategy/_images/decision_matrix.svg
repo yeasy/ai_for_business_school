@@ -18,7 +18,7 @@
 <text x="577" y="48" text-anchor="middle" font-size="17" font-weight="600">Retain control</text>
 <text x="577" y="78" text-anchor="middle" font-size="13">Build and control data, rules, and</text>
 <text x="577" y="98" text-anchor="middle" font-size="13">evaluation. Never a black box</text>
-<text x="577" y="132" text-anchor="middle" font-size="12" fill="#525252">E.g., risk control on own data, pricing</text>
+<text x="577" y="132" text-anchor="middle" font-size="12" fill="#525252">E.g., risk control, pricing, core production</text>
 <rect x="128" y="172" width="270" height="148" rx="6" fill="#ffffff" stroke="#a8a8a8"/>
 <text x="263" y="208" text-anchor="middle" font-size="17" font-weight="600">Defer</text>
 <text x="263" y="238" text-anchor="middle" font-size="13">Do not invest yet,</text>

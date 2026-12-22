@@ -206,6 +206,7 @@
 - 【政策】国家互联网信息办公室等四部门：《人工智能生成合成内容标识办法》，2025 年。<https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm>
 - 【政策】国家互联网信息办公室等五部门：《人工智能拟人化互动服务管理暂行办法》，2026 年。<https://www.cac.gov.cn/2026-04/10/c_1777558395078289.htm>
 - 【政策】国家互联网信息办公室、国家发展改革委、工业和信息化部：《智能体规范应用与创新发展实施意见》，2026 年。<https://www.cac.gov.cn/2026-05/08/c_1779979789523320.htm>
+- 【媒体】中国科技网：《赵乐际主持召开十四届全国人大常委会第七十七次委员长会议》（12 月下旬常委会会议建议议程），2026 年。<https://www.stdaily.com/web/2026-12/21/content_633692.html>
 - 【政策】国家互联网信息办公室：《关于发布生成式人工智能服务已备案信息的公告（2026 年 9 月至 10 月）》（正文与图 12-2 数据，截至 2026 年 10 月 31 日），2026 年。<https://www.cac.gov.cn/2026-11/20/c_1796918603542950.htm>
 - 【政策】国家互联网信息办公室：《关于发布生成式人工智能服务已备案信息的公告（2026 年 1 月至 2 月）》（图 12-2 起点数据，截至 2026 年 2 月 28 日），2026 年。<https://www.cac.gov.cn/2026-03/17/c_1775482074695536.htm>
 - 【政策】欧盟：《人工智能法案》（Regulation (EU) 2024/1689），2024 年。<https://eur-lex.europa.eu/eli/reg/2024/1689/oj>
@@ -215,6 +216,8 @@
 - 【政策】欧盟委员会：《Transparency obligations under Article 50 AI Act》（第 50 条透明度义务官方问答），2026 年。<https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act>
 - 【政策】美国得克萨斯州 HB 149（《负责任人工智能治理法》），2025 年。<https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00149F.htm>
 - 【政策】美国科罗拉多州 SB26-189（自动化决策技术），2026 年。<https://leg.colorado.gov/bills/SB26-189>
+- 【机构】White & Case：《California Enacts Landmark AI Transparency Law: The Transparency in Frontier Artificial Intelligence Act》（加州 SB 53 解读），2025 年。<https://www.whitecase.com/insight-alert/california-enacts-landmark-ai-transparency-law-transparency-frontier-artificial>
+- 【机构】McDermott Will & Schulte：《Colorado AI law in flux: Comprehensive replacement bill signed after federal court blocks predecessor’s enforcement》，2026 年。<https://www.mcdermottlaw.com/insights/colorado-ai-law-in-flux-comprehensive-replacement-bill-signed-after-federal-court-blocks-predecessors-enforcement/>
 - 【机构】美国国家标准与技术研究院（NIST）：《AI Risk Management Framework》（AI RMF 1.0），2023 年；2.0 版草案（更名 Super Intelligence RMF）2026 年 12 月公开征求意见。<https://www.nist.gov/itl/ai-risk-management-framework>
 - 【机构】国际标准化组织：《ISO/IEC 42001:2023 — Artificial intelligence management system》，2023 年。<https://www.iso.org/standard/81230.html>
 - 【政策】《中共中央关于制定国民经济和社会发展第十五个五年规划的建议》，2025 年。<https://www.gov.cn/zhengce/202510/content_7046052.htm>

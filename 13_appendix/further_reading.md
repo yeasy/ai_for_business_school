@@ -5,7 +5,7 @@
 ### 第一部分 认知篇（第一至三章）
 
 - **Timothy Bresnahan & Manuel Trajtenberg, _General Purpose Technologies: “Engines of Growth?”_（NBER 工作论文第 4148 号，[原文](https://www.nber.org/papers/w4148)）**——“通用目的技术”概念的原始论文，[1.2](../01_essence/1.2_llm_base.md) 的理论基础；读过便能理解三特征中的“催生互补创新”为何重要，第九章讨论的落地困难也与它有关。
-- **Paul A. David, _The Dynamo and the Computer_（《发电机与计算机》，1990，[JSTOR](https://www.jstor.org/stable/2006600)）**——电气化“生产率悖论”的出处，只有十余页；与 1.2 和 [9.3](../09_landing/9.3_workflow_rebuild.md) 的电气化内容对照，可以看清今天“人手一个 AI 助手”与当年只换电机、不改厂房的相似之处。
+- **Paul A. David, _The Dynamo and the Computer_（《发电机与计算机》，1990，[JSTOR](https://www.jstor.org/stable/2006600)）**——电气化“生产率悖论”的出处，只有七页；与 1.2 和 [9.3](../09_landing/9.3_workflow_rebuild.md) 的电气化内容对照，可以看清今天“人手一个 AI 助手”与当年只换电机、不改厂房的相似之处。
 - **克莱顿·克里斯坦森，《创新者的窘境》（The Innovator's Dilemma，1997，中译本多次再版）**——[3.4](../03_why_now/3.4_first_mover.md) 组织惯性（“管理得太好”的理性陷阱）与 [10.3](../10_strategy/10.3_three_strategies.md) 颠覆战略的理论来源；读过原书，更容易分辨柯达、诺基亚与“颠覆式创新”的异同。
 - **Epoch AI, _LLM Inference Price Trends_（[数据洞察页](https://epoch.ai/data-insights/llm-inference-price-trends)）**——[3.2](../03_why_now/3.2_cost_curve.md) 下行成本曲线的数据来源之一；注意它比较的是词元单价，且不含推理模型。
 - **OpenAI, _How Agents Are Transforming Work_（2026 年 6 月，[原文](https://openai.com/index/how-agents-are-transforming-work/)）**——[2.1](../02_agent/2.1_definition.md)“99.8%”数据的原始出处；阅读时留意三重限定：样本为内部员工且以编程为主、按输出 token 统计、使用者本来用量就大。

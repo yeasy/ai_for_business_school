@@ -23,7 +23,7 @@ The two axes:
 
 | Axis | Questions | Criteria for placement |
 |---|---|---|
-| Horizontal: Verifiability | Can we map the process clearly? Can we verify the results? | Decision criteria 3 and 4 |
+| Horizontal: Verifiability | Can we verify the results? Is there a measurable KPI, and can we roll back? | Decision criteria 3 and 4 |
 | Vertical: Strategic impact | Does the use case draw on data that gives us a competitive advantage? Does it affect a core process? | Decision criteria 1 and 2 |
 
 The four quadrants:
@@ -93,7 +93,7 @@ Source: [9.5 Trust and Control: Manage AI Like a New Hire](../09_landing/9.5_tru
 |---|---|
 | Keep a human on the loop | People make the decisions at critical points. At first, a person signs off on all external commitments, financial transactions, and compliance-sensitive outputs. Once there is a track record, release items automatically only within limits people have approved. |
 | Apply least privilege | Grant only the permissions the current task requires. Use read-only access whenever possible, cap transaction amounts, and restrict tools to an explicit allowlist. |
-| Make every step traceable and reversible | Log every action for traceability. Provide an undo mechanism or a cooling-off period for high-risk actions. |
+| Make every step traceable, and reversible where possible | Log every action for traceability. Provide an undo mechanism or a cooling-off period for high-risk actions. |
 | Start small and build trust | Begin with small use cases whose results you can verify. Use recorded accuracy and incident rates to decide whether to grant more authority. |
 
 Four corresponding levels of authority (advance only when evaluation set pass rates meet the threshold. Moving from L1 to L2 also depends on the first-pass approval rate in item-by-item review, and from L2 to L3 on the pass rate in spot checks. Automatically drop one level if metrics deteriorate or an incident occurs):
