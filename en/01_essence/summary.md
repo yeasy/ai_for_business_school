@@ -1,11 +1,9 @@
 ## Chapter Summary
 
-The business value of AI depends on which work a company can delegate and how it reorganizes the work that remains.
+**Anyone can buy the models. A company gains an advantage by applying its industry expertise and proprietary data to work that can be verified.**
 
-- **Three changes in capability.** Perceptual AI gained ground from 2012, generative AI from 2022, and agents from 2025. An agent can take an assignment through to completion while people set objectives, review results, and make decisions. This can change both staffing and costs.
-- **A general-purpose technology.** Language models exhibit the broad applicability, continuous improvement, and complementary innovation described by Bresnahan and Trajtenberg. Paul David’s work on electrification shows why productivity may improve only after companies redesign their processes. The preliminary study discussed in Chapter 9 found no measurable profit impact in about 95% of the enterprise AI pilots it examined.
-- **Sources of advantage.** Falling prices and increasingly capable open-weight models give competitors access to similar technology. A company’s proprietary data, tacit knowledge, and proven workflows take longer to reproduce.
-- **Two tests for delegation.** Can the process be specified? Can the result be verified? A complex task may meet both tests while a short message requiring tact may fail them.
-- **Five misconceptions.** Treating AI as a routine upgrade, waiting for AGI, equating adoption with a chatbot, expecting everything or nothing from AI, and assigning the entire project to IT all obscure the business decision.
-
-Look for work being completed and checked in production, savings reflected in the accounts, and knowledge that accumulates with use. These are signs that a company is turning its industry expertise into a lasting advantage.
+- **Three leaps (1.1).** Perceptual AI recognizes patterns, generative AI produces content, and agents carry out assignments. With the first two, people still manage the work. Agents can take over an entire assignment, which changes both costs and organization.
+- **A general-purpose technology (1.2).** Language models are broadly applicable, improve continuously, and prompt complementary innovation. Electrification shows that returns lag behind complementary investments. New technology in an unchanged process yields little.
+- **Sources of advantage (1.2).** Falling prices and increasingly capable open-weight models give competitors access to similar technology. Proprietary data, tacit knowledge, and proven workflows are harder to reproduce.
+- **Two tests for delegation (1.3).** Can the process be specified? Can the result be verified in time? Complexity is not the test. Lists of suitable tasks go out of date, but the two questions do not.
+- **Misconceptions and signs (1.4).** Avoid treating AI as a routine upgrade, waiting for AGI, equating adoption with a chatbot, expecting everything or nothing from AI, and assigning the whole project to IT. Three signs show that a project is delivering: verified work in production, savings visible in the accounts, and proprietary data that accumulates with use.
