@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="352" viewBox="0 0 720 352" role="img" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14">
+  <title>智能体适用场景的两维判据</title>
+  <desc>流程可理清且结果可核验：放手交付。流程可理清但结果难核验：谨慎试点。流程难理清但结果可核验：辅助起草。两者都难：暂不交付。</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7d8b99"/></marker>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f3b5c"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a03a3a"/></marker>
+  </defs>
+  <rect width="720" height="352" fill="#ffffff"/>
+  <text x="251" y="28" font-size="14" font-weight="600" fill="#1f3b5c" text-anchor="middle">结果可核验</text>
+  <text x="553" y="28" font-size="14" font-weight="600" fill="#1f3b5c" text-anchor="middle">结果难核验</text>
+  <text x="56" y="110" font-size="14" font-weight="600" fill="#1f3b5c" text-anchor="middle">流程</text>
+  <text x="56" y="130" font-size="14" font-weight="600" fill="#1f3b5c" text-anchor="middle">可理清</text>
+  <text x="56" y="256" font-size="14" font-weight="600" fill="#1f3b5c" text-anchor="middle">流程</text>
+  <text x="56" y="276" font-size="14" font-weight="600" fill="#1f3b5c" text-anchor="middle">难理清</text>
+  <rect x="104" y="46" width="294" height="138" rx="6" fill="#e8eef5" stroke="#1f3b5c" stroke-width="2"/>
+  <text x="251" y="82" font-size="16" font-weight="600" fill="#12263a" text-anchor="middle">放手交付区</text>
+  <text x="251" y="112" font-size="14" font-weight="400" fill="#12263a" text-anchor="middle">智能体独立干活，人验收</text>
+  <text x="251" y="135" font-size="14" font-weight="400" fill="#12263a" text-anchor="middle">例：客服应答、对账、</text>
+  <text x="251" y="158" font-size="14" font-weight="400" fill="#12263a" text-anchor="middle">报告初稿、数据查询</text>
+  <rect x="406" y="46" width="294" height="138" rx="6" fill="#ffffff" stroke="#a9b4c0" stroke-width="1"/>
+  <text x="553" y="82" font-size="16" font-weight="600" fill="#12263a" text-anchor="middle">谨慎试点区</text>
+  <text x="553" y="112" font-size="14" font-weight="400" fill="#12263a" text-anchor="middle">流程清楚，但验收成本高</text>
+  <text x="553" y="135" font-size="14" font-weight="400" fill="#12263a" text-anchor="middle">先小范围试，人逐件审核</text>
+  <rect x="104" y="192" width="294" height="138" rx="6" fill="#ffffff" stroke="#a9b4c0" stroke-width="1"/>
+  <text x="251" y="228" font-size="16" font-weight="600" fill="#12263a" text-anchor="middle">辅助起草区</text>
+  <text x="251" y="258" font-size="14" font-weight="400" fill="#12263a" text-anchor="middle">依赖隐性经验，但对错可查</text>
+  <text x="251" y="281" font-size="14" font-weight="400" fill="#12263a" text-anchor="middle">AI 出初稿与建议，人拿主意</text>
+  <rect x="406" y="192" width="294" height="138" rx="6" fill="#f7ecd4" stroke="#a03a3a" stroke-width="1"/>
+  <text x="553" y="228" font-size="16" font-weight="600" fill="#12263a" text-anchor="middle">暂不交付区</text>
+  <text x="553" y="258" font-size="14" font-weight="400" fill="#12263a" text-anchor="middle">AI 可打下手，交付权不外放</text>
+  <text x="553" y="281" font-size="14" font-weight="400" fill="#12263a" text-anchor="middle">例：并购尽调终审、</text>
+  <text x="553" y="304" font-size="14" font-weight="400" fill="#12263a" text-anchor="middle">无人盯守直接操盘</text>
+</svg>

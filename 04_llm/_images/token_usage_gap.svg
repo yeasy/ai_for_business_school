@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="170" viewBox="0 0 720 170" role="img" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14">
+  <title>相对普通对话的词元消耗</title>
+  <desc>普通对话 1 倍，单个智能体约 4 倍，多智能体系统约 15 倍</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7d8b99"/></marker>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f3b5c"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a03a3a"/></marker>
+  </defs>
+  <rect width="720" height="170" fill="#ffffff"/>
+  <path d="M136 14V156" stroke="#7d8b99" stroke-width="1"/>
+  <text x="124" y="41" font-size="14" font-weight="400" fill="#12263a" text-anchor="end">普通对话</text>
+  <rect x="136" y="24" width="31.00" height="24" fill="#4f5d6a"/>
+  <text x="177" y="42" font-size="15" font-weight="600" fill="#12263a" text-anchor="start">1 倍</text>
+  <text x="124" y="87" font-size="14" font-weight="400" fill="#12263a" text-anchor="end">单个智能体</text>
+  <rect x="136" y="70" width="124.00" height="24" fill="#2a9d8f"/>
+  <text x="270" y="88" font-size="15" font-weight="600" fill="#12263a" text-anchor="start">约 4 倍</text>
+  <text x="124" y="133" font-size="14" font-weight="400" fill="#12263a" text-anchor="end">多智能体系统</text>
+  <rect x="136" y="116" width="465.00" height="24" fill="#2a9d8f"/>
+  <text x="611" y="134" font-size="15" font-weight="600" fill="#12263a" text-anchor="start">约 15 倍</text>
+</svg>

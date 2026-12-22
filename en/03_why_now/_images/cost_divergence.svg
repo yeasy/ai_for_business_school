@@ -1,39 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="640" viewBox="0 0 920 640" role="img" font-family="Arial, Helvetica, sans-serif">
-  <title>The cost of established and frontier capabilities</title>
-  <rect x="0" y="0" width="920" height="640" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
-  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">The cost of established and frontier capabilities</text>
-  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="106" y="101" font-size="22" font-weight="400" fill="#425c73" text-anchor="start">Relative cost on a logarithmic scale (late 2022 = 100)</text>
-  <path d="M104 493L885 493" stroke="#ccd8e3" stroke-width="1.4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="90" y="500" font-size="21" font-weight="400" fill="#425c73" text-anchor="end">0.1</text>
-  <path d="M104 417L885 417" stroke="#ccd8e3" stroke-width="1.4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="90" y="424" font-size="21" font-weight="400" fill="#425c73" text-anchor="end">1</text>
-  <path d="M104 341L425 341" stroke="#ccd8e3" stroke-width="1.4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="90" y="348" font-size="21" font-weight="400" fill="#425c73" text-anchor="end">10</text>
-  <path d="M104 265L885 265" stroke="#425c73" stroke-width="1.4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="90" y="272" font-size="21" font-weight="400" fill="#425c73" text-anchor="end">100</text>
-  <path d="M449 189L885 189" stroke="#ccd8e3" stroke-width="1.4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="90" y="196" font-size="21" font-weight="400" fill="#425c73" text-anchor="end">1,000</text>
-  <path d="M155.95 526L155.95 534" stroke="#425c73" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="155.95" y="565" font-size="21" font-weight="400" fill="#122f4b" text-anchor="middle">2023</text>
-  <path d="M328.95 526L328.95 534" stroke="#425c73" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="328.95" y="565" font-size="21" font-weight="400" fill="#122f4b" text-anchor="middle">2024</text>
-  <path d="M501.95 526L501.95 534" stroke="#425c73" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="501.95" y="565" font-size="21" font-weight="400" fill="#122f4b" text-anchor="middle">2025</text>
-  <path d="M674.95 526L674.95 534" stroke="#425c73" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="674.95" y="565" font-size="21" font-weight="400" fill="#122f4b" text-anchor="middle">2026</text>
-  <path d="M104 527L885 527" stroke="#ccd8e3" stroke-width="2" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M130 265L843 141.63" stroke="#122f4b" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M130 265L476 450.98" stroke="#087b74" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M476 450.98L843 502.5" stroke="#087b74" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <circle cx="130" cy="265" r="6" fill="#122f4b" stroke="none" stroke-width="2"/>
-  <circle cx="476" cy="450.98" r="6" fill="#087b74" stroke="none" stroke-width="2"/>
-  <text x="126" y="139" font-size="24" font-weight="700" fill="#122f4b" text-anchor="start">Frontier tasks</text>
-  <text x="126" y="166" font-size="20" font-weight="400" fill="#122f4b" text-anchor="start">Long reasoning tasks can cost</text>
-  <text x="126" y="193" font-size="20" font-weight="400" fill="#122f4b" text-anchor="start">tens to thousands of dollars.</text>
-  <text x="441" y="307" font-size="24" font-weight="700" fill="#087b74" text-anchor="start">Fixed level of performance</text>
-  <text x="441" y="340" font-size="21" font-weight="400" fill="#087b74" text-anchor="start">GPT-3.5-level inference on MMLU cost</text>
-  <text x="441" y="367" font-size="21" font-weight="400" fill="#087b74" text-anchor="start">about 1/280 as much after two years.</text>
-  <path d="M30 597L890 597" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="30" y="622" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">Illustrative trends. See Section 3.2 for benchmarks and sources.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="396" viewBox="0 0 720 396" role="img" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14">
+  <title>Diverging costs: frontier tasks and fixed performance</title>
+  <desc>Logarithmic scale, starting cost set to 100. After one year, frontier tasks cost about 300 to 1,800 and a fixed level of performance costs about 10 to 20. Derived from estimated annual factors, not measured series.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7d8b99"/></marker>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f3b5c"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a03a3a"/></marker>
+  </defs>
+  <rect width="720" height="396" fill="#ffffff"/>
+  <text x="20" y="24" font-size="13" font-weight="400" fill="#425466" text-anchor="start">Relative cost (start = 100, logarithmic scale)</text>
+  <text x="700" y="24" font-size="13" font-weight="400" fill="#425466" text-anchor="end">Illustrative</text>
+  <path d="M74 324.3H470" stroke="#e3e8ee" stroke-width="1"/>
+  <text x="64" y="329.255" font-size="13" font-weight="400" fill="#425466" text-anchor="end">10</text>
+  <path d="M74 208.2H470" stroke="#7d8b99" stroke-width="1"/>
+  <text x="64" y="213.206" font-size="13" font-weight="400" fill="#425466" text-anchor="end">100</text>
+  <path d="M74 92.2H470" stroke="#e3e8ee" stroke-width="1"/>
+  <text x="64" y="97.1572" font-size="13" font-weight="400" fill="#425466" text-anchor="end">1,000</text>
+  <path d="M74 350H470" stroke="#7d8b99" stroke-width="1"/>
+  <text x="74" y="374" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">Start</text>
+  <text x="470" y="374" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">One year later</text>
+  <path d="M74 208.2L470 62.5V152.8Z" fill="#d5dfea"/>
+  <path d="M74 208.2L470 62.5" stroke="#1f3b5c" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="470" cy="62.5" r="4.5" fill="#1f3b5c" stroke="#ffffff" stroke-width="2"/>
+  <path d="M74 208.2L470 152.8" stroke="#1f3b5c" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="470" cy="152.8" r="4.5" fill="#1f3b5c" stroke="#ffffff" stroke-width="2"/>
+  <path d="M74 208.2L470 289.3V324.3Z" fill="#cfe9e5"/>
+  <path d="M74 208.2L470 289.3" stroke="#2a9d8f" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="470" cy="289.3" r="4.5" fill="#2a9d8f" stroke="#ffffff" stroke-width="2"/>
+  <path d="M74 208.2L470 324.3" stroke="#2a9d8f" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="470" cy="324.3" r="4.5" fill="#2a9d8f" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="74" cy="208.2" r="4.5" fill="#12263a" stroke="#ffffff" stroke-width="2"/>
+  <text x="482" y="67.5331" font-size="14" font-weight="600" fill="#12263a" text-anchor="start">18×</text>
+  <text x="482" y="157.837" font-size="14" font-weight="600" fill="#12263a" text-anchor="start">3×</text>
+  <text x="482" y="294.321" font-size="14" font-weight="600" fill="#12263a" text-anchor="start">1/5</text>
+  <text x="482" y="329.255" font-size="14" font-weight="600" fill="#12263a" text-anchor="start">1/10</text>
+  <text x="548" y="92.6848" font-size="15" font-weight="600" fill="#12263a" text-anchor="start">Frontier tasks</text>
+  <text x="548" y="112.685" font-size="13" font-weight="400" fill="#425466" text-anchor="start">Best model available:</text>
+  <text x="548" y="132.685" font-size="13" font-weight="400" fill="#425466" text-anchor="start">cost rises each year</text>
+  <text x="548" y="291.788" font-size="15" font-weight="600" fill="#12263a" text-anchor="start">Fixed performance</text>
+  <text x="548" y="311.788" font-size="13" font-weight="400" fill="#425466" text-anchor="start">Same benchmark score:</text>
+  <text x="548" y="331.788" font-size="13" font-weight="400" fill="#425466" text-anchor="start">cost falls each year</text>
 </svg>

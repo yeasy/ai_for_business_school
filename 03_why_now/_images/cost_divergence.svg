@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="396" viewBox="0 0 720 396" role="img" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14">
+  <title>成本分化示意：前沿任务与同等能力</title>
+  <desc>对数坐标，以起点花费为 100。一年后，前沿任务约为 300 至 1800，同等能力约为 10 至 20。按估算的年变化倍数推算，非实测序列。</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7d8b99"/></marker>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f3b5c"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a03a3a"/></marker>
+  </defs>
+  <rect width="720" height="396" fill="#ffffff"/>
+  <text x="20" y="24" font-size="13" font-weight="400" fill="#425466" text-anchor="start">相对花费（起点 = 100，对数坐标）</text>
+  <text x="700" y="24" font-size="13" font-weight="400" fill="#425466" text-anchor="end">示意</text>
+  <path d="M74 324.3H470" stroke="#e3e8ee" stroke-width="1"/>
+  <text x="64" y="329.255" font-size="13" font-weight="400" fill="#425466" text-anchor="end">10</text>
+  <path d="M74 208.2H470" stroke="#7d8b99" stroke-width="1"/>
+  <text x="64" y="213.206" font-size="13" font-weight="400" fill="#425466" text-anchor="end">100</text>
+  <path d="M74 92.2H470" stroke="#e3e8ee" stroke-width="1"/>
+  <text x="64" y="97.1572" font-size="13" font-weight="400" fill="#425466" text-anchor="end">1000</text>
+  <path d="M74 350H470" stroke="#7d8b99" stroke-width="1"/>
+  <text x="74" y="374" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">起点</text>
+  <text x="470" y="374" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">一年后</text>
+  <path d="M74 208.2L470 62.5V152.8Z" fill="#d5dfea"/>
+  <path d="M74 208.2L470 62.5" stroke="#1f3b5c" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="470" cy="62.5" r="4.5" fill="#1f3b5c" stroke="#ffffff" stroke-width="2"/>
+  <path d="M74 208.2L470 152.8" stroke="#1f3b5c" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="470" cy="152.8" r="4.5" fill="#1f3b5c" stroke="#ffffff" stroke-width="2"/>
+  <path d="M74 208.2L470 289.3V324.3Z" fill="#cfe9e5"/>
+  <path d="M74 208.2L470 289.3" stroke="#2a9d8f" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="470" cy="289.3" r="4.5" fill="#2a9d8f" stroke="#ffffff" stroke-width="2"/>
+  <path d="M74 208.2L470 324.3" stroke="#2a9d8f" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="470" cy="324.3" r="4.5" fill="#2a9d8f" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="74" cy="208.2" r="4.5" fill="#12263a" stroke="#ffffff" stroke-width="2"/>
+  <text x="482" y="67.5331" font-size="14" font-weight="600" fill="#12263a" text-anchor="start">涨到 18 倍</text>
+  <text x="482" y="157.837" font-size="14" font-weight="600" fill="#12263a" text-anchor="start">涨到 3 倍</text>
+  <text x="482" y="294.321" font-size="14" font-weight="600" fill="#12263a" text-anchor="start">降到 1/5</text>
+  <text x="482" y="329.255" font-size="14" font-weight="600" fill="#12263a" text-anchor="start">降到 1/10</text>
+  <text x="578" y="92.6848" font-size="15" font-weight="600" fill="#12263a" text-anchor="start">前沿任务</text>
+  <text x="578" y="112.685" font-size="13" font-weight="400" fill="#425466" text-anchor="start">用当时最强的模型</text>
+  <text x="578" y="132.685" font-size="13" font-weight="400" fill="#425466" text-anchor="start">花费每年上涨</text>
+  <text x="578" y="291.788" font-size="15" font-weight="600" fill="#12263a" text-anchor="start">同等能力</text>
+  <text x="578" y="311.788" font-size="13" font-weight="400" fill="#425466" text-anchor="start">达到同一成绩</text>
+  <text x="578" y="331.788" font-size="13" font-weight="400" fill="#425466" text-anchor="start">花费每年下降</text>
+</svg>

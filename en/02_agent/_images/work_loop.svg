@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="412" viewBox="0 0 720 412" role="img" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14">
+  <title>The six steps of an agent's work cycle</title>
+  <desc>A person assigns the task. The agent accepts it, plans, calls tools, executes, and checks its work. Work that passes goes to a person for review. Otherwise the agent corrects errors and returns to planning or execution, or escalates for help after repeated failures.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7d8b99"/></marker>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f3b5c"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a03a3a"/></marker>
+  </defs>
+  <rect width="720" height="412" fill="#ffffff"/>
+  <rect x="10" y="104" width="700" height="212" rx="8" fill="#f6f8fb" stroke="#dbe2ea" stroke-width="1"/>
+  <text x="24" y="304" font-size="14" font-weight="600" fill="#1f3b5c" text-anchor="start">Agent</text>
+  <rect x="25" y="124" width="114" height="78" rx="6" fill="#ffffff" stroke="#a9b4c0" stroke-width="1"/>
+  <text x="82" y="149" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">① Accept</text>
+  <text x="82" y="168" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">Clarify goal</text>
+  <text x="82" y="187" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">and criteria</text>
+  <rect x="162" y="124" width="114" height="78" rx="6" fill="#ffffff" stroke="#a9b4c0" stroke-width="1"/>
+  <text x="219" y="149" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">② Plan</text>
+  <text x="219" y="168" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">Break into steps,</text>
+  <text x="219" y="187" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">set the order</text>
+  <path d="M139 163H161" fill="none" stroke="#7d8b99" stroke-width="1.2" marker-end="url(#a)"/>
+  <rect x="299" y="124" width="114" height="78" rx="6" fill="#ffffff" stroke="#a9b4c0" stroke-width="1"/>
+  <text x="356" y="149" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">③ Call tools</text>
+  <text x="356" y="168" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">Query data,</text>
+  <text x="356" y="187" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">reach systems</text>
+  <path d="M276 163H298" fill="none" stroke="#7d8b99" stroke-width="1.2" marker-end="url(#a)"/>
+  <rect x="436" y="124" width="114" height="78" rx="6" fill="#ffffff" stroke="#a9b4c0" stroke-width="1"/>
+  <text x="493" y="149" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">④ Execute</text>
+  <text x="493" y="168" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">Follow the plan,</text>
+  <text x="493" y="187" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">produce results</text>
+  <path d="M413 163H435" fill="none" stroke="#7d8b99" stroke-width="1.2" marker-end="url(#a)"/>
+  <path d="M587 124H673L687 163L673 202H587L573 163Z" fill="#ffffff" stroke="#a9b4c0" stroke-width="1"/>
+  <text x="630" y="149" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">⑤ Check</text>
+  <text x="630" y="168" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">Does it meet</text>
+  <text x="630" y="187" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">the criteria?</text>
+  <path d="M550 163H572" fill="none" stroke="#7d8b99" stroke-width="1.2" marker-end="url(#a)"/>
+  <rect x="556" y="250" width="148" height="50" rx="6" fill="#e8eef5" stroke="#1f3b5c" stroke-width="2"/>
+  <text x="630" y="270.5" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">⑥ Correct errors</text>
+  <text x="630" y="289.5" font-size="12" font-weight="400" fill="#425466" text-anchor="middle">Find cause, fix approach</text>
+  <path d="M630 202V248" fill="none" stroke="#1f3b5c" stroke-width="1.6" marker-end="url(#k)"/>
+  <text x="622" y="230" font-size="13" font-weight="400" fill="#12263a" text-anchor="end">Not met</text>
+  <path d="M555 275H219V204" fill="none" stroke="#1f3b5c" stroke-width="1.6" marker-end="url(#k)"/>
+  <path d="M493 275V204" fill="none" stroke="#1f3b5c" stroke-width="1.6" marker-end="url(#k)"/>
+  <text x="227" y="230" font-size="13" font-weight="400" fill="#12263a" text-anchor="start">Replan</text>
+  <text x="485" y="230" font-size="13" font-weight="400" fill="#12263a" text-anchor="end">Redo</text>
+  <rect x="8" y="14" width="148" height="52" rx="26" fill="#ffffff" stroke="#a9b4c0" stroke-width="1"/>
+  <text x="82" y="35.5" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">Person: Assign</text>
+  <text x="82" y="54.5" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">Goal and criteria</text>
+  <path d="M82 66V122" fill="none" stroke="#7d8b99" stroke-width="1.2" marker-end="url(#a)"/>
+  <rect x="556" y="14" width="148" height="52" rx="26" fill="#ffffff" stroke="#a9b4c0" stroke-width="1"/>
+  <text x="630" y="35.5" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">Person: Review</text>
+  <text x="630" y="54.5" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">Check the result</text>
+  <path d="M630 124V68" fill="none" stroke="#7d8b99" stroke-width="1.2" marker-end="url(#a)"/>
+  <text x="622" y="92" font-size="13" font-weight="400" fill="#12263a" text-anchor="end">Met: Deliver</text>
+  <rect x="556" y="348" width="148" height="48" rx="24" fill="#ffffff" stroke="#a9b4c0" stroke-width="1"/>
+  <text x="630" y="377" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">Person: Step in</text>
+  <path d="M630 300V346" fill="none" stroke="#7d8b99" stroke-width="1.2" marker-end="url(#a)"/>
+  <text x="622" y="336" font-size="13" font-weight="400" fill="#12263a" text-anchor="end">Repeated failures: Escalate for help</text>
+</svg>

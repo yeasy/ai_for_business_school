@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" role="img" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14">
+  <title>按任务分级配模型</title>
+  <desc>高频简单任务用轻量小模型：能力基础，成本与延迟低。日常生成任务用中档模型。低频复杂任务用旗舰推理模型：能力最强，成本与延迟高。</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7d8b99"/></marker>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f3b5c"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a03a3a"/></marker>
+  </defs>
+  <rect width="720" height="330" fill="#ffffff"/>
+  <text x="120" y="28" font-size="14" font-weight="600" fill="#1f3b5c" text-anchor="middle">任务</text>
+  <text x="341" y="28" font-size="14" font-weight="600" fill="#1f3b5c" text-anchor="middle">模型档位</text>
+  <text x="474" y="28" font-size="14" font-weight="600" fill="#1f3b5c" text-anchor="middle">能力</text>
+  <text x="568" y="28" font-size="14" font-weight="600" fill="#1f3b5c" text-anchor="middle">成本</text>
+  <text x="660" y="28" font-size="14" font-weight="600" fill="#1f3b5c" text-anchor="middle">延迟</text>
+  <rect x="20" y="44" width="200" height="82" rx="6" fill="#ffffff" stroke="#a9b4c0" stroke-width="1"/>
+  <text x="120" y="70" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">高频简单任务</text>
+  <text x="120" y="90" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">分类、信息抽取、</text>
+  <text x="120" y="110" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">意图路由</text>
+  <path d="M220 85H272" fill="none" stroke="#7d8b99" stroke-width="1.2" marker-end="url(#a)"/>
+  <rect x="274" y="57" width="134" height="56" rx="6" fill="#ffffff" stroke="#a9b4c0" stroke-width="1"/>
+  <text x="341" y="90" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">轻量小模型</text>
+  <rect x="424" y="44" width="280" height="82" rx="6" fill="#f6f8fb" stroke="#dbe2ea" stroke-width="1"/>
+  <rect x="457" y="79" width="9" height="8" fill="#1f3b5c"/>
+  <rect x="469" y="73" width="9" height="14" fill="#cfd8e2"/>
+  <rect x="481" y="67" width="9" height="20" fill="#cfd8e2"/>
+  <text x="474" y="110" font-size="13" font-weight="400" fill="#12263a" text-anchor="middle">基础</text>
+  <rect x="551" y="79" width="9" height="8" fill="#1f3b5c"/>
+  <rect x="563" y="73" width="9" height="14" fill="#cfd8e2"/>
+  <rect x="575" y="67" width="9" height="20" fill="#cfd8e2"/>
+  <text x="568" y="110" font-size="13" font-weight="400" fill="#12263a" text-anchor="middle">低</text>
+  <rect x="643" y="79" width="9" height="8" fill="#1f3b5c"/>
+  <rect x="655" y="73" width="9" height="14" fill="#cfd8e2"/>
+  <rect x="667" y="67" width="9" height="20" fill="#cfd8e2"/>
+  <text x="660" y="110" font-size="13" font-weight="400" fill="#12263a" text-anchor="middle">低</text>
+  <rect x="20" y="138" width="200" height="82" rx="6" fill="#ffffff" stroke="#a9b4c0" stroke-width="1"/>
+  <text x="120" y="164" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">日常生成任务</text>
+  <text x="120" y="184" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">纪要、邮件、</text>
+  <text x="120" y="204" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">客服话术</text>
+  <path d="M220 179H272" fill="none" stroke="#7d8b99" stroke-width="1.2" marker-end="url(#a)"/>
+  <rect x="274" y="151" width="134" height="56" rx="6" fill="#ffffff" stroke="#a9b4c0" stroke-width="1"/>
+  <text x="341" y="184" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">中档模型</text>
+  <rect x="424" y="138" width="280" height="82" rx="6" fill="#f6f8fb" stroke="#dbe2ea" stroke-width="1"/>
+  <rect x="457" y="173" width="9" height="8" fill="#1f3b5c"/>
+  <rect x="469" y="167" width="9" height="14" fill="#1f3b5c"/>
+  <rect x="481" y="161" width="9" height="20" fill="#cfd8e2"/>
+  <text x="474" y="204" font-size="13" font-weight="400" fill="#12263a" text-anchor="middle">较强</text>
+  <rect x="551" y="173" width="9" height="8" fill="#1f3b5c"/>
+  <rect x="563" y="167" width="9" height="14" fill="#1f3b5c"/>
+  <rect x="575" y="161" width="9" height="20" fill="#cfd8e2"/>
+  <text x="568" y="204" font-size="13" font-weight="400" fill="#12263a" text-anchor="middle">中</text>
+  <rect x="643" y="173" width="9" height="8" fill="#1f3b5c"/>
+  <rect x="655" y="167" width="9" height="14" fill="#1f3b5c"/>
+  <rect x="667" y="161" width="9" height="20" fill="#cfd8e2"/>
+  <text x="660" y="204" font-size="13" font-weight="400" fill="#12263a" text-anchor="middle">中</text>
+  <rect x="20" y="232" width="200" height="82" rx="6" fill="#ffffff" stroke="#a9b4c0" stroke-width="1"/>
+  <text x="120" y="258" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">低频复杂任务</text>
+  <text x="120" y="278" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">深度研究、方案设计、</text>
+  <text x="120" y="298" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">代码工程</text>
+  <path d="M220 273H272" fill="none" stroke="#7d8b99" stroke-width="1.2" marker-end="url(#a)"/>
+  <rect x="274" y="245" width="134" height="56" rx="6" fill="#ffffff" stroke="#a9b4c0" stroke-width="1"/>
+  <text x="341" y="278" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">旗舰推理模型</text>
+  <rect x="424" y="232" width="280" height="82" rx="6" fill="#f6f8fb" stroke="#dbe2ea" stroke-width="1"/>
+  <rect x="457" y="267" width="9" height="8" fill="#1f3b5c"/>
+  <rect x="469" y="261" width="9" height="14" fill="#1f3b5c"/>
+  <rect x="481" y="255" width="9" height="20" fill="#1f3b5c"/>
+  <text x="474" y="298" font-size="13" font-weight="400" fill="#12263a" text-anchor="middle">最强</text>
+  <rect x="551" y="267" width="9" height="8" fill="#1f3b5c"/>
+  <rect x="563" y="261" width="9" height="14" fill="#1f3b5c"/>
+  <rect x="575" y="255" width="9" height="20" fill="#1f3b5c"/>
+  <text x="568" y="298" font-size="13" font-weight="400" fill="#12263a" text-anchor="middle">高</text>
+  <rect x="643" y="267" width="9" height="8" fill="#1f3b5c"/>
+  <rect x="655" y="261" width="9" height="14" fill="#1f3b5c"/>
+  <rect x="667" y="255" width="9" height="20" fill="#1f3b5c"/>
+  <text x="660" y="298" font-size="13" font-weight="400" fill="#12263a" text-anchor="middle">高</text>
+</svg>

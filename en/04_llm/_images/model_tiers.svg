@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" role="img" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14">
+  <title>Matching model tiers to tasks</title>
+  <desc>Simple, high-volume tasks use a lightweight model: basic capability, low cost and latency. Routine writing uses a midrange model. Complex, infrequent tasks use a flagship reasoning model: the strongest, with high cost and latency.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7d8b99"/></marker>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f3b5c"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a03a3a"/></marker>
+  </defs>
+  <rect width="720" height="330" fill="#ffffff"/>
+  <text x="120" y="28" font-size="14" font-weight="600" fill="#1f3b5c" text-anchor="middle">Task</text>
+  <text x="341" y="28" font-size="14" font-weight="600" fill="#1f3b5c" text-anchor="middle">Model tier</text>
+  <text x="474" y="28" font-size="14" font-weight="600" fill="#1f3b5c" text-anchor="middle">Capability</text>
+  <text x="568" y="28" font-size="14" font-weight="600" fill="#1f3b5c" text-anchor="middle">Cost</text>
+  <text x="660" y="28" font-size="14" font-weight="600" fill="#1f3b5c" text-anchor="middle">Latency</text>
+  <rect x="20" y="44" width="200" height="82" rx="6" fill="#ffffff" stroke="#a9b4c0" stroke-width="1"/>
+  <text x="120" y="70" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">Simple, high-volume</text>
+  <text x="120" y="90" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">Classification,</text>
+  <text x="120" y="110" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">extraction, routing</text>
+  <path d="M220 85H272" fill="none" stroke="#7d8b99" stroke-width="1.2" marker-end="url(#a)"/>
+  <rect x="274" y="57" width="134" height="56" rx="6" fill="#ffffff" stroke="#a9b4c0" stroke-width="1"/>
+  <text x="341" y="80.5" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">Lightweight</text>
+  <text x="341" y="99.5" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">model</text>
+  <rect x="424" y="44" width="280" height="82" rx="6" fill="#f6f8fb" stroke="#dbe2ea" stroke-width="1"/>
+  <rect x="457" y="79" width="9" height="8" fill="#1f3b5c"/>
+  <rect x="469" y="73" width="9" height="14" fill="#cfd8e2"/>
+  <rect x="481" y="67" width="9" height="20" fill="#cfd8e2"/>
+  <text x="474" y="110" font-size="13" font-weight="400" fill="#12263a" text-anchor="middle">Basic</text>
+  <rect x="551" y="79" width="9" height="8" fill="#1f3b5c"/>
+  <rect x="563" y="73" width="9" height="14" fill="#cfd8e2"/>
+  <rect x="575" y="67" width="9" height="20" fill="#cfd8e2"/>
+  <text x="568" y="110" font-size="13" font-weight="400" fill="#12263a" text-anchor="middle">Low</text>
+  <rect x="643" y="79" width="9" height="8" fill="#1f3b5c"/>
+  <rect x="655" y="73" width="9" height="14" fill="#cfd8e2"/>
+  <rect x="667" y="67" width="9" height="20" fill="#cfd8e2"/>
+  <text x="660" y="110" font-size="13" font-weight="400" fill="#12263a" text-anchor="middle">Low</text>
+  <rect x="20" y="138" width="200" height="82" rx="6" fill="#ffffff" stroke="#a9b4c0" stroke-width="1"/>
+  <text x="120" y="164" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">Routine writing</text>
+  <text x="120" y="184" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">Meeting notes, email,</text>
+  <text x="120" y="204" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">customer scripts</text>
+  <path d="M220 179H272" fill="none" stroke="#7d8b99" stroke-width="1.2" marker-end="url(#a)"/>
+  <rect x="274" y="151" width="134" height="56" rx="6" fill="#ffffff" stroke="#a9b4c0" stroke-width="1"/>
+  <text x="341" y="174.5" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">Midrange</text>
+  <text x="341" y="193.5" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">model</text>
+  <rect x="424" y="138" width="280" height="82" rx="6" fill="#f6f8fb" stroke="#dbe2ea" stroke-width="1"/>
+  <rect x="457" y="173" width="9" height="8" fill="#1f3b5c"/>
+  <rect x="469" y="167" width="9" height="14" fill="#1f3b5c"/>
+  <rect x="481" y="161" width="9" height="20" fill="#cfd8e2"/>
+  <text x="474" y="204" font-size="13" font-weight="400" fill="#12263a" text-anchor="middle">Stronger</text>
+  <rect x="551" y="173" width="9" height="8" fill="#1f3b5c"/>
+  <rect x="563" y="167" width="9" height="14" fill="#1f3b5c"/>
+  <rect x="575" y="161" width="9" height="20" fill="#cfd8e2"/>
+  <text x="568" y="204" font-size="13" font-weight="400" fill="#12263a" text-anchor="middle">Medium</text>
+  <rect x="643" y="173" width="9" height="8" fill="#1f3b5c"/>
+  <rect x="655" y="167" width="9" height="14" fill="#1f3b5c"/>
+  <rect x="667" y="161" width="9" height="20" fill="#cfd8e2"/>
+  <text x="660" y="204" font-size="13" font-weight="400" fill="#12263a" text-anchor="middle">Medium</text>
+  <rect x="20" y="232" width="200" height="82" rx="6" fill="#ffffff" stroke="#a9b4c0" stroke-width="1"/>
+  <text x="120" y="258" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">Complex, infrequent</text>
+  <text x="120" y="278" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">Deep research, design,</text>
+  <text x="120" y="298" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">complex programming</text>
+  <path d="M220 273H272" fill="none" stroke="#7d8b99" stroke-width="1.2" marker-end="url(#a)"/>
+  <rect x="274" y="245" width="134" height="56" rx="6" fill="#ffffff" stroke="#a9b4c0" stroke-width="1"/>
+  <text x="341" y="268.5" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">Flagship</text>
+  <text x="341" y="287.5" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">reasoning model</text>
+  <rect x="424" y="232" width="280" height="82" rx="6" fill="#f6f8fb" stroke="#dbe2ea" stroke-width="1"/>
+  <rect x="457" y="267" width="9" height="8" fill="#1f3b5c"/>
+  <rect x="469" y="261" width="9" height="14" fill="#1f3b5c"/>
+  <rect x="481" y="255" width="9" height="20" fill="#1f3b5c"/>
+  <text x="474" y="298" font-size="13" font-weight="400" fill="#12263a" text-anchor="middle">Strongest</text>
+  <rect x="551" y="267" width="9" height="8" fill="#1f3b5c"/>
+  <rect x="563" y="261" width="9" height="14" fill="#1f3b5c"/>
+  <rect x="575" y="255" width="9" height="20" fill="#1f3b5c"/>
+  <text x="568" y="298" font-size="13" font-weight="400" fill="#12263a" text-anchor="middle">High</text>
+  <rect x="643" y="267" width="9" height="8" fill="#1f3b5c"/>
+  <rect x="655" y="261" width="9" height="14" fill="#1f3b5c"/>
+  <rect x="667" y="255" width="9" height="20" fill="#1f3b5c"/>
+  <text x="660" y="298" font-size="13" font-weight="400" fill="#12263a" text-anchor="middle">High</text>
+</svg>

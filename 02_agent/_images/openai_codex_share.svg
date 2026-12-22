@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="250" viewBox="0 0 720 250" role="img" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14">
+  <title>Codex 的用量占比与使用人数占比</title>
+  <desc>OpenAI 员工：Codex 占输出 token 约 99.8%。商业版与企业版客户：Codex 占输出 token 63.3%，28 天内用过 Codex 的用户占 17.3%。</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7d8b99"/></marker>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f3b5c"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a03a3a"/></marker>
+  </defs>
+  <rect width="720" height="250" fill="#ffffff"/>
+  <path d="M270 36V214" stroke="#e3e8ee" stroke-width="1"/>
+  <text x="270" y="234" font-size="12" font-weight="400" fill="#425466" text-anchor="middle">0%</text>
+  <path d="M440 36V214" stroke="#e3e8ee" stroke-width="1"/>
+  <text x="440" y="234" font-size="12" font-weight="400" fill="#425466" text-anchor="middle">50%</text>
+  <path d="M610 36V214" stroke="#e3e8ee" stroke-width="1"/>
+  <text x="610" y="234" font-size="12" font-weight="400" fill="#425466" text-anchor="middle">100%</text>
+  <text x="20" y="30" font-size="14" font-weight="600" fill="#12263a" text-anchor="start">OpenAI 员工</text>
+  <text x="36" y="61" font-size="14" font-weight="400" fill="#12263a" text-anchor="start">Codex 占输出 token</text>
+  <rect x="270" y="46" width="340.00" height="20" fill="#e8eef5"/>
+  <rect x="270" y="46" width="339.32" height="20" fill="#2a9d8f"/>
+  <text x="620" y="62" font-size="15" font-weight="600" fill="#12263a" text-anchor="start">约 99.8%</text>
+  <text x="20" y="112" font-size="14" font-weight="600" fill="#12263a" text-anchor="start">商业版与企业版客户</text>
+  <text x="36" y="143" font-size="14" font-weight="400" fill="#12263a" text-anchor="start">Codex 占输出 token</text>
+  <rect x="270" y="128" width="340.00" height="20" fill="#e8eef5"/>
+  <rect x="270" y="128" width="215.22" height="20" fill="#2a9d8f"/>
+  <text x="620" y="144" font-size="15" font-weight="600" fill="#12263a" text-anchor="start">63.3%</text>
+  <text x="36" y="187" font-size="14" font-weight="400" fill="#12263a" text-anchor="start">28 天内用过 Codex 的用户</text>
+  <rect x="270" y="172" width="340.00" height="20" fill="#e8eef5"/>
+  <rect x="270" y="172" width="58.82" height="20" fill="#2a9d8f"/>
+  <text x="620" y="188" font-size="15" font-weight="600" fill="#12263a" text-anchor="start">17.3%</text>
+</svg>

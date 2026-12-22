@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="352" viewBox="0 0 720 352" role="img" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14">
+  <title>Four ways to assign work to agents</title>
+  <desc>Clear workflow and verifiable result: delegate. Clear workflow but hard-to-verify result: pilot cautiously. Unclear workflow but verifiable result: use AI for drafting. Neither: keep with people for now.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7d8b99"/></marker>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f3b5c"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a03a3a"/></marker>
+  </defs>
+  <rect width="720" height="352" fill="#ffffff"/>
+  <text x="251" y="28" font-size="14" font-weight="600" fill="#1f3b5c" text-anchor="middle">Result can be verified</text>
+  <text x="553" y="28" font-size="14" font-weight="600" fill="#1f3b5c" text-anchor="middle">Result is hard to verify</text>
+  <text x="56" y="110" font-size="14" font-weight="600" fill="#1f3b5c" text-anchor="middle">Workflow</text>
+  <text x="56" y="130" font-size="14" font-weight="600" fill="#1f3b5c" text-anchor="middle">is clear</text>
+  <text x="56" y="256" font-size="14" font-weight="600" fill="#1f3b5c" text-anchor="middle">Workflow</text>
+  <text x="56" y="276" font-size="14" font-weight="600" fill="#1f3b5c" text-anchor="middle">is unclear</text>
+  <rect x="104" y="46" width="294" height="138" rx="6" fill="#e8eef5" stroke="#1f3b5c" stroke-width="2"/>
+  <text x="251" y="82" font-size="16" font-weight="600" fill="#12263a" text-anchor="middle">Delegate</text>
+  <text x="251" y="112" font-size="13" font-weight="400" fill="#12263a" text-anchor="middle">Agent works alone, person reviews</text>
+  <text x="251" y="135" font-size="13" font-weight="400" fill="#12263a" text-anchor="middle">E.g., customer replies, reconciliation,</text>
+  <text x="251" y="158" font-size="13" font-weight="400" fill="#12263a" text-anchor="middle">report drafts, data queries</text>
+  <rect x="406" y="46" width="294" height="138" rx="6" fill="#ffffff" stroke="#a9b4c0" stroke-width="1"/>
+  <text x="553" y="82" font-size="16" font-weight="600" fill="#12263a" text-anchor="middle">Pilot cautiously</text>
+  <text x="553" y="112" font-size="13" font-weight="400" fill="#12263a" text-anchor="middle">Workflow is clear, review is costly</text>
+  <text x="553" y="135" font-size="13" font-weight="400" fill="#12263a" text-anchor="middle">Start small, review every result</text>
+  <rect x="104" y="192" width="294" height="138" rx="6" fill="#ffffff" stroke="#a9b4c0" stroke-width="1"/>
+  <text x="251" y="228" font-size="16" font-weight="600" fill="#12263a" text-anchor="middle">Use AI for drafting</text>
+  <text x="251" y="258" font-size="13" font-weight="400" fill="#12263a" text-anchor="middle">Tacit knowledge, but checkable</text>
+  <text x="251" y="281" font-size="13" font-weight="400" fill="#12263a" text-anchor="middle">AI drafts and advises, person decides</text>
+  <rect x="406" y="192" width="294" height="138" rx="6" fill="#f7ecd4" stroke="#a03a3a" stroke-width="1"/>
+  <text x="553" y="228" font-size="16" font-weight="600" fill="#12263a" text-anchor="middle">Keep with people for now</text>
+  <text x="553" y="258" font-size="13" font-weight="400" fill="#12263a" text-anchor="middle">AI assists, people stay responsible</text>
+  <text x="553" y="281" font-size="13" font-weight="400" fill="#12263a" text-anchor="middle">E.g., final M&amp;A due diligence review,</text>
+  <text x="553" y="304" font-size="13" font-weight="400" fill="#12263a" text-anchor="middle">unsupervised trading</text>
+</svg>

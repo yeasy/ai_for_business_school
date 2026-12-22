@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="316" viewBox="0 0 720 316" role="img" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14">
+  <title>同一任务的人工成本与智能体成本（美元）</title>
+  <desc>一份研究报告：人工约 1000 美元，智能体 token 约 21 美元，假设另加 2 小时人工验收为 121 美元。一份财报总结：人工约 200 美元，智能体 token 约 2.8 美元。</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7d8b99"/></marker>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f3b5c"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a03a3a"/></marker>
+  </defs>
+  <rect width="720" height="316" fill="#ffffff"/>
+  <rect x="20" y="15" width="12.00" height="12" fill="#4f5d6a"/>
+  <text x="38" y="26" font-size="13" font-weight="400" fill="#12263a" text-anchor="start">人工</text>
+  <rect x="92" y="15" width="12.00" height="12" fill="#2a9d8f"/>
+  <text x="110" y="26" font-size="13" font-weight="400" fill="#12263a" text-anchor="start">智能体 token 费用</text>
+  <text x="700" y="26" font-size="13" font-weight="400" fill="#425466" text-anchor="end">单位：美元</text>
+  <path d="M222 44V300" stroke="#7d8b99" stroke-width="1"/>
+  <text x="20" y="62" font-size="14" font-weight="600" fill="#12263a" text-anchor="start">一份研究报告</text>
+  <text x="36" y="89" font-size="14" font-weight="400" fill="#12263a" text-anchor="start">人工完成</text>
+  <rect x="222" y="74" width="370.00" height="20" fill="#4f5d6a"/>
+  <text x="600" y="90" font-size="15" font-weight="600" fill="#12263a" text-anchor="start">约 1000</text>
+  <text x="36" y="121" font-size="14" font-weight="400" fill="#12263a" text-anchor="start">交给智能体</text>
+  <rect x="222" y="106" width="7.77" height="20" fill="#2a9d8f"/>
+  <text x="237.77" y="122" font-size="15" font-weight="600" fill="#12263a" text-anchor="start">约 21</text>
+  <text x="36" y="153" font-size="14" font-weight="400" fill="#12263a" text-anchor="start">另加 2 小时人工验收</text>
+  <rect x="222" y="138" width="7.77" height="20" fill="#2a9d8f"/>
+  <rect x="229.77" y="138" width="37.00" height="20" fill="#4f5d6a"/>
+  <text x="274.77" y="154" font-size="15" font-weight="600" fill="#12263a" text-anchor="start">121（假设）</text>
+  <text x="20" y="206" font-size="14" font-weight="600" fill="#12263a" text-anchor="start">一份财报总结</text>
+  <text x="36" y="233" font-size="14" font-weight="400" fill="#12263a" text-anchor="start">人工完成</text>
+  <rect x="222" y="218" width="74.00" height="20" fill="#4f5d6a"/>
+  <text x="304" y="234" font-size="15" font-weight="600" fill="#12263a" text-anchor="start">约 200</text>
+  <text x="36" y="265" font-size="14" font-weight="400" fill="#12263a" text-anchor="start">交给智能体</text>
+  <rect x="222" y="250" width="1.04" height="20" fill="#2a9d8f"/>
+  <text x="231.036" y="266" font-size="15" font-weight="600" fill="#12263a" text-anchor="start">约 2.8</text>
+</svg>

@@ -1,38 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="445" viewBox="0 0 920 445" role="img" font-family="Arial, Helvetica, sans-serif">
-  <title>Estimated cost of two tasks in US dollars</title>
-  <rect x="0" y="0" width="920" height="445" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
-  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">Estimated cost of two tasks in US dollars</text>
-  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <rect x="33" y="91" width="18" height="18" fill="#087b74" rx="4" stroke="none" stroke-width="1.5"/>
-  <text x="63" y="108" font-size="21" font-weight="400" fill="#122f4b" text-anchor="start">Agent tokens</text>
-  <rect x="291" y="91" width="18" height="18" fill="#285785" rx="4" stroke="none" stroke-width="1.5"/>
-  <text x="321" y="108" font-size="21" font-weight="400" fill="#122f4b" text-anchor="start">Human labor</text>
-  <path d="M320 140L320 319" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="320" y="349" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">$0</text>
-  <path d="M419 140L419 319" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="419" y="349" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">$200</text>
-  <path d="M518 140L518 319" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="518" y="349" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">$400</text>
-  <path d="M617 140L617 319" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="617" y="349" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">$600</text>
-  <path d="M716 140L716 319" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="716" y="349" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">$800</text>
-  <path d="M815 140L815 319" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="815" y="349" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">$1,000</text>
-  <text x="32" y="196" font-size="23" font-weight="500" fill="#122f4b" text-anchor="start">Research report</text>
-  <path d="M330.39 188L815 188" stroke="#ccd8e3" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <circle cx="330.39" cy="188" r="10" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
-  <text x="330.39" y="170" font-size="22" font-weight="700" fill="#087b74" text-anchor="middle">$21</text>
-  <circle cx="815" cy="188" r="10" fill="#285785" stroke="#ffffff" stroke-width="2"/>
-  <text x="815" y="170" font-size="22" font-weight="700" fill="#285785" text-anchor="middle">$1,000</text>
-  <text x="32" y="285" font-size="23" font-weight="500" fill="#122f4b" text-anchor="start">Financial report</text>
-  <text x="32" y="315" font-size="23" font-weight="500" fill="#122f4b" text-anchor="start">summary</text>
-  <path d="M321.39 292L419 292" stroke="#ccd8e3" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <circle cx="321.39" cy="292" r="10" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
-  <text x="321.39" y="274" font-size="22" font-weight="700" fill="#087b74" text-anchor="middle">$2.80</text>
-  <circle cx="419" cy="292" r="10" fill="#285785" stroke="#ffffff" stroke-width="2"/>
-  <text x="419" y="274" font-size="22" font-weight="700" fill="#285785" text-anchor="middle">$200</text>
-  <path d="M30 377L890 377" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="30" y="402" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">Labor assumes $50 an hour. Agent costs cover tokens only, excluding review, accountability</text>
-  <text x="30" y="427" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">and the cost of redoing failed work. The estimates indicate orders of magnitude.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="316" viewBox="0 0 720 316" role="img" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14">
+  <title>Labor and agent costs for the same tasks (US dollars)</title>
+  <desc>Research report: about $1,000 in labor, about $21 in agent tokens, or $121 assuming two hours of human review. Financial report summary: about $200 in labor or about $2.80 in agent tokens.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7d8b99"/></marker>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f3b5c"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a03a3a"/></marker>
+  </defs>
+  <rect width="720" height="316" fill="#ffffff"/>
+  <rect x="20" y="15" width="12.00" height="12" fill="#4f5d6a"/>
+  <text x="38" y="26" font-size="13" font-weight="400" fill="#12263a" text-anchor="start">Human labor</text>
+  <rect x="138" y="15" width="12.00" height="12" fill="#2a9d8f"/>
+  <text x="156" y="26" font-size="13" font-weight="400" fill="#12263a" text-anchor="start">Agent tokens</text>
+  <text x="700" y="26" font-size="13" font-weight="400" fill="#425466" text-anchor="end">US dollars</text>
+  <path d="M222 44V300" stroke="#7d8b99" stroke-width="1"/>
+  <text x="20" y="62" font-size="14" font-weight="600" fill="#12263a" text-anchor="start">Research report</text>
+  <text x="36" y="89" font-size="14" font-weight="400" fill="#12263a" text-anchor="start">Done by people</text>
+  <rect x="222" y="74" width="370.00" height="20" fill="#4f5d6a"/>
+  <text x="600" y="90" font-size="15" font-weight="600" fill="#12263a" text-anchor="start">about $1,000</text>
+  <text x="36" y="121" font-size="14" font-weight="400" fill="#12263a" text-anchor="start">Done by an agent</text>
+  <rect x="222" y="106" width="7.77" height="20" fill="#2a9d8f"/>
+  <text x="237.77" y="122" font-size="15" font-weight="600" fill="#12263a" text-anchor="start">about $21</text>
+  <text x="36" y="153" font-size="14" font-weight="400" fill="#12263a" text-anchor="start">Agent + 2 hours of review</text>
+  <rect x="222" y="138" width="7.77" height="20" fill="#2a9d8f"/>
+  <rect x="229.77" y="138" width="37.00" height="20" fill="#4f5d6a"/>
+  <text x="274.77" y="154" font-size="15" font-weight="600" fill="#12263a" text-anchor="start">$121 (hypothetical)</text>
+  <text x="20" y="206" font-size="14" font-weight="600" fill="#12263a" text-anchor="start">Financial report summary</text>
+  <text x="36" y="233" font-size="14" font-weight="400" fill="#12263a" text-anchor="start">Done by people</text>
+  <rect x="222" y="218" width="74.00" height="20" fill="#4f5d6a"/>
+  <text x="304" y="234" font-size="15" font-weight="600" fill="#12263a" text-anchor="start">about $200</text>
+  <text x="36" y="265" font-size="14" font-weight="400" fill="#12263a" text-anchor="start">Done by an agent</text>
+  <rect x="222" y="250" width="1.04" height="20" fill="#2a9d8f"/>
+  <text x="231.036" y="266" font-size="15" font-weight="600" fill="#12263a" text-anchor="start">about $2.80</text>
 </svg>

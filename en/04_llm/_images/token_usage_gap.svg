@@ -1,29 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="487" viewBox="0 0 920 487" role="img" font-family="Arial, Helvetica, sans-serif">
-  <title>Token use relative to a standard conversation</title>
-  <desc>Standard conversation 1×, Single agent 4×, Multi-agent system 15×</desc>
-  <rect x="0" y="0" width="920" height="487" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
-  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">Token use relative to a standard conversation</text>
-  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M116 354L889 354" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="100" y="361" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">0×</text>
-  <path d="M116 298.25L889 298.25" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="100" y="305.25" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">4×</text>
-  <path d="M116 242.5L889 242.5" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="100" y="249.5" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">8×</text>
-  <path d="M116 186.75L889 186.75" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="100" y="193.75" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">12×</text>
-  <path d="M116 131L889 131" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="100" y="138" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">16×</text>
-  <rect x="146" y="340.06" width="200" height="13.94" fill="#eaf1f8" rx="0" stroke="#285785" stroke-width="2"/>
-  <text x="246" y="328.06" font-size="28" font-weight="700" fill="#122f4b" text-anchor="middle">1×</text>
-  <text x="246" y="389" font-size="23" font-weight="500" fill="#122f4b" text-anchor="middle">Standard conversation</text>
-  <rect x="402" y="298.25" width="200" height="55.75" fill="#9dbbd6" rx="0" stroke="#285785" stroke-width="2"/>
-  <text x="502" y="286.25" font-size="28" font-weight="700" fill="#122f4b" text-anchor="middle">4×</text>
-  <text x="502" y="389" font-size="23" font-weight="500" fill="#122f4b" text-anchor="middle">Single agent</text>
-  <rect x="658" y="144.94" width="200" height="209.06" fill="#122f4b" rx="0" stroke="#122f4b" stroke-width="2"/>
-  <text x="758" y="132.94" font-size="28" font-weight="700" fill="#122f4b" text-anchor="middle">15×</text>
-  <text x="758" y="389" font-size="23" font-weight="500" fill="#122f4b" text-anchor="middle">Multi-agent system</text>
-  <path d="M30 419L890 419" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="30" y="444" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">Source: Anthropic, June 2025. Approximate figures from internal data.</text>
-  <text x="30" y="469" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">The comparison measures token use. Actual charges depend on pricing.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="170" viewBox="0 0 720 170" role="img" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14">
+  <title>Token use relative to an ordinary conversation</title>
+  <desc>Ordinary conversation 1×, single agent about 4×, multi-agent system about 15×</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7d8b99"/></marker>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f3b5c"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a03a3a"/></marker>
+  </defs>
+  <rect width="720" height="170" fill="#ffffff"/>
+  <path d="M190 14V156" stroke="#7d8b99" stroke-width="1"/>
+  <text x="178" y="41" font-size="14" font-weight="400" fill="#12263a" text-anchor="end">Ordinary conversation</text>
+  <rect x="190" y="24" width="27.00" height="24" fill="#4f5d6a"/>
+  <text x="227" y="42" font-size="15" font-weight="600" fill="#12263a" text-anchor="start">1×</text>
+  <text x="178" y="87" font-size="14" font-weight="400" fill="#12263a" text-anchor="end">Single agent</text>
+  <rect x="190" y="70" width="108.00" height="24" fill="#2a9d8f"/>
+  <text x="308" y="88" font-size="15" font-weight="600" fill="#12263a" text-anchor="start">about 4×</text>
+  <text x="178" y="133" font-size="14" font-weight="400" fill="#12263a" text-anchor="end">Multi-agent system</text>
+  <rect x="190" y="116" width="405.00" height="24" fill="#2a9d8f"/>
+  <text x="605" y="134" font-size="15" font-weight="600" fill="#12263a" text-anchor="start">about 15×</text>
 </svg>
