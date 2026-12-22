@@ -48,8 +48,9 @@
     {
       "id": "EL-01",
       "type": "expected_loss",
-      "title": "风险成本年度期望损失",
+      "title": "风险事故的年度期望损失",
       "inputs": {
+        "probability_period": "year",
         "risk_scenarios": [
           {"name": "错误承诺", "probability": 0.08, "loss": 2000000},
           {"name": "数据泄露", "probability": 0.03, "loss": 5000000},

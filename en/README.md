@@ -16,7 +16,7 @@ AI systems can now do more than recognize images and write text. Agents built on
 
 This book examines what agents can do, why they have become viable, and where companies have succeeded or gone wrong. It covers the technical principles managers need to judge whether a project makes business sense.
 
-The analysis draws on research and industry practice through mid-2026, including government policies and firsthand accounts from manufacturing, finance, retail, and pharmaceuticals.
+The analysis draws on research and industry practice through mid-2026, including government policies and publicly documented cases from manufacturing, finance, retail, and pharmaceuticals.
 
 ## Where to Start
 
@@ -33,8 +33,8 @@ The analysis draws on research and industry practice through mid-2026, including
 Most widely used business textbooks on AI, including *Power and Prediction* and *Competing in the Age of AI*, were written before agents reached a turning point. They focus primarily on predictive AI and platform competition. This book differs in three ways.
 
 1. **AI agents at work**. The book examines how delegating tasks to agents changes costs, organizational structures, and competition. Earlier work on AI in business focused largely on prediction.
-2. **Perspectives from China and abroad**. The book covers Chinese policies, including the “AI Plus” initiative and generative AI regulations, and presents Chinese cases alongside leading international examples. It also examines the backlog of IT modernization work and the data compliance requirements specific to Chinese companies.
-3. **Timeliness and measurement**. Coverage extends through mid-2026. The book explains how each key figure was measured and cites its source. The appendix provides a complete evidence index with credibility ratings.
+2. **Perspectives from China and abroad**. The book covers Chinese policies, including the “AI Plus” initiative and generative AI regulations, and presents Chinese cases alongside leading international examples. It also examines the backlog of IT modernization work at Chinese companies and the data compliance requirements they face.
+3. **Timeliness and measurement**. Coverage extends through mid-2026. The book explains how each key figure was measured and cites its source. The appendix provides an evidence index with reliability ratings.
 
 ### Intended Audience
 
@@ -63,7 +63,7 @@ The book comprises four parts and twelve chapters, followed by an epilogue and a
 - **[Part III. Implementation (Chapters 7–9)](07_value/README.md)** · Draw on industry cases and the practices of companies of different sizes to learn how to assess costs and benefits, check data readiness, launch pilots, and cut losses promptly.
 - **[Part IV. Strategy (Chapters 10–12)](10_strategy/README.md)** · Start by using AI yourself. Learn how to pace investments, report to the board, adapt your organization and develop talent, put governance and compliance into practice, and move toward an AI-native enterprise.
 - **[Epilogue](epilogue.md)** · Industry experience and data are the scarcest prerequisites for competing in the AI era.
-- **[Appendices](13_appendix/README.md)** · Includes a glossary, decision tools, quantitative case exercises and answers, a list of open-source projects, an [Evidence Index for Data and Cases](13_appendix/evidence_index.md), chapter discussion questions, course maps, further reading, and references.
+- **[Appendices](13_appendix/README.md)** · Includes a glossary, decision tools, quantitative case exercises and answers, a list of open-source projects, a [Data and Case Study Evidence Index](13_appendix/evidence_index.md), chapter discussion questions, course maps, further reading, and references.
 
 <details>
 

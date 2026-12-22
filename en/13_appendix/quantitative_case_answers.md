@@ -4,11 +4,11 @@ Each answer corresponds to one set of machine-readable inputs. A correct result 
 
 ### TCO-01
 
-`TCO = Implementation + Data + Monthly model fees × 36 + Monthly platform fees × 36 + Annual operating costs × 3`
+`TCO = Implementation + Data preparation + Monthly model fees × 36 + Monthly platform fees × 36 + Annual operating costs × 3`
 
 `= 600,000 + 400,000 + 30,000 × 36 + 20,000 × 36 + 480,000 × 3 = 4,240,000 yuan`.
 
-The problem excludes compensation for errors, regulatory penalties, reputational damage, and the costs of controlling these risks. An actual project proposal should also include risk costs specific to the use case.
+The problem excludes compensation for errors, regulatory penalties, reputational damage, and the costs of controlling these risks. An actual project proposal should include them for the specific use case. Grouped into the [four cost categories](../07_value/7.3_cost_benefit.md), implementation comes to 2,400,000 yuan (including model and platform fees), data to 400,000 yuan, and operations to 1,440,000 yuan. Data is the smallest of the three categories counted here. Reviewers should ask whether the estimate omits cleaning historical data, standardizing definitions, or business staff time.
 
 ### NPV-01
 
@@ -24,7 +24,7 @@ Monthly net benefit `= 180,000 - 60,000 = 120,000 yuan`. Since `800,000 / 120,00
 
 `Expected loss = 0.08 × 2,000,000 + 0.03 × 5,000,000 + 0.20 × 300,000 = 370,000 yuan/year`.
 
-The expected value is useful for annual budgeting, but it can obscure the risk of rare, severe losses. The company still needs to specify a loss limit per incident, human review requirements, insurance coverage or reserves, and conditions that trigger shutdown and exit.
+The expected value is useful for annual budgeting, but it obscures the risk of rare, severe losses. A single data breach would cost 5,000,000 yuan, about 13.5 times the expected value. The company still needs to specify a loss limit per incident, human review requirements, insurance coverage or reserves, and conditions that trigger shutdown and exit.
 
 ### Suggested Scoring
 
