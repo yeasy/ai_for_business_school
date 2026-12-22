@@ -53,13 +53,13 @@ Four cost categories, in no fixed order of size:
 | Cost | What it covers | What to watch for |
 |---|---|---|
 | ① Implementation | Model usage or licensing, application development, system integration | The most visible item in a quote, but not the whole investment |
-| ② Data | Cleaning, governance, integration, access rights review | Grows as existing records get weaker and often exceeds the others (see [9.2](../09_landing/9.2_data_readiness.md)) |
+| ② Data | Cleaning, governance, integration, access rights review | Grows as the data foundation gets weaker and often exceeds the others (see [9.2](../09_landing/9.2_data_readiness.md)) |
 | ③ Operations | Monitoring, evaluation, version updates, knowledge base maintenance, human spot checks | The easiest to underestimate. Overlooking it can turn a promising pilot into a loss as deployment expands. |
 | ④ Risk | Compensation claims, regulatory penalties, security incidents, reputational damage | Treat these as tail risks. Set aside reserves as an insurer would, and never assume zero cost. |
 
 Three types of benefits, in increasing order of potential value: **Cost savings** materialize fastest and make a good first objective and a useful benchmark for cutting losses. **Faster turnaround** often delivers more value than labor savings. To see that value, translate shorter cycles into business outcomes such as close rates or loss exposure. **Revenue growth and stronger competitive barriers** offer the greatest upside and take the longest to achieve. Once realized, they are the hardest for competitors to match.
 
-Two principles for running the numbers: Use a full life-cycle view (calculate cumulative results over roughly three years and avoid extrapolating from the first month). Distinguish expenses from assets (data governance investments can serve multiple use cases, so the cost allocated to each falls as the number of use cases grows). Three common errors are comparing cost savings with implementation costs alone (which systematically overstates ROI), omitting operating costs, and assigning zero cost to risk. After launch, review the **cost per accepted outcome** every month: the sum of all four cost categories divided by the number of business outcomes that passed acceptance review in the same period.
+Two principles for running the numbers: Use a full life-cycle view (calculate cumulative results over roughly three years and avoid extrapolating from the first month). Distinguish expenses from assets (data governance investments can serve multiple use cases, so the cost allocated to each falls as the number of use cases grows). Three common errors are comparing cost savings with initial implementation costs alone (which systematically overstates ROI), omitting operating costs, and assigning zero cost to risk. After launch, review the **cost per accepted outcome** every month: the sum of all four cost categories divided by the number of business outcomes that passed acceptance review in the same period.
 
 Quick reference for the three budget tiers (rough benchmarks as of mid-2026 for enterprise projects in China built on existing foundation models. Do not use these figures as the basis for a quote):
 
@@ -173,7 +173,7 @@ An AI portfolio in which no project has ever been stopped should concern the boa
 
 ### Three Tests for Genuine Needs
 
-Source: [7.5 Real Opportunities and Imagined Needs](../07_value/7.5_real_vs_fake.md). Assess capabilities first, then economics. For use cases that pass both screens, use the 2×2 matrix to decide whether to build or buy. Include hard-to-verify use cases too. Defer low-impact cases and consider a small pilot for high-impact ones. Both screens are mandatory before production.
+Source: [7.5 Real Opportunities and Imagined Needs](../07_value/7.5_real_vs_fake.md). Assess capabilities first, then economics. For use cases that pass both screens, use the 2×2 matrix to decide whether to build or buy. Include hard-to-verify use cases too. Defer low-impact cases and consider a small pilot for high-impact ones. Where the workflow is hard to specify but the result can be checked, have AI produce drafts and let a person finalize them. Both screens are mandatory before production.
 
 The two screens:
 
@@ -186,9 +186,9 @@ The three economic tests:
 
 | Test | What to ask | What it determines |
 |---|---|---|
-| Frequency | How many times a year does this process run? | Scale of benefits: Repetition spreads fixed costs over more cases and feeds the data flywheel. |
+| Frequency | How many times a year does this process run, and what does each run net? | Scale of benefits: Repetition spreads fixed costs over more cases and feeds the data flywheel. |
 | Structure | Are the inputs, outputs, and rules clear? | Cost: The less standardized the work, the harder it is to control implementation and operating costs. |
-| Auditability | Is there a record of the process, and can we trace errors and assign responsibility? | Risk limits: Without an audit trail, there is no way to cap risk costs. |
+| Auditability | Is there a record of the process, and can we trace errors and assign responsibility? | Risk limits: Without an audit trail, there is no way to estimate risk costs. |
 
 Four common examples of false needs: Letting a language model make investment decisions directly (fails the second and third tests). A showcase project built solely for a demo (its only output is a press release). An “all-purpose assistant” with no clear scope (if you can ask it anything, you cannot verify everything it does). A large platform launched before the data is ready (spending a full-scale deployment budget to learn what a pilot could tell you).
 
