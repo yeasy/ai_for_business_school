@@ -60,7 +60,7 @@
 - 【官方】Microsoft：GraphRAG 项目文档，2024 年。<https://microsoft.github.io/graphrag/>
 - 【机构】Linux Foundation：《Linux Foundation Launches the Agent2Agent Protocol Project》（新闻稿），2025 年。<https://www.linuxfoundation.org/press/linux-foundation-launches-the-agent2agent-protocol-project-to-enable-secure-intelligent-communication-between-ai-agents>
 - 【机构】Linux Foundation：《A2A Protocol Surpasses 150 Organizations, Lands in Major Cloud Platforms》（一周年新闻稿），2026 年。<https://www.linuxfoundation.org/press/a2a-protocol-surpasses-150-organizations-lands-in-major-cloud-platforms-and-sees-enterprise-production-use-in-first-year>
-- 【机构】OWASP GenAI Security Project：《OWASP Top 10 for LLM Applications》（2025 版）。<https://genai.owasp.org/llm-top-10/>
+- 【机构】OWASP GenAI Security Project：《OWASP Top 10 for LLM Applications》（2026 版）。<https://genai.owasp.org/top-10-for-llm-applications-2026/>
 - 【机构】Invariant Labs：《MCP Security Notification: Tool Poisoning Attacks》（安全研究博客），2025 年。<https://invariantlabs.ai/blog/mcp-security-notification-tool-poisoning-attacks>
 - 【媒体】Willison, S.：《The lethal trifecta for AI agents》（个人技术博客），2025 年。<https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/>
 - 【论文】Shojaee, P. 等（Apple）：《The Illusion of Thinking》（推理模型高复杂度下准确率坍塌，有争议），2025 年。<https://machinelearning.apple.com/research/illusion-of-thinking>

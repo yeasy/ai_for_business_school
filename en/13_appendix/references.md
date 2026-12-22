@@ -60,7 +60,7 @@ Three notes on these references. First, the links were accessible when the manus
 - [Official] Microsoft. GraphRAG project documentation, 2024. <https://microsoft.github.io/graphrag/>
 - [Institution] Linux Foundation. “Linux Foundation Launches the Agent2Agent Protocol Project” (press release), 2025. <https://www.linuxfoundation.org/press/linux-foundation-launches-the-agent2agent-protocol-project-to-enable-secure-intelligent-communication-between-ai-agents>
 - [Institution] Linux Foundation. “A2A Protocol Surpasses 150 Organizations, Lands in Major Cloud Platforms” (first-anniversary press release), 2026. <https://www.linuxfoundation.org/press/a2a-protocol-surpasses-150-organizations-lands-in-major-cloud-platforms-and-sees-enterprise-production-use-in-first-year>
-- [Institution] OWASP GenAI Security Project. “OWASP Top 10 for LLM Applications” (2025 edition). <https://genai.owasp.org/llm-top-10/>
+- [Institution] OWASP GenAI Security Project. “OWASP Top 10 for LLM Applications” (2026 edition). <https://genai.owasp.org/top-10-for-llm-applications-2026/>
 - [Institution] Invariant Labs. “MCP Security Notification: Tool Poisoning Attacks” (security research blog), 2025. <https://invariantlabs.ai/blog/mcp-security-notification-tool-poisoning-attacks>
 - [Media] Willison, S. “The lethal trifecta for AI agents” (personal technical blog), 2025. <https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/>
 - [Paper] Shojaee, P., et al. (Apple). “The Illusion of Thinking” (disputed finding that reasoning model accuracy collapses at high levels of task complexity), 2025. <https://machinelearning.apple.com/research/illusion-of-thinking>
