@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="524" viewBox="0 0 720 524" role="img" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <title>三类攻击入口与四道技术防线</title>
+  <desc>直接注入、间接注入和工具投毒从输入侧进入。注入检测与内容隔离、最小权限、沙箱隔离、人工审批四道防线逐级收窄，表示可能造成的损害逐级减小，最后留痕执行，可逆动作可回滚。</desc>
+  <rect width="720" height="524" fill="#FFFFFF"/>
+  <g>
+  <rect x="20" y="10" width="216" height="56" rx="4" fill="#f7ecd4" stroke="#a03a3a" stroke-width="1.2"/>
+  <text x="128" y="34.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">直接注入</text>
+  <text x="128" y="52.3" font-size="12.5" fill="#525252" text-anchor="middle">用户当面输入恶意指令</text>
+  </g>
+  <polygon points="128,98 124.2,89.5 131.8,89.5" fill="#a03a3a"/>
+  <path d="M128 66L128 90.5" fill="none" stroke="#a03a3a" stroke-width="1.2"/>
+  <g>
+  <rect x="252" y="10" width="216" height="56" rx="4" fill="#f7ecd4" stroke="#a03a3a" stroke-width="1.2"/>
+  <text x="360" y="34.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">间接注入</text>
+  <text x="360" y="52.3" font-size="12.5" fill="#525252" text-anchor="middle">网页、邮件、文档暗藏指令</text>
+  </g>
+  <polygon points="360,98 356.2,89.5 363.8,89.5" fill="#a03a3a"/>
+  <path d="M360 66L360 90.5" fill="none" stroke="#a03a3a" stroke-width="1.2"/>
+  <g>
+  <rect x="484" y="10" width="216" height="56" rx="4" fill="#f7ecd4" stroke="#a03a3a" stroke-width="1.2"/>
+  <text x="592" y="34.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">工具投毒</text>
+  <text x="592" y="52.3" font-size="12.5" fill="#525252" text-anchor="middle">工具描述里埋藏指令</text>
+  </g>
+  <polygon points="592,98 588.2,89.5 595.8,89.5" fill="#a03a3a"/>
+  <path d="M592 66L592 90.5" fill="none" stroke="#a03a3a" stroke-width="1.2"/>
+  <g>
+  <rect x="20" y="98" width="680" height="56" rx="4" fill="#e8eef5" stroke="#1f3b5c" stroke-width="1.2"/>
+  <text x="360" y="122.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">防线一：注入检测与内容隔离</text>
+  <text x="360" y="140.3" font-size="12.5" fill="#525252" text-anchor="middle">把待处理的材料与要执行的指令分开；检测做不到百分之百</text>
+  </g>
+  <g>
+  <rect x="70" y="238" width="580" height="56" rx="4" fill="#e8eef5" stroke="#1f3b5c" stroke-width="1.2"/>
+  <text x="360" y="262.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">防线二：最小权限</text>
+  <text x="360" y="280.3" font-size="12.5" fill="#525252" text-anchor="middle">限定能读什么、能动什么；只读优先，高危工具默认不接</text>
+  </g>
+  <g>
+  <rect x="120" y="320" width="480" height="56" rx="4" fill="#e8eef5" stroke="#1f3b5c" stroke-width="1.2"/>
+  <text x="360" y="344.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">防线三：沙箱隔离</text>
+  <text x="360" y="362.3" font-size="12.5" fill="#525252" text-anchor="middle">与生产系统隔离，网络出口走白名单</text>
+  </g>
+  <g>
+  <rect x="170" y="402" width="380" height="56" rx="4" fill="#e8eef5" stroke="#1f3b5c" stroke-width="1.2"/>
+  <text x="360" y="426.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">防线四：人工审批</text>
+  <text x="360" y="444.3" font-size="12.5" fill="#525252" text-anchor="middle">付款、签约、外发、批量删除，默认等人批准</text>
+  </g>
+  <g>
+  <rect x="220" y="180" width="280" height="32" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="360" y="200.7" font-size="13" fill="#12263a" text-anchor="middle">模型推理，提出行动请求</text>
+  </g>
+  <polygon points="360,180 356.2,171.5 363.8,171.5" fill="#8D8D8D"/>
+  <path d="M360 154L360 172.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="360,238 356.2,229.5 363.8,229.5" fill="#8D8D8D"/>
+  <path d="M360 212L360 230.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="360,320 356.2,311.5 363.8,311.5" fill="#8D8D8D"/>
+  <path d="M360 294L360 312.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="360,402 356.2,393.5 363.8,393.5" fill="#8D8D8D"/>
+  <path d="M360 376L360 394.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="360,484 356.2,475.5 363.8,475.5" fill="#8D8D8D"/>
+  <path d="M360 458L360 476.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <g>
+  <rect x="230" y="484" width="260" height="32" rx="16" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="360" y="504.7" font-size="13" fill="#12263a" text-anchor="middle">留痕执行，可逆动作可回滚</text>
+  </g>
+  <polygon points="40,440 36.2,431.5 43.8,431.5" fill="#7d8fa1"/>
+  <path d="M40 250L40 432.5" fill="none" stroke="#7d8fa1" stroke-width="1.2"/>
+  <text x="20" y="465.5" font-size="13" fill="#12263a">可能造成的损害</text>
+  <text x="20" y="483.8" font-size="13" fill="#12263a">逐级缩小</text>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" font-family="Inter, Helvetica, Arial, sans-serif">
+  <title>Matching data levels to deployment options</title>
+  <desc>Public data uses a public cloud API. Internal data uses a public cloud API with an enterprise agreement. Sensitive data goes to a public or private cloud if it can be reliably de-identified, otherwise to a private cloud or dedicated instance. Core data uses privately deployed open-source models and stays in the company’s own or a dedicated environment.</desc>
+  <rect width="720" height="400" fill="#FFFFFF"/>
+  <text x="116" y="23" font-size="14" fill="#525252" font-weight="600" text-anchor="middle">Data in the use case</text>
+  <text x="586" y="23" font-size="14" fill="#525252" font-weight="600" text-anchor="middle">Deployment</text>
+  <g>
+  <rect x="10" y="38" width="212" height="58" rx="4" fill="#FFFFFF" stroke="#8fa3b8" stroke-width="1"/>
+  <text x="116" y="63.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Public</text>
+  <text x="116" y="81.3" font-size="12.5" fill="#525252" text-anchor="middle">website, product materials</text>
+  </g>
+  <g>
+  <rect x="10" y="112" width="212" height="58" rx="4" fill="#f3f6fa" stroke="#6f88a3" stroke-width="1"/>
+  <text x="116" y="137.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Internal</text>
+  <text x="116" y="155.3" font-size="12.5" fill="#525252" text-anchor="middle">routine business documents</text>
+  </g>
+  <g>
+  <rect x="10" y="218" width="212" height="58" rx="4" fill="#e4ebf3" stroke="#456487" stroke-width="1"/>
+  <text x="116" y="243.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Sensitive</text>
+  <text x="116" y="261.3" font-size="12.5" fill="#525252" text-anchor="middle">customers, finance, contracts</text>
+  </g>
+  <g>
+  <rect x="10" y="330" width="212" height="58" rx="4" fill="#cfdbe8" stroke="#1f3b5c" stroke-width="1.5"/>
+  <text x="116" y="355.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Core</text>
+  <text x="116" y="373.3" font-size="12.5" fill="#525252" text-anchor="middle">formulas, regulated data</text>
+  </g>
+  <g>
+  <rect x="462" y="38" width="248" height="58" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="586" y="63.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Public cloud API</text>
+  <text x="586" y="81.3" font-size="12.5" fill="#525252" text-anchor="middle">latest models, lowest upfront cost</text>
+  </g>
+  <g>
+  <rect x="462" y="112" width="248" height="58" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="586" y="137.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Public API + enterprise agreement</text>
+  <text x="586" y="155.3" font-size="12.5" fill="#525252" text-anchor="middle">no training on data, encryption</text>
+  </g>
+  <g>
+  <rect x="462" y="186" width="248" height="54" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="586" y="209.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Public or private cloud</text>
+  <text x="586" y="227.3" font-size="12.5" fill="#525252" text-anchor="middle">handled at the lower level</text>
+  </g>
+  <g>
+  <rect x="462" y="254" width="248" height="54" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="586" y="277.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Private cloud / dedicated instance</text>
+  <text x="586" y="295.3" font-size="12.5" fill="#525252" text-anchor="middle">isolation, audit, private network</text>
+  </g>
+  <g>
+  <rect x="462" y="330" width="248" height="66" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="586" y="350.3" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Private open-source model</text>
+  <text x="586" y="368.4" font-size="12.5" fill="#525252" text-anchor="middle">data stays in the company’s own</text>
+  <text x="586" y="386.2" font-size="12.5" fill="#525252" text-anchor="middle">or a dedicated environment</text>
+  </g>
+  <g>
+  <polygon points="272,218 376,218 392,247 376,276 272,276 256,247" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="324" y="242.1" font-size="14" fill="#12263a" text-anchor="middle">Reliably</text>
+  <text x="324" y="261.8" font-size="14" fill="#12263a" text-anchor="middle">de-identified?</text>
+  </g>
+  <polygon points="462,67 453.5,70.8 453.5,63.2" fill="#8D8D8D"/>
+  <path d="M222 67L454.5 67" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="462,141 453.5,144.8 453.5,137.2" fill="#8D8D8D"/>
+  <path d="M222 141L454.5 141" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="462,359 453.5,362.8 453.5,355.2" fill="#8D8D8D"/>
+  <path d="M222 359L454.5 359" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="256,247 247.5,250.8 247.5,243.2" fill="#8D8D8D"/>
+  <path d="M222 247L248.5 247" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="462,213 453.5,216.8 453.5,209.2" fill="#8D8D8D"/>
+  <path d="M392 247L410 247Q416 247 416 241L416 219Q416 213 422 213L454.5 213" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="462,281 453.5,284.8 453.5,277.2" fill="#8D8D8D"/>
+  <path d="M392 247L410 247Q416 247 416 253L416 275Q416 281 422 281L454.5 281" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <text x="438" y="205.5" font-size="12.5" fill="#12263a" text-anchor="middle">yes</text>
+  <text x="438" y="299.5" font-size="12.5" fill="#12263a" text-anchor="middle">no</text>
+</svg>

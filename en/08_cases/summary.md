@@ -9,4 +9,4 @@
 - **Klarna (8.5).** Average satisfaction hides a minority of complex tickets. Set a cost target and a quality floor together, track quality by ticket complexity, and always keep a path to a person.
 - **Scale (8.6).** Giants build their own platforms, midsize companies work with vendors and change little, and small businesses start with SaaS subscriptions. At every size, keep control of data, processes, and evaluation decisions.
 
-The advice for midsize companies in each section has four steps in common. Start with one problem, organize knowledge and data first, work with vendors, and keep control of data and evaluation.
+Taken together, the advice for midsize companies comes down to four steps. Start with one problem, organize knowledge and data first, work with vendors, and keep control of data and evaluation.

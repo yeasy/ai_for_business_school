@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="524" viewBox="0 0 720 524" role="img" font-family="Inter, Helvetica, Arial, sans-serif">
+  <title>Three attack vectors and four layers of defense</title>
+  <desc>Direct injection, indirect injection, and tool poisoning enter through the input. Injection detection and isolation, least privilege, sandboxing, and human approval narrow in turn to show that possible damage shrinks at each layer. Actions are then executed and logged, and reversible ones can be rolled back.</desc>
+  <rect width="720" height="524" fill="#FFFFFF"/>
+  <g>
+  <rect x="20" y="10" width="216" height="56" rx="4" fill="#f7ecd4" stroke="#a03a3a" stroke-width="1.2"/>
+  <text x="128" y="34.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Direct injection</text>
+  <text x="128" y="52.3" font-size="12.5" fill="#525252" text-anchor="middle">malicious user input</text>
+  </g>
+  <polygon points="128,98 124.2,89.5 131.8,89.5" fill="#a03a3a"/>
+  <path d="M128 66L128 90.5" fill="none" stroke="#a03a3a" stroke-width="1.2"/>
+  <g>
+  <rect x="252" y="10" width="216" height="56" rx="4" fill="#f7ecd4" stroke="#a03a3a" stroke-width="1.2"/>
+  <text x="360" y="34.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Indirect injection</text>
+  <text x="360" y="52.3" font-size="12.5" fill="#525252" text-anchor="middle">hidden in pages, email, files</text>
+  </g>
+  <polygon points="360,98 356.2,89.5 363.8,89.5" fill="#a03a3a"/>
+  <path d="M360 66L360 90.5" fill="none" stroke="#a03a3a" stroke-width="1.2"/>
+  <g>
+  <rect x="484" y="10" width="216" height="56" rx="4" fill="#f7ecd4" stroke="#a03a3a" stroke-width="1.2"/>
+  <text x="592" y="34.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Tool poisoning</text>
+  <text x="592" y="52.3" font-size="12.5" fill="#525252" text-anchor="middle">hidden in tool descriptions</text>
+  </g>
+  <polygon points="592,98 588.2,89.5 595.8,89.5" fill="#a03a3a"/>
+  <path d="M592 66L592 90.5" fill="none" stroke="#a03a3a" stroke-width="1.2"/>
+  <g>
+  <rect x="20" y="98" width="680" height="56" rx="4" fill="#e8eef5" stroke="#1f3b5c" stroke-width="1.2"/>
+  <text x="360" y="122.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Layer 1: Injection detection and content isolation</text>
+  <text x="360" y="140.3" font-size="12.5" fill="#525252" text-anchor="middle">keeps material apart from instructions; detection is never 100% effective</text>
+  </g>
+  <g>
+  <rect x="70" y="238" width="580" height="56" rx="4" fill="#e8eef5" stroke="#1f3b5c" stroke-width="1.2"/>
+  <text x="360" y="262.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Layer 2: Least privilege</text>
+  <text x="360" y="280.3" font-size="12.5" fill="#525252" text-anchor="middle">limits what the agent can read or change; read-only first</text>
+  </g>
+  <g>
+  <rect x="120" y="320" width="480" height="56" rx="4" fill="#e8eef5" stroke="#1f3b5c" stroke-width="1.2"/>
+  <text x="360" y="344.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Layer 3: Sandboxing</text>
+  <text x="360" y="362.3" font-size="12.5" fill="#525252" text-anchor="middle">isolated from production; allowlisted network access</text>
+  </g>
+  <g>
+  <rect x="170" y="402" width="380" height="56" rx="4" fill="#e8eef5" stroke="#1f3b5c" stroke-width="1.2"/>
+  <text x="360" y="426.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Layer 4: Human approval</text>
+  <text x="360" y="444.3" font-size="12.5" fill="#525252" text-anchor="middle">irreversible actions wait for approval by default</text>
+  </g>
+  <g>
+  <rect x="220" y="180" width="280" height="32" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="360" y="200.7" font-size="13" fill="#12263a" text-anchor="middle">The model reasons and requests an action</text>
+  </g>
+  <polygon points="360,180 356.2,171.5 363.8,171.5" fill="#8D8D8D"/>
+  <path d="M360 154L360 172.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="360,238 356.2,229.5 363.8,229.5" fill="#8D8D8D"/>
+  <path d="M360 212L360 230.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="360,320 356.2,311.5 363.8,311.5" fill="#8D8D8D"/>
+  <path d="M360 294L360 312.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="360,402 356.2,393.5 363.8,393.5" fill="#8D8D8D"/>
+  <path d="M360 376L360 394.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="360,484 356.2,475.5 363.8,475.5" fill="#8D8D8D"/>
+  <path d="M360 458L360 476.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <g>
+  <rect x="230" y="484" width="260" height="32" rx="16" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="360" y="504.7" font-size="13" fill="#12263a" text-anchor="middle">Logged, with rollback where possible</text>
+  </g>
+  <polygon points="40,440 36.2,431.5 43.8,431.5" fill="#7d8fa1"/>
+  <path d="M40 250L40 432.5" fill="none" stroke="#7d8fa1" stroke-width="1.2"/>
+  <text x="20" y="465.5" font-size="13" fill="#12263a">Possible damage</text>
+  <text x="20" y="483.8" font-size="13" fill="#12263a">shrinks at each layer</text>
+</svg>

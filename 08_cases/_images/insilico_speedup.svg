@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="206" viewBox="0 0 720 206" role="img" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <title>从提出靶点到提名临床前候选化合物的耗时</title>
+  <desc>英矽智能 IPF 管线不到 18 个月；传统路径按公司 2026 年公告为 30 至 48 个月，按招股书引用的资料约 54 个月。</desc>
+  <rect width="720" height="206" fill="#FFFFFF"/>
+  <text x="10" y="22.7" font-size="13" fill="#525252">从提出靶点到提名临床前候选化合物的耗时（月）</text>
+  <text x="196" y="196.3" font-size="12" fill="#525252" text-anchor="middle">0</text>
+  <path d="M280 36L280 180" fill="none" stroke="#DDE1E6" stroke-width="1"/>
+  <text x="280" y="196.3" font-size="12" fill="#525252" text-anchor="middle">12</text>
+  <path d="M364 36L364 180" fill="none" stroke="#DDE1E6" stroke-width="1"/>
+  <text x="364" y="196.3" font-size="12" fill="#525252" text-anchor="middle">24</text>
+  <path d="M448 36L448 180" fill="none" stroke="#DDE1E6" stroke-width="1"/>
+  <text x="448" y="196.3" font-size="12" fill="#525252" text-anchor="middle">36</text>
+  <path d="M532 36L532 180" fill="none" stroke="#DDE1E6" stroke-width="1"/>
+  <text x="532" y="196.3" font-size="12" fill="#525252" text-anchor="middle">48</text>
+  <path d="M616 36L616 180" fill="none" stroke="#DDE1E6" stroke-width="1"/>
+  <text x="616" y="196.3" font-size="12" fill="#525252" text-anchor="middle">60</text>
+  <text x="184" y="59" font-size="14" fill="#12263a" text-anchor="end">英矽智能 IPF 管线</text>
+  <text x="184" y="98.5" font-size="14" fill="#12263a" text-anchor="end">传统路径</text>
+  <text x="184" y="116.1" font-size="12" fill="#525252" text-anchor="end">公司 2026 年公告</text>
+  <text x="184" y="146.5" font-size="14" fill="#12263a" text-anchor="end">传统路径</text>
+  <text x="184" y="164.1" font-size="12" fill="#525252" text-anchor="end">招股书引弗若斯特沙利文</text>
+  <path d="M196 42H318Q322 42 322 46V62Q322 66 318 66H196Z" fill="#1f3b5c"/>
+  <text x="332" y="59" font-size="14" fill="#12263a" font-weight="600" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" paint-order="stroke">不到 18</text>
+  <rect x="196" y="90" width="209" height="24" fill="#b4c1ce"/>
+  <path d="M407 90H528Q532 90 532 94V110Q532 114 528 114H407Z" fill="#dbe2e9"/>
+  <text x="542" y="107" font-size="14" fill="#12263a" font-weight="600" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" paint-order="stroke">30–48</text>
+  <path d="M196 138H570Q574 138 574 142V158Q574 162 570 162H196Z" fill="#b4c1ce"/>
+  <text x="584" y="155" font-size="14" fill="#12263a" font-weight="600" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" paint-order="stroke">约 54</text>
+  <path d="M196 36L196 180" fill="none" stroke="#8D8D8D" stroke-width="1"/>
+</svg>

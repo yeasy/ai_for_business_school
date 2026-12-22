@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="372" viewBox="0 0 720 372" role="img" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <title>检索增强生成的两段流程</title>
+  <desc>离线阶段把企业文档切分、编码后存入向量索引库；在线阶段用同一嵌入模型编码问题，到索引库检索，重排序后把片段连同问题交给模型，生成带引用的回答。检索递错材料时，回答也会出错。</desc>
+  <rect width="720" height="372" fill="#FFFFFF"/>
+  <rect x="10" y="10" width="700" height="130" rx="4" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+  <text x="26" y="35" font-size="14" fill="#525252" font-weight="600">离线：知识入库</text>
+  <g>
+  <rect x="24" y="48" width="118" height="70" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="83" y="79.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">企业文档</text>
+  <text x="83" y="97.3" font-size="12.5" fill="#525252" text-anchor="middle">制度、手册、合同</text>
+  </g>
+  <g>
+  <rect x="162.5" y="48" width="118" height="70" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="221.5" y="79.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">切分并编码</text>
+  <text x="221.5" y="97.3" font-size="12.5" fill="#525252" text-anchor="middle">用嵌入模型</text>
+  </g>
+  <g>
+  <path d="M301 51A59 7 0 0 1 419 51V115A59 7 0 0 1 301 115Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <path d="M301 51A59 7 0 0 0 419 51" fill="none" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="360" y="83.7" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">向量索引库</text>
+  <text x="360" y="101.8" font-size="12.5" fill="#525252" text-anchor="middle">按语义检索</text>
+  </g>
+  <g>
+  <rect x="443.5" y="38" width="252.5" height="92" rx="4" fill="#f7ecd4" stroke="#a03a3a" stroke-width="1.2"/>
+  <text x="569.8" y="63.1" font-size="13" fill="#12263a" font-weight="600" text-anchor="middle">检索递错材料的常见原因</text>
+  <text x="569.8" y="80.4" font-size="12" fill="#525252" text-anchor="middle">过期制度没有下架</text>
+  <text x="569.8" y="97.4" font-size="12" fill="#525252" text-anchor="middle">两份文档口径冲突</text>
+  <text x="569.8" y="114.5" font-size="12" fill="#525252" text-anchor="middle">表格被切得语义破碎</text>
+  </g>
+  <rect x="10" y="182" width="700" height="180" rx="4" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+  <text x="26" y="207" font-size="14" fill="#525252" font-weight="600">在线：检索生成</text>
+  <g>
+  <rect x="24" y="218" width="118" height="76" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="83" y="252.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">用户提问</text>
+  <text x="83" y="270.3" font-size="12.5" fill="#525252" text-anchor="middle">员工或客户</text>
+  </g>
+  <g>
+  <rect x="162.5" y="218" width="118" height="76" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="221.5" y="252.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">编码问题</text>
+  <text x="221.5" y="270.3" font-size="12.5" fill="#525252" text-anchor="middle">同一嵌入模型</text>
+  </g>
+  <g>
+  <rect x="301" y="218" width="118" height="76" rx="4" fill="#e8eef5" stroke="#1f3b5c" stroke-width="2"/>
+  <text x="360" y="243.3" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">检索相关片段</text>
+  <text x="360" y="261.4" font-size="12.5" fill="#525252" text-anchor="middle">按语义相似度</text>
+  <text x="360" y="279.2" font-size="12.5" fill="#525252" text-anchor="middle">可叠加关键词</text>
+  </g>
+  <g>
+  <rect x="439.5" y="218" width="118" height="76" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="498.5" y="252.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">重排序</text>
+  <text x="498.5" y="270.3" font-size="12.5" fill="#525252" text-anchor="middle">选出最相关片段</text>
+  </g>
+  <g>
+  <rect x="578" y="218" width="118" height="76" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="637" y="252.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">模型生成回答</text>
+  <text x="637" y="270.3" font-size="12.5" fill="#525252" text-anchor="middle">附引用出处</text>
+  </g>
+  <polygon points="162.5,83 154,86.8 154,79.2" fill="#8D8D8D"/>
+  <path d="M142 83L155 83" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="301,83 292.5,86.8 292.5,79.2" fill="#8D8D8D"/>
+  <path d="M280.5 83L293.5 83" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="162.5,256 154,259.8 154,252.2" fill="#8D8D8D"/>
+  <path d="M142 256L155 256" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="301,256 292.5,259.8 292.5,252.2" fill="#8D8D8D"/>
+  <path d="M280.5 256L293.5 256" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="439.5,256 431,259.8 431,252.2" fill="#8D8D8D"/>
+  <path d="M419 256L432 256" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="578,256 569.5,259.8 569.5,252.2" fill="#8D8D8D"/>
+  <path d="M557.5 256L570.5 256" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="360,218 356.2,209.5 363.8,209.5" fill="#8D8D8D"/>
+  <path d="M360 122L360 210.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <text x="370" y="165.5" font-size="12.5" fill="#12263a">提供候选片段</text>
+  <polygon points="637,294 640.8,302.5 633.2,302.5" fill="#8D8D8D"/>
+  <path d="M83 294L83 330Q83 336 89 336L631 336Q637 336 637 330L637 301.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <text x="360" y="340.5" font-size="12.5" fill="#12263a" text-anchor="middle" stroke="#F7F8FA" stroke-width="5" stroke-linejoin="round" paint-order="stroke">问题与片段一起拼入模型上下文</text>
+</svg>

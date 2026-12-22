@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="348" viewBox="0 0 720 348" role="img" font-family="Inter, Helvetica, Arial, sans-serif">
+  <title>How MCP and A2A divide the work on one customer order</title>
+  <desc>Sales, supply chain, and finance agents work together through A2A: sales asks supply chain for a delivery date, and supply chain asks finance for a credit check. Each agent uses MCP to query its own system for contract terms, inventory, and credit limits.</desc>
+  <rect width="720" height="348" fill="#FFFFFF"/>
+  <g>
+  <rect x="34" y="10" width="148" height="34" rx="17" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="108" y="31.7" font-size="13" fill="#12263a" text-anchor="middle">Major customer order</text>
+  </g>
+  <rect x="10" y="72" width="700" height="100" rx="4" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+  <rect x="10" y="248" width="700" height="90" rx="4" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+  <g>
+  <rect x="34" y="100" width="148" height="48" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="108" y="129" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Sales agent</text>
+  </g>
+  <g>
+  <rect x="34" y="268" width="148" height="48" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="108" y="297" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">CRM system</text>
+  </g>
+  <polygon points="108,268 104.2,259.5 111.8,259.5" fill="#1f3b5c"/>
+  <path d="M108 148L108 260.5" fill="none" stroke="#1f3b5c" stroke-width="1.8"/>
+  <text x="118" y="204.7" font-size="13" fill="#12263a" font-weight="600">MCP</text>
+  <text x="118" y="223.5" font-size="12.5" fill="#12263a">contract terms</text>
+  <g>
+  <rect x="286" y="100" width="148" height="48" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="360" y="129" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Supply chain agent</text>
+  </g>
+  <g>
+  <rect x="286" y="268" width="148" height="48" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="360" y="297" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">ERP and inventory</text>
+  </g>
+  <polygon points="360,268 356.2,259.5 363.8,259.5" fill="#1f3b5c"/>
+  <path d="M360 148L360 260.5" fill="none" stroke="#1f3b5c" stroke-width="1.8"/>
+  <text x="370" y="204.7" font-size="13" fill="#12263a" font-weight="600">MCP</text>
+  <text x="370" y="223.5" font-size="12.5" fill="#12263a">inventory</text>
+  <g>
+  <rect x="538" y="100" width="148" height="48" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="612" y="129" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Finance agent</text>
+  </g>
+  <g>
+  <path d="M538 271A74 7 0 0 1 686 271V311A74 7 0 0 1 538 311Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <path d="M538 271A74 7 0 0 0 686 271" fill="none" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="612" y="300.5" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Finance database</text>
+  </g>
+  <polygon points="612,264 608.2,255.5 615.8,255.5" fill="#1f3b5c"/>
+  <path d="M612 148L612 256.5" fill="none" stroke="#1f3b5c" stroke-width="1.8"/>
+  <text x="622" y="204.7" font-size="13" fill="#12263a" font-weight="600">MCP</text>
+  <text x="622" y="223.5" font-size="12.5" fill="#12263a">credit limit</text>
+  <polygon points="108,100 104.2,91.5 111.8,91.5" fill="#8D8D8D"/>
+  <path d="M108 44L108 92.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="286,114 277.5,117.8 277.5,110.2" fill="#1f7a6f"/>
+  <path d="M182 114L278.5 114" fill="none" stroke="#1f7a6f" stroke-width="1.8"/>
+  <polygon points="182,135 190.5,131.2 190.5,138.8" fill="#1f7a6f"/>
+  <path d="M286 135L189.5 135" fill="none" stroke="#1f7a6f" stroke-width="1.8"/>
+  <text x="234" y="104.5" font-size="12.5" fill="#12263a" text-anchor="middle">A2A: ask date</text>
+  <text x="234" y="154.5" font-size="12.5" fill="#12263a" text-anchor="middle">reply</text>
+  <polygon points="538,114 529.5,117.8 529.5,110.2" fill="#1f7a6f"/>
+  <path d="M434 114L530.5 114" fill="none" stroke="#1f7a6f" stroke-width="1.8"/>
+  <polygon points="434,135 442.5,131.2 442.5,138.8" fill="#1f7a6f"/>
+  <path d="M538 135L441.5 135" fill="none" stroke="#1f7a6f" stroke-width="1.8"/>
+  <text x="486" y="104.5" font-size="12.5" fill="#12263a" text-anchor="middle">A2A: ask credit</text>
+  <text x="486" y="154.5" font-size="12.5" fill="#12263a" text-anchor="middle">risk alerts</text>
+  <path d="M232 27L258 27" fill="none" stroke="#1f7a6f" stroke-width="2.5"/>
+  <text x="266" y="31.5" font-size="12.5" fill="#12263a">A2A: between agents</text>
+  <path d="M462 27L488 27" fill="none" stroke="#1f3b5c" stroke-width="2.5"/>
+  <text x="496" y="31.5" font-size="12.5" fill="#12263a">MCP: agent to tools and data</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="222" viewBox="0 0 720 222" role="img" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <title>预算三档的投入量级</title>
+  <desc>试点为数万至数十万元，扩展为数十万至数百万元，规模化为每年数百万至数千万元；横轴每右移一格约为 10 倍。</desc>
+  <rect width="720" height="222" fill="#FFFFFF"/>
+  <text x="10" y="22.7" font-size="13" fill="#525252">投入量级（人民币）</text>
+  <text x="710" y="22.7" font-size="13" fill="#525252" text-anchor="end">对数刻度，每右移一格约为 10 倍</text>
+  <rect x="120" y="36" width="147.5" height="176" fill="#F7F8FA"/>
+  <text x="193.8" y="57.7" font-size="13" fill="#12263a" text-anchor="middle">数万元</text>
+  <text x="341.2" y="57.7" font-size="13" fill="#12263a" text-anchor="middle">数十万元</text>
+  <rect x="415" y="36" width="147.5" height="176" fill="#F7F8FA"/>
+  <text x="488.8" y="57.7" font-size="13" fill="#12263a" text-anchor="middle">数百万元</text>
+  <text x="636.2" y="57.7" font-size="13" fill="#12263a" text-anchor="middle">数千万元</text>
+  <path d="M120 70L710 70" fill="none" stroke="#DDE1E6" stroke-width="1"/>
+  <path d="M120 36L120 212" fill="none" stroke="#DDE1E6" stroke-width="1"/>
+  <path d="M267.5 36L267.5 212" fill="none" stroke="#DDE1E6" stroke-width="1"/>
+  <path d="M415 36L415 212" fill="none" stroke="#DDE1E6" stroke-width="1"/>
+  <path d="M562.5 36L562.5 212" fill="none" stroke="#DDE1E6" stroke-width="1"/>
+  <path d="M710 36L710 212" fill="none" stroke="#DDE1E6" stroke-width="1"/>
+  <rect x="123" y="80" width="289" height="32" fill="#1f3b5c"/>
+  <text x="267.5" y="100.9" font-size="13.5" fill="#FFFFFF" text-anchor="middle">数万—数十万元</text>
+  <text x="108" y="92.5" font-size="14" fill="#12263a" font-weight="600" text-anchor="end">试点</text>
+  <text x="108" y="110.1" font-size="12" fill="#525252" text-anchor="end">2—6 周</text>
+  <rect x="270.5" y="124" width="289" height="32" fill="#1f3b5c"/>
+  <text x="415" y="144.9" font-size="13.5" fill="#FFFFFF" text-anchor="middle">数十万—数百万元</text>
+  <text x="108" y="145" font-size="14" fill="#12263a" font-weight="600" text-anchor="end">扩展</text>
+  <rect x="418" y="168" width="289" height="32" fill="#1f3b5c"/>
+  <text x="562.5" y="188.9" font-size="13.5" fill="#FFFFFF" text-anchor="middle">每年数百万—数千万元</text>
+  <text x="108" y="180.5" font-size="14" fill="#12263a" font-weight="600" text-anchor="end">规模化</text>
+  <text x="108" y="198.1" font-size="12" fill="#525252" text-anchor="end">持续运营</text>
+</svg>

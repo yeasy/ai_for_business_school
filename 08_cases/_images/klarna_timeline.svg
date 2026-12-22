@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="310" viewBox="0 0 720 310" role="img" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <title>Klarna AI 客服的三个阶段</title>
+  <desc>AI 承接的聊天从首月的三分之二升到 2025 年的 80%，单笔交易的客服成本下降；公布的平均满意度一直平稳，但 CEO 在 2025 年 5 月承认质量下降，随后加强人工，形成双轨。</desc>
+  <rect width="720" height="310" fill="#FFFFFF"/>
+  <g>
+  <rect x="82" y="10" width="305" height="32" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="234.5" y="31" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">上篇：漂亮的账面</text>
+  </g>
+  <g>
+  <rect x="397" y="10" width="147.5" height="32" rx="4" fill="#f7ecd4" stroke="#a03a3a" stroke-width="1.2"/>
+  <text x="470.8" y="31" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">下篇：反转</text>
+  </g>
+  <g>
+  <rect x="554.5" y="10" width="147.5" height="32" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="628.2" y="31" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">收场：双轨并行</text>
+  </g>
+  <path d="M78 62L712 62" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <circle cx="155.8" cy="62" r="5" fill="#1f3b5c" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="155.8" y="86.5" font-size="12.5" fill="#12263a" font-weight="600" text-anchor="middle">2024 年 2 月</text>
+  <circle cx="313.2" cy="62" r="5" fill="#1f3b5c" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="313.2" y="86.5" font-size="12.5" fill="#12263a" font-weight="600" text-anchor="middle">2025 年第一季度</text>
+  <circle cx="470.8" cy="62" r="5" fill="#1f3b5c" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="470.8" y="86.5" font-size="12.5" fill="#12263a" font-weight="600" text-anchor="middle">2025 年 5 月</text>
+  <circle cx="628.2" cy="62" r="5" fill="#1f3b5c" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="628.2" y="86.5" font-size="12.5" fill="#12263a" font-weight="600" text-anchor="middle">2025 年全年</text>
+  <text x="70" y="137.5" font-size="13" fill="#12263a" text-anchor="end">AI 与</text>
+  <text x="70" y="155.8" font-size="13" fill="#12263a" text-anchor="end">成本</text>
+  <text x="70" y="245.5" font-size="13" fill="#12263a" text-anchor="end">质量与</text>
+  <text x="70" y="263.8" font-size="13" fill="#12263a" text-anchor="end">人工</text>
+  <g>
+  <rect x="82" y="100" width="147.5" height="84" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="155.8" y="128.9" font-size="13" fill="#12263a" font-weight="600" text-anchor="middle">承接 2/3 聊天</text>
+  <text x="155.8" y="146.7" font-size="12.5" fill="#525252" text-anchor="middle">相当于 700 名</text>
+  <text x="155.8" y="164.5" font-size="12.5" fill="#525252" text-anchor="middle">全职客服</text>
+  </g>
+  <g>
+  <rect x="82" y="208" width="147.5" height="84" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="155.8" y="245.8" font-size="13" fill="#12263a" font-weight="600" text-anchor="middle">满意度持平</text>
+  <text x="155.8" y="263.6" font-size="12.5" fill="#525252" text-anchor="middle">与人工客服相比</text>
+  </g>
+  <g>
+  <rect x="239.5" y="100" width="147.5" height="84" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="313.2" y="128.9" font-size="13" fill="#12263a" font-weight="600" text-anchor="middle">单笔成本降 40%</text>
+  <text x="313.2" y="146.7" font-size="12.5" fill="#525252" text-anchor="middle">与 2023 年</text>
+  <text x="313.2" y="164.5" font-size="12.5" fill="#525252" text-anchor="middle">第一季度相比</text>
+  </g>
+  <g>
+  <rect x="239.5" y="208" width="147.5" height="84" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="313.2" y="236.9" font-size="13" fill="#12263a" font-weight="600" text-anchor="middle">满意度不变</text>
+  <text x="313.2" y="254.7" font-size="12.5" fill="#525252" text-anchor="middle">公司自报，</text>
+  <text x="313.2" y="272.5" font-size="12.5" fill="#525252" text-anchor="middle">期间停止招聘</text>
+  </g>
+  <g>
+  <rect x="397" y="100" width="147.5" height="84" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="470.8" y="128.9" font-size="13" fill="#12263a" font-weight="600" text-anchor="middle">AI 没有下线</text>
+  <text x="470.8" y="146.7" font-size="12.5" fill="#525252" text-anchor="middle">承接比例</text>
+  <text x="470.8" y="164.5" font-size="12.5" fill="#525252" text-anchor="middle">继续上升</text>
+  </g>
+  <g>
+  <rect x="397" y="208" width="147.5" height="84" rx="4" fill="#f7ecd4" stroke="#a03a3a" stroke-width="1.2"/>
+  <text x="470.8" y="236.9" font-size="13" fill="#12263a" font-weight="600" text-anchor="middle">CEO 承认质量下降</text>
+  <text x="470.8" y="254.7" font-size="12.5" fill="#525252" text-anchor="middle">平均满意度</text>
+  <text x="470.8" y="272.5" font-size="12.5" fill="#525252" text-anchor="middle">没有报警</text>
+  </g>
+  <g>
+  <rect x="554.5" y="100" width="147.5" height="84" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="628.2" y="128.9" font-size="13" fill="#12263a" font-weight="600" text-anchor="middle">处理 80% 聊天</text>
+  <text x="628.2" y="146.7" font-size="12.5" fill="#525252" text-anchor="middle">相当于 850 多名</text>
+  <text x="628.2" y="164.5" font-size="12.5" fill="#525252" text-anchor="middle">全职客服</text>
+  </g>
+  <g>
+  <rect x="554.5" y="208" width="147.5" height="84" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="628.2" y="236.9" font-size="13" fill="#12263a" font-weight="600" text-anchor="middle">加强人工</text>
+  <text x="628.2" y="254.7" font-size="12.5" fill="#525252" text-anchor="middle">试点招募客服，</text>
+  <text x="628.2" y="272.5" font-size="12.5" fill="#525252" text-anchor="middle">客户随时可选人工</text>
+  </g>
+</svg>

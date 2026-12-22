@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="126" viewBox="0 0 720 126" role="img" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <title>为夜间补货班组安排当班任务的时间</title>
+  <desc>原来 90 分钟，使用 AI 任务调度后 30 分钟，为早期估算。</desc>
+  <rect width="720" height="126" fill="#FFFFFF"/>
+  <text x="10" y="22.7" font-size="13" fill="#525252">团队主管为夜间补货班组安排当班任务的时间（分钟）</text>
+  <path d="M150 42H623Q627 42 627 46V62Q627 66 623 66H150Z" fill="#b4c1ce"/>
+  <text x="138" y="59" font-size="14" fill="#12263a" text-anchor="end">原来</text>
+  <text x="637" y="59" font-size="14" fill="#12263a" font-weight="600">90</text>
+  <path d="M150 82H305Q309 82 309 86V102Q309 106 305 106H150Z" fill="#1f3b5c"/>
+  <text x="138" y="99" font-size="14" fill="#12263a" text-anchor="end">使用 AI 任务调度</text>
+  <text x="319" y="99" font-size="14" fill="#12263a" font-weight="600">30</text>
+  <path d="M150 36L150 112" fill="none" stroke="#8D8D8D" stroke-width="1"/>
+</svg>

@@ -1,27 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="354" viewBox="0 0 920 354" role="img" font-family="Arial, Helvetica, sans-serif">
-  <title>Time to schedule overnight stocking teams at Walmart</title>
-  <desc>With AI 30 min, Previously 90 min.</desc>
-  <rect x="0" y="0" width="920" height="354" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
-  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">Time to schedule overnight stocking teams at Walmart</text>
-  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M140 154L140 222" stroke="#ccd8e3" stroke-width="1.4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="140" y="252" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">30 min</text>
-  <path d="M300 154L300 222" stroke="#ccd8e3" stroke-width="1.4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="300" y="252" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">45 min</text>
-  <path d="M460 154L460 222" stroke="#ccd8e3" stroke-width="1.4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="460" y="252" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">60 min</text>
-  <path d="M620 154L620 222" stroke="#ccd8e3" stroke-width="1.4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="620" y="252" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">75 min</text>
-  <path d="M780 154L780 222" stroke="#ccd8e3" stroke-width="1.4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="780" y="252" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">90 min</text>
-  <path d="M140 190L780 190" stroke="#ccd8e3" stroke-width="6" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="140" y="110" font-size="23" font-weight="700" fill="#122f4b" text-anchor="middle">With AI</text>
-  <text x="140" y="148" font-size="30" font-weight="700" fill="#087b74" text-anchor="middle">30 min</text>
-  <circle cx="140" cy="190" r="12" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
-  <text x="780" y="110" font-size="23" font-weight="700" fill="#122f4b" text-anchor="middle">Previously</text>
-  <text x="780" y="148" font-size="30" font-weight="700" fill="#285785" text-anchor="middle">90 min</text>
-  <circle cx="780" cy="190" r="12" fill="#285785" stroke="#ffffff" stroke-width="2"/>
-  <path d="M30 286L890 286" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="30" y="311" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">Source: Walmart, June 2025. Early pilot estimates. Walmart did not report audited results</text>
-  <text x="30" y="336" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">for routine operations.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="126" viewBox="0 0 720 126" role="img" font-family="Inter, Helvetica, Arial, sans-serif">
+  <title>Time to plan the shift’s work for overnight stocking teams</title>
+  <desc>90 minutes previously and 30 minutes with AI task management, as early estimates.</desc>
+  <rect width="720" height="126" fill="#FFFFFF"/>
+  <text x="10" y="22.7" font-size="13" fill="#525252">Time for a team lead to plan the shift’s work, overnight stocking (minutes)</text>
+  <path d="M190 42H618Q622 42 622 46V62Q622 66 618 66H190Z" fill="#b4c1ce"/>
+  <text x="178" y="59" font-size="14" fill="#12263a" text-anchor="end">Previously</text>
+  <text x="632" y="59" font-size="14" fill="#12263a" font-weight="600">90</text>
+  <path d="M190 82H330Q334 82 334 86V102Q334 106 330 106H190Z" fill="#1f3b5c"/>
+  <text x="178" y="99" font-size="14" fill="#12263a" text-anchor="end">With AI task management</text>
+  <text x="344" y="99" font-size="14" fill="#12263a" font-weight="600">30</text>
+  <path d="M190 36L190 112" fill="none" stroke="#8D8D8D" stroke-width="1"/>
 </svg>

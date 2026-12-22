@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="336" viewBox="0 0 720 336" role="img" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <title>三档企业的落地路径与换档信号</title>
+  <desc>中小企业用现成 SaaS 起步，腰部企业借力厂商，巨头自建平台。业务依赖加深时可以换档，自建长期不及厂商方案时应改为采购。三档共同的底线是数据、流程、评估权留在自己手里。</desc>
+  <rect width="720" height="336" fill="#FFFFFF"/>
+  <g>
+  <rect x="10" y="46" width="212" height="68" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="116" y="76.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">中小：订阅现成 SaaS</text>
+  <text x="116" y="94.3" font-size="12.5" fill="#525252" text-anchor="middle">零改造起步，不合适就退订</text>
+  </g>
+  <g>
+  <rect x="254" y="46" width="212" height="68" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="360" y="76.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">腰部：借力厂商</text>
+  <text x="360" y="94.3" font-size="12.5" fill="#525252" text-anchor="middle">轻改造，导入自有知识与流程</text>
+  </g>
+  <g>
+  <rect x="498" y="46" width="212" height="68" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="604" y="76.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">巨头：自建平台</text>
+  <text x="604" y="94.3" font-size="12.5" fill="#525252" text-anchor="middle">养团队，全栈掌控</text>
+  </g>
+  <polygon points="360,46 356.2,37.5 363.8,37.5" fill="#8D8D8D"/>
+  <path d="M604 46L604 26Q604 20 598 20L366 20Q360 20 360 26L360 38.5" fill="none" stroke="#8D8D8D" stroke-width="1.2" stroke-dasharray="5 3"/>
+  <text x="482" y="24.5" font-size="12.5" fill="#12263a" text-anchor="middle" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" paint-order="stroke">自建长期不及厂商方案，改为采购</text>
+  <polygon points="116,154 112.2,145.5 119.8,145.5" fill="#8D8D8D"/>
+  <path d="M116 114L116 146.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <g>
+  <polygon points="26,154 206,154 222,196 206,238 26,238 10,196" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="116" y="191.5" font-size="13" fill="#12263a" text-anchor="middle">场景成为业务命脉，</text>
+  <text x="116" y="209.8" font-size="13" fill="#12263a" text-anchor="middle">SaaS 通用能力受限？</text>
+  </g>
+  <polygon points="254,80 245.5,83.8 245.5,76.2" fill="#8D8D8D"/>
+  <path d="M222 196L232 196Q238 196 238 190L238 84.2Q238 80 242.2 80L246.5 80" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="360,154 356.2,145.5 363.8,145.5" fill="#8D8D8D"/>
+  <path d="M360 114L360 146.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <g>
+  <polygon points="270,154 450,154 466,196 450,238 270,238 254,196" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="360" y="182.2" font-size="13" fill="#12263a" text-anchor="middle">三个信号出现两个？</text>
+  <text x="360" y="200.5" font-size="13" fill="#12263a" text-anchor="middle">进入核心流程、厂商账单</text>
+  <text x="360" y="219" font-size="13" fill="#12263a" text-anchor="middle">接近自建、数据不宜出域</text>
+  </g>
+  <polygon points="498,80 489.5,83.8 489.5,76.2" fill="#8D8D8D"/>
+  <path d="M466 196L476 196Q482 196 482 190L482 84.2Q482 80 486.2 80L490.5 80" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <text x="246" y="138.5" font-size="12.5" fill="#12263a">升级</text>
+  <text x="490" y="138.5" font-size="12.5" fill="#12263a">评估局部自建</text>
+  <text x="116" y="256.5" font-size="12.5" fill="#12263a" text-anchor="middle">否则维持现有路径</text>
+  <text x="360" y="256.5" font-size="12.5" fill="#12263a" text-anchor="middle">否则维持现有路径</text>
+  <g>
+  <rect x="10" y="274" width="700" height="52" rx="4" fill="#e8eef5" stroke="#1f3b5c" stroke-width="2"/>
+  <text x="360" y="295.5" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">共同底线</text>
+  <text x="360" y="314.7" font-size="13.5" fill="#525252" text-anchor="middle">数据、流程、评估权留在自己手里</text>
+  </g>
+</svg>

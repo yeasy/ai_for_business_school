@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="238" viewBox="0 0 720 238" role="img" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <title>TCO-01 客服项目三年成本构成</title>
+  <desc>建设成本 240 万元，其中首期实施 60 万元、模型费 108 万元、平台费 72 万元；数据成本 40 万元；运营成本 144 万元；风险成本题面未计。</desc>
+  <rect width="720" height="238" fill="#FFFFFF"/>
+  <text x="10" y="22.7" font-size="13" fill="#525252">三年累计（万元人民币）</text>
+  <rect x="408" y="12" width="12" height="12" rx="2" fill="#c3d0dd"/>
+  <text x="426" y="22.7" font-size="13" fill="#12263a">一次性投入</text>
+  <rect x="532" y="12" width="12" height="12" rx="2" fill="#1f3b5c"/>
+  <text x="550" y="22.7" font-size="13" fill="#12263a">三年内持续发生</text>
+  <text x="86" y="62" font-size="14" fill="#12263a" text-anchor="end">建设成本</text>
+  <rect x="98" y="44" width="127" height="26" fill="#c3d0dd"/>
+  <text x="161.5" y="61.5" font-size="12.5" fill="#12263a" text-anchor="middle">首期实施 60</text>
+  <rect x="227" y="44" width="230.2" height="26" fill="#1f3b5c"/>
+  <text x="342.1" y="61.5" font-size="12.5" fill="#FFFFFF" text-anchor="middle">模型费 108</text>
+  <path d="M459.2 44H610Q614 44 614 48V66Q614 70 610 70H459.2Z" fill="#1f3b5c"/>
+  <text x="536.6" y="61.5" font-size="12.5" fill="#FFFFFF" text-anchor="middle">平台费 72</text>
+  <text x="624" y="62" font-size="14" fill="#12263a" font-weight="600">240</text>
+  <text x="86" y="108" font-size="14" fill="#12263a" text-anchor="end">数据成本</text>
+  <path d="M98 90H180Q184 90 184 94V112Q184 116 180 116H98Z" fill="#c3d0dd"/>
+  <text x="194" y="108" font-size="14" fill="#12263a" font-weight="600">40</text>
+  <text x="86" y="154" font-size="14" fill="#12263a" text-anchor="end">运营成本</text>
+  <path d="M98 136H403.6Q407.6 136 407.6 140V158Q407.6 162 403.6 162H98Z" fill="#1f3b5c"/>
+  <text x="252.8" y="153.5" font-size="12.5" fill="#FFFFFF" text-anchor="middle">每年 48，共三年</text>
+  <text x="417.6" y="154" font-size="14" fill="#12263a" font-weight="600">144</text>
+  <text x="86" y="200" font-size="14" fill="#12263a" text-anchor="end">风险成本</text>
+  <text x="108" y="199.7" font-size="13" fill="#525252">题面未计，需另行估算</text>
+  <path d="M98 38L98 214" fill="none" stroke="#8D8D8D" stroke-width="1"/>
+</svg>

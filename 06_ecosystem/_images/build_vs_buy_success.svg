@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="152" viewBox="0 0 720 152" role="img" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <title>走到部署阶段的项目比例</title>
+  <desc>与外部厂商合作的项目约 67%，内部自建的项目约 33%。</desc>
+  <rect width="720" height="152" fill="#FFFFFF"/>
+  <text x="10" y="22.7" font-size="13" fill="#525252">走到部署阶段的项目比例</text>
+  <path d="M150 42H636Q640 42 640 46V62Q640 66 636 66H150Z" fill="#eef1f4"/>
+  <path d="M150 42H474.3Q478.3 42 478.3 46V62Q478.3 66 474.3 66H150Z" fill="#1f3b5c"/>
+  <text x="138" y="59" font-size="14" fill="#12263a" text-anchor="end">与外部厂商合作</text>
+  <text x="488.3" y="59" font-size="14" fill="#12263a" font-weight="600">约 67%</text>
+  <path d="M150 84H636Q640 84 640 88V104Q640 108 636 108H150Z" fill="#eef1f4"/>
+  <path d="M150 84H307.7Q311.7 84 311.7 88V104Q311.7 108 307.7 108H150Z" fill="#b4c1ce"/>
+  <text x="138" y="101" font-size="14" fill="#12263a" text-anchor="end">内部自建</text>
+  <text x="321.7" y="101" font-size="14" fill="#12263a" font-weight="600">约 33%</text>
+  <path d="M150 36L150 118" fill="none" stroke="#8D8D8D" stroke-width="1"/>
+  <text x="150" y="138.3" font-size="12" fill="#525252" text-anchor="middle">0%</text>
+  <text x="395" y="138.3" font-size="12" fill="#525252" text-anchor="middle">50%</text>
+  <text x="640" y="138.3" font-size="12" fill="#525252" text-anchor="middle">100%</text>
+</svg>

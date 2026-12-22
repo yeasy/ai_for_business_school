@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="346" viewBox="0 0 720 346" role="img" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <title>智能体开源框架的位置与分工</title>
+  <desc>最上层是企业智能体应用，中间是工程师主导的代码框架和业务团队可上手的低代码平台，两者都调用底层可替换的大模型。</desc>
+  <rect width="720" height="346" fill="#FFFFFF"/>
+  <g>
+  <rect x="10" y="10" width="700" height="44" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="360" y="37" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">企业智能体应用</text>
+  </g>
+  <rect x="10" y="92" width="446" height="166" rx="4" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+  <text x="26" y="117" font-size="14" fill="#525252" font-weight="600">代码框架：工程师主导</text>
+  <rect x="476" y="92" width="234" height="166" rx="4" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+  <text x="492" y="117" font-size="14" fill="#525252" font-weight="600">低代码平台：业务可上手</text>
+  <g>
+  <rect x="24" y="128" width="204" height="54" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="126" y="151.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">LangChain / LangGraph</text>
+  <text x="126" y="169.3" font-size="12.5" fill="#525252" text-anchor="middle">状态管理、人工审批</text>
+  </g>
+  <g>
+  <rect x="238" y="128" width="204" height="54" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="340" y="151.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">CrewAI</text>
+  <text x="340" y="169.3" font-size="12.5" fill="#525252" text-anchor="middle">按角色组织多智能体</text>
+  </g>
+  <g>
+  <rect x="24" y="190" width="204" height="54" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="126" y="213.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">MS Agent Framework</text>
+  <text x="126" y="231.3" font-size="12.5" fill="#525252" text-anchor="middle">微软系，接替 AutoGen</text>
+  </g>
+  <g>
+  <rect x="238" y="190" width="204" height="54" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="340" y="213.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">OpenAI Agents SDK</text>
+  <text x="340" y="231.3" font-size="12.5" fill="#525252" text-anchor="middle">轻量，贴近 OpenAI 模型</text>
+  </g>
+  <g>
+  <rect x="490" y="128" width="206" height="54" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="593" y="151.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Dify</text>
+  <text x="593" y="169.3" font-size="12.5" fill="#525252" text-anchor="middle">可视化编排，中国团队发起</text>
+  </g>
+  <g>
+  <rect x="490" y="190" width="206" height="54" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="593" y="213.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Coze Studio</text>
+  <text x="593" y="231.3" font-size="12.5" fill="#525252" text-anchor="middle">扣子平台的开源引擎</text>
+  </g>
+  <g>
+  <rect x="10" y="292" width="700" height="44" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="360" y="319" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">大模型底座：闭源 API 或开放权重，可替换</text>
+  </g>
+  <polygon points="233,54 236.8,62.5 229.2,62.5" fill="#8D8D8D"/>
+  <path d="M233 92L233 61.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <text x="243" y="77.5" font-size="12.5" fill="#12263a">构建</text>
+  <polygon points="233,292 229.2,283.5 236.8,283.5" fill="#8D8D8D"/>
+  <path d="M233 258L233 284.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <text x="243" y="278.5" font-size="12.5" fill="#12263a">调用</text>
+  <polygon points="593,54 596.8,62.5 589.2,62.5" fill="#8D8D8D"/>
+  <path d="M593 92L593 61.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <text x="603" y="77.5" font-size="12.5" fill="#12263a">构建</text>
+  <polygon points="593,292 589.2,283.5 596.8,283.5" fill="#8D8D8D"/>
+  <path d="M593 258L593 284.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <text x="603" y="278.5" font-size="12.5" fill="#12263a">调用</text>
+</svg>

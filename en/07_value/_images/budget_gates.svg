@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="346" viewBox="0 0 720 346" role="img" font-family="Inter, Helvetica, Arial, sans-serif">
+  <title>Decision gates between the three budget tiers</title>
+  <desc>A pilot advances only if benefits are measurable and data gaps are known and fixable within the Tier 2 budget. Expansion advances only if the unit economics work and other use cases can reuse the capabilities. Failing either gate means cutting losses and keeping the data and lessons.</desc>
+  <rect width="720" height="346" fill="#FFFFFF"/>
+  <g>
+  <rect x="10" y="10" width="212" height="98" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="116" y="37.4" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Tier 1: Pilot</text>
+  <text x="116" y="55.5" font-size="12.5" fill="#525252" text-anchor="middle">ready-made tools, light integration</text>
+  <text x="116" y="73.3" font-size="12.5" fill="#525252" text-anchor="middle">tens to hundreds of thousands</text>
+  <text x="116" y="91" font-size="12.5" fill="#525252" text-anchor="middle">2–6 weeks</text>
+  </g>
+  <g>
+  <rect x="254" y="10" width="212" height="98" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="360" y="37.4" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Tier 2: Expansion</text>
+  <text x="360" y="55.5" font-size="12.5" fill="#525252" text-anchor="middle">data governance, process redesign</text>
+  <text x="360" y="73.3" font-size="12.5" fill="#525252" text-anchor="middle">hundreds of thousands to millions</text>
+  <text x="360" y="91" font-size="12.5" fill="#525252" text-anchor="middle">often over 9 months if large</text>
+  </g>
+  <g>
+  <rect x="498" y="10" width="212" height="98" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="604" y="46.3" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Tier 3: Scaling</text>
+  <text x="604" y="64.4" font-size="12.5" fill="#525252" text-anchor="middle">platform, teams, operations</text>
+  <text x="604" y="82.2" font-size="12.5" fill="#525252" text-anchor="middle">millions to tens of millions a year</text>
+  </g>
+  <polygon points="116,146 112.2,137.5 119.8,137.5" fill="#8D8D8D"/>
+  <path d="M116 108L116 138.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <g>
+  <polygon points="26,146 206,146 222,189 206,232 26,232 10,189" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="116" y="166" font-size="13" fill="#12263a" text-anchor="middle">Are benefits measurable?</text>
+  <text x="116" y="184.3" font-size="13" fill="#12263a" text-anchor="middle">Are data gaps known and</text>
+  <text x="116" y="202.8" font-size="13" fill="#12263a" text-anchor="middle">fixable within the</text>
+  <text x="116" y="221.2" font-size="13" fill="#12263a" text-anchor="middle">Tier 2 budget?</text>
+  </g>
+  <polygon points="254,59 245.5,62.8 245.5,55.2" fill="#8D8D8D"/>
+  <path d="M222 189L232 189Q238 189 238 183L238 63.2Q238 59 242.2 59L246.5 59" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <text x="238" y="132.5" font-size="12.5" fill="#12263a" text-anchor="middle" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" paint-order="stroke">pass</text>
+  <polygon points="116,288 112.2,279.5 119.8,279.5" fill="#a03a3a"/>
+  <path d="M116 232L116 280.5" fill="none" stroke="#a03a3a" stroke-width="1.2"/>
+  <text x="126" y="263.5" font-size="12.5" fill="#12263a">fail</text>
+  <polygon points="360,146 356.2,137.5 363.8,137.5" fill="#8D8D8D"/>
+  <path d="M360 108L360 138.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <g>
+  <polygon points="270,146 450,146 466,189 450,232 270,232 254,189" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="360" y="175.2" font-size="13" fill="#12263a" text-anchor="middle">Do the unit economics work?</text>
+  <text x="360" y="193.5" font-size="13" fill="#12263a" text-anchor="middle">Can other use cases reuse</text>
+  <text x="360" y="212" font-size="13" fill="#12263a" text-anchor="middle">these capabilities?</text>
+  </g>
+  <polygon points="498,59 489.5,62.8 489.5,55.2" fill="#8D8D8D"/>
+  <path d="M466 189L476 189Q482 189 482 183L482 63.2Q482 59 486.2 59L490.5 59" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <text x="482" y="132.5" font-size="12.5" fill="#12263a" text-anchor="middle" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" paint-order="stroke">pass</text>
+  <polygon points="360,288 356.2,279.5 363.8,279.5" fill="#a03a3a"/>
+  <path d="M360 232L360 280.5" fill="none" stroke="#a03a3a" stroke-width="1.2"/>
+  <text x="370" y="263.5" font-size="12.5" fill="#12263a">fail</text>
+  <g>
+  <rect x="10" y="288" width="456" height="48" rx="4" fill="#f7ecd4" stroke="#a03a3a" stroke-width="1.2"/>
+  <text x="238" y="308.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Cut losses and exit</text>
+  <text x="238" y="326.3" font-size="12.5" fill="#525252" text-anchor="middle">keep the data and the lessons learned</text>
+  </g>
+</svg>

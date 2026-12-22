@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="312" viewBox="0 0 720 312" role="img" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <title>智能体的执行循环</title>
+  <desc>模型决定下一步并提出调用请求，运行时核对权限后执行，执行结果写回上下文，模型再决定下一步；任务完成则交付结果，超出权限、卡住或触及上限则上报人工。</desc>
+  <rect width="720" height="312" fill="#FFFFFF"/>
+  <rect x="166" y="10" width="368" height="292" rx="4" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+  <text x="182" y="35" font-size="14" fill="#525252" font-weight="600">执行循环</text>
+  <g>
+  <rect x="10" y="50" width="126" height="60" rx="30" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="73" y="76.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">任务目标</text>
+  <text x="73" y="94.3" font-size="12.5" fill="#525252" text-anchor="middle">附工具清单</text>
+  </g>
+  <g>
+  <rect x="262" y="48" width="176" height="64" rx="4" fill="#e8eef5" stroke="#1f3b5c" stroke-width="2"/>
+  <text x="350" y="76.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">推理：模型</text>
+  <text x="350" y="94.3" font-size="12.5" fill="#525252" text-anchor="middle">决定下一步做什么</text>
+  </g>
+  <g>
+  <rect x="376" y="222" width="144" height="64" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="448" y="250.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">行动：运行时</text>
+  <text x="448" y="268.3" font-size="12.5" fill="#525252" text-anchor="middle">核对权限并执行</text>
+  </g>
+  <g>
+  <rect x="180" y="222" width="144" height="64" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="252" y="250.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">观察</text>
+  <text x="252" y="268.3" font-size="12.5" fill="#525252" text-anchor="middle">结果写回上下文</text>
+  </g>
+  <g>
+  <rect x="564" y="41" width="146" height="46" rx="23" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="637" y="69" font-size="14" fill="#12263a" text-anchor="middle">交付结果</text>
+  </g>
+  <g>
+  <rect x="564" y="118" width="146" height="46" rx="23" fill="#f7ecd4" stroke="#a03a3a" stroke-width="1.2"/>
+  <text x="637" y="146" font-size="14" fill="#12263a" text-anchor="middle">上报人工处理</text>
+  </g>
+  <g>
+  <rect x="564" y="222" width="146" height="64" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="637" y="250.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">外部系统</text>
+  <text x="637" y="268.3" font-size="12.5" fill="#525252" text-anchor="middle">数据库、邮件、ERP</text>
+  </g>
+  <polygon points="262,80 253.5,83.8 253.5,76.2" fill="#8D8D8D"/>
+  <path d="M136 80L254.5 80" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="448,222 444.2,213.5 451.8,213.5" fill="#8D8D8D"/>
+  <path d="M400 112L400 161Q400 167 406 167L442 167Q448 167 448 173L448 214.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <text x="458" y="196.5" font-size="12.5" fill="#12263a">调用请求</text>
+  <polygon points="324,254 332.5,250.2 332.5,257.8" fill="#8D8D8D"/>
+  <path d="M376 254L331.5 254" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <text x="350" y="244.5" font-size="12.5" fill="#12263a" text-anchor="middle">结果</text>
+  <polygon points="300,112 303.8,120.5 296.2,120.5" fill="#8D8D8D"/>
+  <path d="M252 222L252 173Q252 167 258 167L294 167Q300 167 300 161L300 119.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <text x="242" y="196.5" font-size="12.5" fill="#12263a" text-anchor="end">再推理</text>
+  <polygon points="564,254 555.5,257.8 555.5,250.2" fill="#8D8D8D"/>
+  <polygon points="520,254 528.5,250.2 528.5,257.8" fill="#8D8D8D"/>
+  <path d="M527.5 254L556.5 254" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <text x="549" y="244.5" font-size="12.5" fill="#12263a" text-anchor="middle">调用</text>
+  <polygon points="564,64 555.5,67.8 555.5,60.2" fill="#8D8D8D"/>
+  <path d="M438 64L556.5 64" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <text x="486" y="54.5" font-size="12.5" fill="#12263a" text-anchor="middle">任务完成</text>
+  <polygon points="564,141 555.5,144.8 555.5,137.2" fill="#a03a3a"/>
+  <path d="M438 96L540 96Q546 96 546 102L546 135.8Q546 141 551.2 141L556.5 141" fill="none" stroke="#a03a3a" stroke-width="1.2"/>
+  <text x="490" y="116.6" font-size="12.5" fill="#12263a" text-anchor="middle">超出权限、</text>
+  <text x="490" y="134.2" font-size="12.5" fill="#12263a" text-anchor="middle">卡住或达上限</text>
+</svg>

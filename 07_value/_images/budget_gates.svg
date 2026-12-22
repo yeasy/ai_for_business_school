@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="346" viewBox="0 0 720 346" role="img" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <title>预算三档之间的升级闸门</title>
+  <desc>试点要通过第一道闸门（收益可衡量，数据缺口已查明且能在第二档预算内补齐）才能进入扩展，扩展要通过第二道闸门（单位经济模型成立，能力可跨场景复用）才能进入规模化；任何一道不通过，就止损退出，沉淀数据与认知。</desc>
+  <rect width="720" height="346" fill="#FFFFFF"/>
+  <g>
+  <rect x="10" y="10" width="212" height="98" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="116" y="37.4" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">第一档：试点</text>
+  <text x="116" y="55.5" font-size="12.5" fill="#525252" text-anchor="middle">现成工具＋轻集成</text>
+  <text x="116" y="73.3" font-size="12.5" fill="#525252" text-anchor="middle">数万—数十万元</text>
+  <text x="116" y="91" font-size="12.5" fill="#525252" text-anchor="middle">2—6 周</text>
+  </g>
+  <g>
+  <rect x="254" y="10" width="212" height="98" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="360" y="37.4" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">第二档：扩展</text>
+  <text x="360" y="55.5" font-size="12.5" fill="#525252" text-anchor="middle">数据治理＋流程改造</text>
+  <text x="360" y="73.3" font-size="12.5" fill="#525252" text-anchor="middle">数十万—数百万元</text>
+  <text x="360" y="91" font-size="12.5" fill="#525252" text-anchor="middle">大型企业常超 9 个月</text>
+  </g>
+  <g>
+  <rect x="498" y="10" width="212" height="98" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="604" y="46.3" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">第三档：规模化</text>
+  <text x="604" y="64.4" font-size="12.5" fill="#525252" text-anchor="middle">平台＋专职团队＋持续运营</text>
+  <text x="604" y="82.2" font-size="12.5" fill="#525252" text-anchor="middle">每年数百万—数千万元</text>
+  </g>
+  <polygon points="116,146 112.2,137.5 119.8,137.5" fill="#8D8D8D"/>
+  <path d="M116 108L116 138.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <g>
+  <polygon points="26,146 206,146 222,189 206,232 26,232 10,189" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="116" y="175.2" font-size="13" fill="#12263a" text-anchor="middle">收益可衡量？</text>
+  <text x="116" y="193.5" font-size="13" fill="#12263a" text-anchor="middle">数据缺口已查明，且能</text>
+  <text x="116" y="212" font-size="13" fill="#12263a" text-anchor="middle">在第二档预算内补齐？</text>
+  </g>
+  <polygon points="254,59 245.5,62.8 245.5,55.2" fill="#8D8D8D"/>
+  <path d="M222 189L232 189Q238 189 238 183L238 63.2Q238 59 242.2 59L246.5 59" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <text x="238" y="132.5" font-size="12.5" fill="#12263a" text-anchor="middle" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" paint-order="stroke">通过</text>
+  <polygon points="116,288 112.2,279.5 119.8,279.5" fill="#a03a3a"/>
+  <path d="M116 232L116 280.5" fill="none" stroke="#a03a3a" stroke-width="1.2"/>
+  <text x="126" y="263.5" font-size="12.5" fill="#12263a">不通过</text>
+  <polygon points="360,146 356.2,137.5 363.8,137.5" fill="#8D8D8D"/>
+  <path d="M360 108L360 138.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <g>
+  <polygon points="270,146 450,146 466,189 450,232 270,232 254,189" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="360" y="184.5" font-size="13" fill="#12263a" text-anchor="middle">单位经济模型成立？</text>
+  <text x="360" y="202.8" font-size="13" fill="#12263a" text-anchor="middle">能力可跨场景复用？</text>
+  </g>
+  <polygon points="498,59 489.5,62.8 489.5,55.2" fill="#8D8D8D"/>
+  <path d="M466 189L476 189Q482 189 482 183L482 63.2Q482 59 486.2 59L490.5 59" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <text x="482" y="132.5" font-size="12.5" fill="#12263a" text-anchor="middle" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" paint-order="stroke">通过</text>
+  <polygon points="360,288 356.2,279.5 363.8,279.5" fill="#a03a3a"/>
+  <path d="M360 232L360 280.5" fill="none" stroke="#a03a3a" stroke-width="1.2"/>
+  <text x="370" y="263.5" font-size="12.5" fill="#12263a">不通过</text>
+  <g>
+  <rect x="10" y="288" width="456" height="48" rx="4" fill="#f7ecd4" stroke="#a03a3a" stroke-width="1.2"/>
+  <text x="238" y="308.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">止损退出</text>
+  <text x="238" y="326.3" font-size="12.5" fill="#525252" text-anchor="middle">沉淀数据与认知</text>
+  </g>
+</svg>

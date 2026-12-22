@@ -1,27 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="354" viewBox="0 0 920 354" role="img" font-family="Arial, Helvetica, sans-serif">
-  <title>FAW Toyota inquiries resolved without a human agent</title>
-  <desc>Before AI 40%, With AI 80%.</desc>
-  <rect x="0" y="0" width="920" height="354" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
-  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">FAW Toyota inquiries resolved without a human agent</text>
-  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M140 154L140 222" stroke="#ccd8e3" stroke-width="1.4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="140" y="252" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">40%</text>
-  <path d="M300 154L300 222" stroke="#ccd8e3" stroke-width="1.4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="300" y="252" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">50%</text>
-  <path d="M460 154L460 222" stroke="#ccd8e3" stroke-width="1.4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="460" y="252" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">60%</text>
-  <path d="M620 154L620 222" stroke="#ccd8e3" stroke-width="1.4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="620" y="252" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">70%</text>
-  <path d="M780 154L780 222" stroke="#ccd8e3" stroke-width="1.4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="780" y="252" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">80%</text>
-  <path d="M140 190L780 190" stroke="#ccd8e3" stroke-width="6" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="140" y="110" font-size="23" font-weight="700" fill="#122f4b" text-anchor="middle">Before AI</text>
-  <text x="140" y="148" font-size="30" font-weight="700" fill="#087b74" text-anchor="middle">40%</text>
-  <circle cx="140" cy="190" r="12" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
-  <text x="780" y="110" font-size="23" font-weight="700" fill="#122f4b" text-anchor="middle">With AI</text>
-  <text x="780" y="148" font-size="30" font-weight="700" fill="#285785" text-anchor="middle">80%</text>
-  <circle cx="780" cy="190" r="12" fill="#285785" stroke="#ffffff" stroke-width="2"/>
-  <path d="M30 286L890 286" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="30" y="311" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">Source: Shaqiu Think Tank, 2025. The earlier rate was 30%–40%.</text>
-  <text x="30" y="336" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">The chart uses 40%, the upper end of that range, for a conservative comparison.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="156" viewBox="0 0 720 156" role="img" font-family="Inter, Helvetica, Arial, sans-serif">
+  <title>FAW Toyota inquiries resolved without human help</title>
+  <desc>30%–40% before and about 80% after.</desc>
+  <rect width="720" height="156" fill="#FFFFFF"/>
+  <text x="10" y="22.7" font-size="13" fill="#525252">Share of online inquiries resolved without human help</text>
+  <text x="74" y="146.3" font-size="12" fill="#525252" text-anchor="middle">0%</text>
+  <path d="M182 36L182 128" fill="none" stroke="#DDE1E6" stroke-width="1"/>
+  <text x="182" y="146.3" font-size="12" fill="#525252" text-anchor="middle">20%</text>
+  <path d="M290 36L290 128" fill="none" stroke="#DDE1E6" stroke-width="1"/>
+  <text x="290" y="146.3" font-size="12" fill="#525252" text-anchor="middle">40%</text>
+  <path d="M398 36L398 128" fill="none" stroke="#DDE1E6" stroke-width="1"/>
+  <text x="398" y="146.3" font-size="12" fill="#525252" text-anchor="middle">60%</text>
+  <path d="M506 36L506 128" fill="none" stroke="#DDE1E6" stroke-width="1"/>
+  <text x="506" y="146.3" font-size="12" fill="#525252" text-anchor="middle">80%</text>
+  <path d="M614 36L614 128" fill="none" stroke="#DDE1E6" stroke-width="1"/>
+  <text x="614" y="146.3" font-size="12" fill="#525252" text-anchor="middle">100%</text>
+  <rect x="74" y="44" width="161" height="26" fill="#b4c1ce"/>
+  <path d="M237 44H286Q290 44 290 48V66Q290 70 286 70H237Z" fill="#dbe2e9"/>
+  <text x="62" y="62" font-size="14" fill="#12263a" text-anchor="end">Before</text>
+  <text x="300" y="62" font-size="14" fill="#12263a" font-weight="600" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" paint-order="stroke">30%–40%</text>
+  <path d="M74 90H502Q506 90 506 94V112Q506 116 502 116H74Z" fill="#1f3b5c"/>
+  <text x="62" y="108" font-size="14" fill="#12263a" text-anchor="end">After</text>
+  <text x="516" y="108" font-size="14" fill="#12263a" font-weight="600" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" paint-order="stroke">about 80%</text>
+  <path d="M74 36L74 128" fill="none" stroke="#8D8D8D" stroke-width="1"/>
 </svg>

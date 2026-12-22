@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="312" viewBox="0 0 720 312" role="img" font-family="Inter, Helvetica, Arial, sans-serif">
+  <title>The agent execution loop</title>
+  <desc>The model decides the next step and requests a call. The runtime checks permissions and executes it. The result goes back into the context and the model decides again. The loop ends when the task is complete, or escalates to a person.</desc>
+  <rect width="720" height="312" fill="#FFFFFF"/>
+  <rect x="166" y="10" width="368" height="292" rx="4" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+  <text x="182" y="35" font-size="14" fill="#525252" font-weight="600">Execution loop</text>
+  <g>
+  <rect x="10" y="50" width="126" height="60" rx="30" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="73" y="76.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Task objective</text>
+  <text x="73" y="94.3" font-size="12.5" fill="#525252" text-anchor="middle">with a tool list</text>
+  </g>
+  <g>
+  <rect x="262" y="48" width="176" height="64" rx="4" fill="#e8eef5" stroke="#1f3b5c" stroke-width="2"/>
+  <text x="350" y="76.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Reason: the model</text>
+  <text x="350" y="94.3" font-size="12.5" fill="#525252" text-anchor="middle">decides what to do next</text>
+  </g>
+  <g>
+  <rect x="376" y="222" width="144" height="64" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="448" y="250.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Act: the runtime</text>
+  <text x="448" y="268.3" font-size="12.5" fill="#525252" text-anchor="middle">checks and executes</text>
+  </g>
+  <g>
+  <rect x="180" y="222" width="144" height="64" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="252" y="250.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Observe</text>
+  <text x="252" y="268.3" font-size="12.5" fill="#525252" text-anchor="middle">result joins the context</text>
+  </g>
+  <g>
+  <rect x="564" y="41" width="146" height="46" rx="23" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="637" y="69" font-size="14" fill="#12263a" text-anchor="middle">Deliver the result</text>
+  </g>
+  <g>
+  <rect x="564" y="118" width="146" height="46" rx="23" fill="#f7ecd4" stroke="#a03a3a" stroke-width="1.2"/>
+  <text x="637" y="145.7" font-size="13" fill="#12263a" text-anchor="middle">Escalate to a person</text>
+  </g>
+  <g>
+  <rect x="564" y="222" width="146" height="64" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="637" y="250.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">External systems</text>
+  <text x="637" y="268.3" font-size="12.5" fill="#525252" text-anchor="middle">databases, email, ERP</text>
+  </g>
+  <polygon points="262,80 253.5,83.8 253.5,76.2" fill="#8D8D8D"/>
+  <path d="M136 80L254.5 80" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="448,222 444.2,213.5 451.8,213.5" fill="#8D8D8D"/>
+  <path d="M400 112L400 161Q400 167 406 167L442 167Q448 167 448 173L448 214.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <text x="458" y="196.5" font-size="12.5" fill="#12263a">call request</text>
+  <polygon points="324,254 332.5,250.2 332.5,257.8" fill="#8D8D8D"/>
+  <path d="M376 254L331.5 254" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <text x="350" y="244.5" font-size="12.5" fill="#12263a" text-anchor="middle">result</text>
+  <polygon points="300,112 303.8,120.5 296.2,120.5" fill="#8D8D8D"/>
+  <path d="M252 222L252 173Q252 167 258 167L294 167Q300 167 300 161L300 119.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <text x="242" y="196.5" font-size="12.5" fill="#12263a" text-anchor="end">next round</text>
+  <polygon points="564,254 555.5,257.8 555.5,250.2" fill="#8D8D8D"/>
+  <polygon points="520,254 528.5,250.2 528.5,257.8" fill="#8D8D8D"/>
+  <path d="M527.5 254L556.5 254" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <text x="549" y="244.5" font-size="12.5" fill="#12263a" text-anchor="middle">call</text>
+  <polygon points="564,64 555.5,67.8 555.5,60.2" fill="#8D8D8D"/>
+  <path d="M438 64L556.5 64" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <text x="486" y="54.5" font-size="12.5" fill="#12263a" text-anchor="middle">complete</text>
+  <polygon points="564,141 555.5,144.8 555.5,137.2" fill="#a03a3a"/>
+  <path d="M438 96L540 96Q546 96 546 102L546 135.8Q546 141 551.2 141L556.5 141" fill="none" stroke="#a03a3a" stroke-width="1.2"/>
+  <text x="484" y="116.6" font-size="12.5" fill="#12263a" text-anchor="middle">no permission,</text>
+  <text x="484" y="134.2" font-size="12.5" fill="#12263a" text-anchor="middle">stuck, or at limit</text>
+</svg>

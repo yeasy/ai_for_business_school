@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" font-family="Inter, Helvetica, Arial, sans-serif">
+  <title>Four types of costs against three types of benefits</title>
+  <desc>Costs fall into implementation, data, operating, and risk, in no fixed order of size. Benefits rise from cost savings to speed to growth and barriers. Both are compared over a life cycle of about three years. A common narrow estimate compares only the initial build with cost savings.</desc>
+  <rect width="720" height="400" fill="#FFFFFF"/>
+  <rect x="10" y="10" width="372" height="262" rx="4" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+  <text x="26" y="35" font-size="14" fill="#525252" font-weight="600">Costs: no fixed order of size</text>
+  <g>
+  <rect x="26" y="54" width="166" height="94" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="109" y="88.3" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Implementation</text>
+  <text x="109" y="106.4" font-size="12.5" fill="#525252" text-anchor="middle">models, development,</text>
+  <text x="109" y="124.2" font-size="12.5" fill="#525252" text-anchor="middle">integration</text>
+  </g>
+  <g>
+  <rect x="200" y="54" width="166" height="94" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="283" y="88.3" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Data</text>
+  <text x="283" y="106.4" font-size="12.5" fill="#525252" text-anchor="middle">cleaning, governance,</text>
+  <text x="283" y="124.2" font-size="12.5" fill="#525252" text-anchor="middle">access permissions</text>
+  </g>
+  <g>
+  <rect x="26" y="160" width="166" height="94" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="109" y="194.3" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Operating</text>
+  <text x="109" y="212.4" font-size="12.5" fill="#525252" text-anchor="middle">monitoring, evaluation,</text>
+  <text x="109" y="230.2" font-size="12.5" fill="#525252" text-anchor="middle">upkeep, spot checks</text>
+  </g>
+  <g>
+  <rect x="200" y="160" width="166" height="94" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="283" y="194.3" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Risk</text>
+  <text x="283" y="212.4" font-size="12.5" fill="#525252" text-anchor="middle">near zero normally,</text>
+  <text x="283" y="230.2" font-size="12.5" fill="#525252" text-anchor="middle">very high in an incident</text>
+  </g>
+  <rect x="438" y="10" width="272" height="262" rx="4" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+  <text x="454" y="35" font-size="14" fill="#525252" font-weight="600">Benefits: rising upside</text>
+  <g>
+  <rect x="454" y="54" width="240" height="60" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="574" y="80.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Growth and barriers</text>
+  <text x="574" y="98.3" font-size="12.5" fill="#525252" text-anchor="middle">greatest upside, longest horizon</text>
+  </g>
+  <g>
+  <rect x="454" y="124" width="200" height="60" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="554" y="150.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Speed</text>
+  <text x="554" y="168.3" font-size="12.5" fill="#525252" text-anchor="middle">shorter cycles, often missed</text>
+  </g>
+  <g>
+  <rect x="454" y="194" width="150" height="60" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="529" y="220.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Cost savings</text>
+  <text x="529" y="238.3" font-size="12.5" fill="#525252" text-anchor="middle">fastest payoff</text>
+  </g>
+  <polygon points="438,141 429.5,144.8 429.5,137.2" fill="#8D8D8D"/>
+  <polygon points="382,141 390.5,137.2 390.5,144.8" fill="#8D8D8D"/>
+  <path d="M389.5 141L430.5 141" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <text x="410" y="130.5" font-size="12.5" fill="#12263a" text-anchor="middle">weigh</text>
+  <rect x="21" y="49" width="176" height="104" rx="6" fill="none" stroke="#a03a3a" stroke-width="1.75" stroke-dasharray="6 4"/>
+  <rect x="449" y="189" width="160" height="70" rx="6" fill="none" stroke="#a03a3a" stroke-width="1.75" stroke-dasharray="6 4"/>
+  <g>
+  <rect x="10" y="304" width="700" height="44" rx="4" fill="#e8eef5" stroke="#1f3b5c" stroke-width="2"/>
+  <text x="360" y="331" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Accumulate both sides over the same full life cycle, about three years</text>
+  </g>
+  <polygon points="196,304 192.2,295.5 199.8,295.5" fill="#8D8D8D"/>
+  <path d="M196 272L196 296.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="574,304 570.2,295.5 577.8,295.5" fill="#8D8D8D"/>
+  <path d="M574 272L574 296.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <rect x="112" y="368" width="26" height="16" rx="3" fill="none" stroke="#a03a3a" stroke-width="1.75" stroke-dasharray="6 4"/>
+  <text x="148" y="380.7" font-size="13" fill="#12263a">Common narrow estimate: initial implementation cost against cost savings only</text>
+</svg>

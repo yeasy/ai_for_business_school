@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="376" viewBox="0 0 720 376" role="img" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <title>智能体质检闭环</title>
+  <desc>上线前，用黄金评测集做回归测试，不达标就修改系统后重测，达标才上线；上线后，持续监控四类指标，指标下滑或出现失败时追踪原因，失败案例补充进评测集，再进入下一轮测试。</desc>
+  <rect width="720" height="376" fill="#FFFFFF"/>
+  <rect x="10" y="10" width="700" height="168" rx="4" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+  <text x="26" y="35" font-size="14" fill="#525252" font-weight="600">上线前：达标才上线</text>
+  <rect x="10" y="226" width="700" height="140" rx="4" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+  <text x="26" y="351" font-size="14" fill="#525252" font-weight="600">上线后：持续监控</text>
+  <g>
+  <path d="M26 49A82 7 0 0 1 190 49V113A82 7 0 0 1 26 113Z" fill="#e8eef5" stroke="#1f3b5c" stroke-width="2"/>
+  <path d="M26 49A82 7 0 0 0 190 49" fill="none" stroke="#1f3b5c" stroke-width="2"/>
+  <text x="108" y="81.7" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">黄金评测集</text>
+  <text x="108" y="99.8" font-size="12.5" fill="#525252" text-anchor="middle">真实任务与期望结果</text>
+  </g>
+  <g>
+  <rect x="232" y="48" width="182" height="62" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="323" y="75.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">回归测试</text>
+  <text x="323" y="93.3" font-size="12.5" fill="#525252" text-anchor="middle">LLM 评审员打分，人工校准</text>
+  </g>
+  <g>
+  <polygon points="486,48 564,48 580,79 564,110 486,110 470,79" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="525" y="84" font-size="14" fill="#12263a" text-anchor="middle">达标？</text>
+  </g>
+  <g>
+  <rect x="232" y="134" width="182" height="34" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="323" y="156" font-size="14" fill="#12263a" text-anchor="middle">修改系统</text>
+  </g>
+  <polygon points="232,79 223.5,82.8 223.5,75.2" fill="#8D8D8D"/>
+  <path d="M190 79L224.5 79" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="470,79 461.5,82.8 461.5,75.2" fill="#8D8D8D"/>
+  <path d="M414 79L462.5 79" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="414,151 422.5,147.2 422.5,154.8" fill="#a03a3a"/>
+  <path d="M525 110L525 145Q525 151 519 151L421.5 151" fill="none" stroke="#a03a3a" stroke-width="1.2"/>
+  <text x="536" y="136.5" font-size="12.5" fill="#12263a">否</text>
+  <polygon points="323,110 326.8,118.5 319.2,118.5" fill="#8D8D8D"/>
+  <path d="M323 134L323 117.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <text x="332" y="126.5" font-size="12.5" fill="#12263a">重测</text>
+  <polygon points="630,246 626.2,237.5 633.8,237.5" fill="#8D8D8D"/>
+  <path d="M580 79L624 79Q630 79 630 85L630 238.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <text x="604" y="71.5" font-size="12.5" fill="#12263a" text-anchor="middle">是</text>
+  <text x="640" y="206.5" font-size="12.5" fill="#12263a">上线</text>
+  <g>
+  <rect x="528" y="246" width="168" height="62" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="612" y="273.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">生产监控</text>
+  <text x="612" y="291.3" font-size="12.5" fill="#525252" text-anchor="middle">业务、质量、成本、风险</text>
+  </g>
+  <g>
+  <polygon points="312,246 452,246 468,277 452,308 312,308 296,277" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="382" y="272.1" font-size="14" fill="#12263a" text-anchor="middle">指标下滑</text>
+  <text x="382" y="291.8" font-size="14" fill="#12263a" text-anchor="middle">或出现失败？</text>
+  </g>
+  <g>
+  <rect x="26" y="246" width="182" height="62" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="117" y="273.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">追踪定位</text>
+  <text x="117" y="291.3" font-size="12.5" fill="#525252" text-anchor="middle">检索、推理还是工具出错</text>
+  </g>
+  <polygon points="468,277 476.5,273.2 476.5,280.8" fill="#8D8D8D"/>
+  <path d="M528 277L475.5 277" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="208,277 216.5,273.2 216.5,280.8" fill="#8D8D8D"/>
+  <path d="M296 277L215.5 277" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <text x="252" y="268.5" font-size="12.5" fill="#12263a" text-anchor="middle">是，告警</text>
+  <polygon points="612,308 615.8,316.5 608.2,316.5" fill="#8D8D8D"/>
+  <path d="M382 308L382 332Q382 338 388 338L606 338Q612 338 612 332L612 315.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <text x="497" y="342.5" font-size="12.5" fill="#12263a" text-anchor="middle" stroke="#F7F8FA" stroke-width="5" stroke-linejoin="round" paint-order="stroke">否，继续抽样评分</text>
+  <polygon points="108,120 111.8,128.5 104.2,128.5" fill="#8D8D8D"/>
+  <path d="M108 246L108 127.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <text x="118" y="206.5" font-size="12.5" fill="#12263a">失败案例补充进评测集</text>
+</svg>

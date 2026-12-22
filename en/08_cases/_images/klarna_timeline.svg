@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="310" viewBox="0 0 720 310" role="img" font-family="Inter, Helvetica, Arial, sans-serif">
+  <title>Three stages of Klarna’s AI customer service</title>
+  <desc>AI’s share of chats rose from two-thirds in the first month to 80% in 2025, and service cost per transaction fell. Published average satisfaction stayed level, yet the CEO admitted in May 2025 that quality had dropped. Klarna then strengthened human support alongside AI.</desc>
+  <rect width="720" height="310" fill="#FFFFFF"/>
+  <g>
+  <rect x="86" y="10" width="303" height="32" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="237.5" y="31" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Early gains</text>
+  </g>
+  <g>
+  <rect x="399" y="10" width="146.5" height="32" rx="4" fill="#f7ecd4" stroke="#a03a3a" stroke-width="1.2"/>
+  <text x="472.2" y="31" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Reversal</text>
+  </g>
+  <g>
+  <rect x="555.5" y="10" width="146.5" height="32" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="628.8" y="31" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">Two tracks</text>
+  </g>
+  <path d="M82 62L712 62" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <circle cx="159.2" cy="62" r="5" fill="#1f3b5c" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="159.2" y="86.5" font-size="12.5" fill="#12263a" font-weight="600" text-anchor="middle">Feb 2024</text>
+  <circle cx="315.8" cy="62" r="5" fill="#1f3b5c" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="315.8" y="86.5" font-size="12.5" fill="#12263a" font-weight="600" text-anchor="middle">Q1 2025</text>
+  <circle cx="472.2" cy="62" r="5" fill="#1f3b5c" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="472.2" y="86.5" font-size="12.5" fill="#12263a" font-weight="600" text-anchor="middle">May 2025</text>
+  <circle cx="628.8" cy="62" r="5" fill="#1f3b5c" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="628.8" y="86.5" font-size="12.5" fill="#12263a" font-weight="600" text-anchor="middle">Full year 2025</text>
+  <text x="74" y="137.5" font-size="13" fill="#12263a" text-anchor="end">AI and</text>
+  <text x="74" y="155.8" font-size="13" fill="#12263a" text-anchor="end">cost</text>
+  <text x="74" y="245.5" font-size="13" fill="#12263a" text-anchor="end">Quality</text>
+  <text x="74" y="263.8" font-size="13" fill="#12263a" text-anchor="end">and staff</text>
+  <g>
+  <rect x="86" y="100" width="146.5" height="84" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="159.2" y="128.9" font-size="13" fill="#12263a" font-weight="600" text-anchor="middle">2/3 of chats</text>
+  <text x="159.2" y="146.7" font-size="12.5" fill="#525252" text-anchor="middle">equal to 700</text>
+  <text x="159.2" y="164.5" font-size="12.5" fill="#525252" text-anchor="middle">full-time agents</text>
+  </g>
+  <g>
+  <rect x="86" y="208" width="146.5" height="84" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="159.2" y="236.9" font-size="13" fill="#12263a" font-weight="600" text-anchor="middle">Same satisfaction</text>
+  <text x="159.2" y="254.7" font-size="12.5" fill="#525252" text-anchor="middle">as with human</text>
+  <text x="159.2" y="272.5" font-size="12.5" fill="#525252" text-anchor="middle">agents</text>
+  </g>
+  <g>
+  <rect x="242.5" y="100" width="146.5" height="84" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="315.8" y="128.9" font-size="13" fill="#12263a" font-weight="600" text-anchor="middle">Cost down 40%</text>
+  <text x="315.8" y="146.7" font-size="12.5" fill="#525252" text-anchor="middle">per transaction,</text>
+  <text x="315.8" y="164.5" font-size="12.5" fill="#525252" text-anchor="middle">from Q1 2023</text>
+  </g>
+  <g>
+  <rect x="242.5" y="208" width="146.5" height="84" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="315.8" y="236.9" font-size="13" fill="#12263a" font-weight="600" text-anchor="middle">Satisfaction flat</text>
+  <text x="315.8" y="254.7" font-size="12.5" fill="#525252" text-anchor="middle">self-reported,</text>
+  <text x="315.8" y="272.5" font-size="12.5" fill="#525252" text-anchor="middle">hiring stopped</text>
+  </g>
+  <g>
+  <rect x="399" y="100" width="146.5" height="84" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="472.2" y="128.9" font-size="13" fill="#12263a" font-weight="600" text-anchor="middle">AI stays on</text>
+  <text x="472.2" y="146.7" font-size="12.5" fill="#525252" text-anchor="middle">its share</text>
+  <text x="472.2" y="164.5" font-size="12.5" fill="#525252" text-anchor="middle">keeps rising</text>
+  </g>
+  <g>
+  <rect x="399" y="208" width="146.5" height="84" rx="4" fill="#f7ecd4" stroke="#a03a3a" stroke-width="1.2"/>
+  <text x="472.2" y="236.9" font-size="13" fill="#12263a" font-weight="600" text-anchor="middle">CEO: quality fell</text>
+  <text x="472.2" y="254.7" font-size="12.5" fill="#525252" text-anchor="middle">average score</text>
+  <text x="472.2" y="272.5" font-size="12.5" fill="#525252" text-anchor="middle">raised no alarm</text>
+  </g>
+  <g>
+  <rect x="555.5" y="100" width="146.5" height="84" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="628.8" y="128.9" font-size="13" fill="#12263a" font-weight="600" text-anchor="middle">80% of chats</text>
+  <text x="628.8" y="146.7" font-size="12.5" fill="#525252" text-anchor="middle">equal to 850+</text>
+  <text x="628.8" y="164.5" font-size="12.5" fill="#525252" text-anchor="middle">full-time agents</text>
+  </g>
+  <g>
+  <rect x="555.5" y="208" width="146.5" height="84" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="628.8" y="236.9" font-size="13" fill="#12263a" font-weight="600" text-anchor="middle">More human staff</text>
+  <text x="628.8" y="254.7" font-size="12.5" fill="#525252" text-anchor="middle">pilot hiring, a person</text>
+  <text x="628.8" y="272.5" font-size="12.5" fill="#525252" text-anchor="middle">always available</text>
+  </g>
+</svg>

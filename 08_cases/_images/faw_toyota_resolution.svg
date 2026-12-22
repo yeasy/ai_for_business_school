@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="156" viewBox="0 0 720 156" role="img" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <title>一汽丰田在线客服独立解决率</title>
+  <desc>提升前为 30% 至 40% 的区间，提升后约 80%。</desc>
+  <rect width="720" height="156" fill="#FFFFFF"/>
+  <text x="10" y="22.7" font-size="13" fill="#525252">在线客服独立解决率</text>
+  <text x="74" y="146.3" font-size="12" fill="#525252" text-anchor="middle">0%</text>
+  <path d="M182 36L182 128" fill="none" stroke="#DDE1E6" stroke-width="1"/>
+  <text x="182" y="146.3" font-size="12" fill="#525252" text-anchor="middle">20%</text>
+  <path d="M290 36L290 128" fill="none" stroke="#DDE1E6" stroke-width="1"/>
+  <text x="290" y="146.3" font-size="12" fill="#525252" text-anchor="middle">40%</text>
+  <path d="M398 36L398 128" fill="none" stroke="#DDE1E6" stroke-width="1"/>
+  <text x="398" y="146.3" font-size="12" fill="#525252" text-anchor="middle">60%</text>
+  <path d="M506 36L506 128" fill="none" stroke="#DDE1E6" stroke-width="1"/>
+  <text x="506" y="146.3" font-size="12" fill="#525252" text-anchor="middle">80%</text>
+  <path d="M614 36L614 128" fill="none" stroke="#DDE1E6" stroke-width="1"/>
+  <text x="614" y="146.3" font-size="12" fill="#525252" text-anchor="middle">100%</text>
+  <rect x="74" y="44" width="161" height="26" fill="#b4c1ce"/>
+  <path d="M237 44H286Q290 44 290 48V66Q290 70 286 70H237Z" fill="#dbe2e9"/>
+  <text x="62" y="62" font-size="14" fill="#12263a" text-anchor="end">提升前</text>
+  <text x="300" y="62" font-size="14" fill="#12263a" font-weight="600" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" paint-order="stroke">30%–40%</text>
+  <path d="M74 90H502Q506 90 506 94V112Q506 116 502 116H74Z" fill="#1f3b5c"/>
+  <text x="62" y="108" font-size="14" fill="#12263a" text-anchor="end">提升后</text>
+  <text x="516" y="108" font-size="14" fill="#12263a" font-weight="600" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" paint-order="stroke">约 80%</text>
+  <path d="M74 36L74 128" fill="none" stroke="#8D8D8D" stroke-width="1"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="182" viewBox="0 0 720 182" role="img" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <title>工业企业应用大模型与智能体的比例</title>
+  <desc>已应用的企业从 2024 年的 9.6% 升至 2025 年的 47.5%，其中在多个环节应用的从 1.7% 升至 35%。</desc>
+  <rect width="720" height="182" fill="#FFFFFF"/>
+  <text x="10" y="22.7" font-size="13" fill="#525252">占受访工业企业的比例</text>
+  <text x="146" y="70" font-size="14" fill="#12263a" text-anchor="end">已应用</text>
+  <path d="M196 42H280.3Q284.3 42 284.3 46V60Q284.3 64 280.3 64H196Z" fill="#b4c1ce"/>
+  <text x="186" y="57.5" font-size="12.5" fill="#525252" text-anchor="end">2024</text>
+  <text x="292.3" y="58" font-size="14" fill="#12263a">9.6%</text>
+  <path d="M196 66H629Q633 66 633 70V84Q633 88 629 88H196Z" fill="#1f3b5c"/>
+  <text x="186" y="81.5" font-size="12.5" fill="#525252" text-anchor="end">2025</text>
+  <text x="641" y="82" font-size="14" fill="#12263a" font-weight="600">47.5%</text>
+  <text x="146" y="140" font-size="14" fill="#12263a" text-anchor="end">其中：多个环节应用</text>
+  <path d="M196 112H207.6Q211.6 112 211.6 116V130Q211.6 134 207.6 134H196Z" fill="#b4c1ce"/>
+  <text x="186" y="127.5" font-size="12.5" fill="#525252" text-anchor="end">2024</text>
+  <text x="219.6" y="128" font-size="14" fill="#12263a">1.7%</text>
+  <path d="M196 136H514Q518 136 518 140V154Q518 158 514 158H196Z" fill="#1f3b5c"/>
+  <text x="186" y="151.5" font-size="12.5" fill="#525252" text-anchor="end">2025</text>
+  <text x="526" y="152" font-size="14" fill="#12263a" font-weight="600">35%</text>
+  <path d="M196 36L196 164" fill="none" stroke="#8D8D8D" stroke-width="1"/>
+</svg>

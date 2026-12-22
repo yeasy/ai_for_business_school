@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="268" viewBox="0 0 720 268" role="img" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <title>海尔卡奥斯的数据飞轮</title>
+  <desc>采集产线数据，沉淀为行业知识库，训练细分场景模型，组装成智能体；智能体上线运行后产生新数据，回到第一步。</desc>
+  <rect width="720" height="268" fill="#FFFFFF"/>
+  <g>
+  <rect x="60" y="14" width="250" height="68" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="185" y="44.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">① 采集产线数据</text>
+  <text x="185" y="62.3" font-size="12.5" fill="#525252" text-anchor="middle">依托产线已有的信息化基础</text>
+  </g>
+  <g>
+  <rect x="410" y="14" width="250" height="68" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="535" y="44.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">② 沉淀为行业知识库</text>
+  <text x="535" y="62.3" font-size="12.5" fill="#525252" text-anchor="middle">机理模型、专家算法</text>
+  </g>
+  <g>
+  <rect x="410" y="186" width="250" height="68" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="535" y="225" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">③ 训练细分场景的模型</text>
+  </g>
+  <g>
+  <rect x="60" y="186" width="250" height="68" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="185" y="216.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">④ 组装智能体并上线运行</text>
+  <text x="185" y="234.3" font-size="12.5" fill="#525252" text-anchor="middle">执行节能、排产等任务</text>
+  </g>
+  <polygon points="410,48 401.5,51.8 401.5,44.2" fill="#1f3b5c"/>
+  <path d="M310 48L402.5 48" fill="none" stroke="#1f3b5c" stroke-width="1.8"/>
+  <polygon points="535,186 531.2,177.5 538.8,177.5" fill="#1f3b5c"/>
+  <path d="M535 82L535 178.5" fill="none" stroke="#1f3b5c" stroke-width="1.8"/>
+  <polygon points="310,220 318.5,216.2 318.5,223.8" fill="#1f3b5c"/>
+  <path d="M410 220L317.5 220" fill="none" stroke="#1f3b5c" stroke-width="1.8"/>
+  <polygon points="185,82 188.8,90.5 181.2,90.5" fill="#1f3b5c"/>
+  <path d="M185 186L185 89.5" fill="none" stroke="#1f3b5c" stroke-width="1.8"/>
+  <text x="197" y="138.7" font-size="13" fill="#12263a" font-weight="600">运行产生新数据</text>
+</svg>

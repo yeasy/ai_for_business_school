@@ -1,33 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="379" viewBox="0 0 920 379" role="img" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="206" viewBox="0 0 720 206" role="img" font-family="Inter, Helvetica, Arial, sans-serif">
   <title>Months from target to preclinical candidate</title>
-  <desc>Insilico Medicine 18 months. Conventional 30 to 48 months or 54 months.</desc>
-  <rect x="0" y="0" width="920" height="379" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
-  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">Months from target to preclinical candidate</text>
-  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M320 86L320 250" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="320" y="274" font-size="19" font-weight="400" fill="#425c73" text-anchor="middle">0</text>
-  <path d="M430 86L430 250" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="430" y="274" font-size="19" font-weight="400" fill="#425c73" text-anchor="middle">12</text>
-  <path d="M540 86L540 250" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="540" y="274" font-size="19" font-weight="400" fill="#425c73" text-anchor="middle">24</text>
-  <path d="M650 86L650 250" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="650" y="274" font-size="19" font-weight="400" fill="#425c73" text-anchor="middle">36</text>
-  <path d="M760 86L760 250" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="760" y="274" font-size="19" font-weight="400" fill="#425c73" text-anchor="middle">48</text>
-  <path d="M870 86L870 250" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="870" y="274" font-size="19" font-weight="400" fill="#425c73" text-anchor="middle">60</text>
-  <text x="304" y="123" font-size="21" font-weight="600" fill="#122f4b" text-anchor="end">Insilico, IPF program</text>
-  <rect x="320" y="100" width="165" height="32" fill="#087b74" rx="0" stroke="#087b74" stroke-width="0"/>
-  <rect x="491" y="102" width="120" height="28" fill="#ffffff" rx="0" stroke="none" stroke-width="0"/>
-  <text x="495" y="124" font-size="21" font-weight="700" fill="#122f4b" text-anchor="start">18 months</text>
-  <text x="304" y="175" font-size="21" font-weight="600" fill="#122f4b" text-anchor="end">Conventional (2026 release)</text>
-  <rect x="320" y="152" width="275" height="32" fill="#8aa2ba" rx="0" stroke="#8aa2ba" stroke-width="0"/>
-  <rect x="595" y="152" width="165" height="32" fill="#eaf1f8" rx="0" stroke="#8aa2ba" stroke-width="2"/>
-  <text x="677.5" y="176" font-size="20" font-weight="700" fill="#122f4b" text-anchor="middle">30–48 months</text>
-  <text x="304" y="227" font-size="21" font-weight="600" fill="#122f4b" text-anchor="end">Conventional (prospectus)</text>
-  <rect x="320" y="204" width="495" height="32" fill="#285785" rx="0" stroke="#285785" stroke-width="0"/>
-  <text x="805" y="228" font-size="21" font-weight="700" fill="#ffffff" text-anchor="end">54 months</text>
-  <path d="M30 292L890 292" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="30" y="317" font-size="18" font-weight="400" fill="#425c73" text-anchor="start">Sources: Insilico Medicine announcements; Frost &amp; Sullivan data cited in its prospectus (4.5 years).</text>
-  <text x="30" y="341" font-size="18" font-weight="400" fill="#425c73" text-anchor="start">Clinical trials and regulatory review are excluded.</text>
+  <desc>Insilico’s IPF program took under 18 months. The conventional path takes 30–48 months according to a 2026 company release and about 54 months according to the prospectus.</desc>
+  <rect width="720" height="206" fill="#FFFFFF"/>
+  <text x="10" y="22.7" font-size="13" fill="#525252">Months from proposing the target to nominating a preclinical candidate</text>
+  <text x="212" y="196.3" font-size="12" fill="#525252" text-anchor="middle">0</text>
+  <path d="M293.6 36L293.6 180" fill="none" stroke="#DDE1E6" stroke-width="1"/>
+  <text x="293.6" y="196.3" font-size="12" fill="#525252" text-anchor="middle">12</text>
+  <path d="M375.2 36L375.2 180" fill="none" stroke="#DDE1E6" stroke-width="1"/>
+  <text x="375.2" y="196.3" font-size="12" fill="#525252" text-anchor="middle">24</text>
+  <path d="M456.8 36L456.8 180" fill="none" stroke="#DDE1E6" stroke-width="1"/>
+  <text x="456.8" y="196.3" font-size="12" fill="#525252" text-anchor="middle">36</text>
+  <path d="M538.4 36L538.4 180" fill="none" stroke="#DDE1E6" stroke-width="1"/>
+  <text x="538.4" y="196.3" font-size="12" fill="#525252" text-anchor="middle">48</text>
+  <path d="M620 36L620 180" fill="none" stroke="#DDE1E6" stroke-width="1"/>
+  <text x="620" y="196.3" font-size="12" fill="#525252" text-anchor="middle">60</text>
+  <text x="200" y="59" font-size="14" fill="#12263a" text-anchor="end">Insilico, IPF program</text>
+  <text x="200" y="98.5" font-size="14" fill="#12263a" text-anchor="end">Conventional path</text>
+  <text x="200" y="116.1" font-size="12" fill="#525252" text-anchor="end">2026 company release</text>
+  <text x="200" y="146.5" font-size="14" fill="#12263a" text-anchor="end">Conventional path</text>
+  <text x="200" y="164.1" font-size="12" fill="#525252" text-anchor="end">prospectus (Frost &amp; Sullivan)</text>
+  <path d="M212 42H330.4Q334.4 42 334.4 46V62Q334.4 66 330.4 66H212Z" fill="#1f3b5c"/>
+  <text x="344.4" y="59" font-size="14" fill="#12263a" font-weight="600" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" paint-order="stroke">under 18</text>
+  <rect x="212" y="90" width="203" height="24" fill="#b4c1ce"/>
+  <path d="M417 90H534.4Q538.4 90 538.4 94V110Q538.4 114 534.4 114H417Z" fill="#dbe2e9"/>
+  <text x="548.4" y="107" font-size="14" fill="#12263a" font-weight="600" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" paint-order="stroke">30–48</text>
+  <path d="M212 138H575.2Q579.2 138 579.2 142V158Q579.2 162 575.2 162H212Z" fill="#b4c1ce"/>
+  <text x="589.2" y="155" font-size="14" fill="#12263a" font-weight="600" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" paint-order="stroke">about 54</text>
+  <path d="M212 36L212 180" fill="none" stroke="#8D8D8D" stroke-width="1"/>
 </svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <title>数据分级与部署方式的匹配</title>
+  <desc>公开级用公有云 API；内部级用公有云 API 加企业协议；敏感级先看能否可靠脱敏，能则降级后用公有云或专有云，不能则用专有云或专属实例；核心级私有化部署开源模型，数据不出自有或专属环境。</desc>
+  <rect width="720" height="400" fill="#FFFFFF"/>
+  <text x="116" y="23" font-size="14" fill="#525252" font-weight="600" text-anchor="middle">场景涉及的数据</text>
+  <text x="586" y="23" font-size="14" fill="#525252" font-weight="600" text-anchor="middle">部署方式</text>
+  <g>
+  <rect x="10" y="38" width="212" height="58" rx="4" fill="#FFFFFF" stroke="#8fa3b8" stroke-width="1"/>
+  <text x="116" y="63.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">公开级</text>
+  <text x="116" y="81.3" font-size="12.5" fill="#525252" text-anchor="middle">官网内容、公开产品资料</text>
+  </g>
+  <g>
+  <rect x="10" y="112" width="212" height="58" rx="4" fill="#f3f6fa" stroke="#6f88a3" stroke-width="1"/>
+  <text x="116" y="137.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">内部级</text>
+  <text x="116" y="155.3" font-size="12.5" fill="#525252" text-anchor="middle">一般经营文档、流程记录</text>
+  </g>
+  <g>
+  <rect x="10" y="218" width="212" height="58" rx="4" fill="#e4ebf3" stroke="#456487" stroke-width="1"/>
+  <text x="116" y="243.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">敏感级</text>
+  <text x="116" y="261.3" font-size="12.5" fill="#525252" text-anchor="middle">客户信息、财务、合同</text>
+  </g>
+  <g>
+  <rect x="10" y="330" width="212" height="58" rx="4" fill="#cfdbe8" stroke="#1f3b5c" stroke-width="1.5"/>
+  <text x="116" y="355.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">核心级</text>
+  <text x="116" y="373.3" font-size="12.5" fill="#525252" text-anchor="middle">配方、工艺、监管红线数据</text>
+  </g>
+  <g>
+  <rect x="462" y="38" width="248" height="58" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="586" y="63.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">公有云 API</text>
+  <text x="586" y="81.3" font-size="12.5" fill="#525252" text-anchor="middle">可用厂商最新模型，起步成本最低</text>
+  </g>
+  <g>
+  <rect x="462" y="112" width="248" height="58" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="586" y="137.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">公有云 API＋企业协议</text>
+  <text x="586" y="155.3" font-size="12.5" fill="#525252" text-anchor="middle">不训练承诺、加密传输</text>
+  </g>
+  <g>
+  <rect x="462" y="186" width="248" height="54" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="586" y="209.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">公有云或专有云</text>
+  <text x="586" y="227.3" font-size="12.5" fill="#525252" text-anchor="middle">按降级后的级别处理</text>
+  </g>
+  <g>
+  <rect x="462" y="254" width="248" height="54" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="586" y="277.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">专有云或专属实例</text>
+  <text x="586" y="295.3" font-size="12.5" fill="#525252" text-anchor="middle">隔离、审计、私网接入</text>
+  </g>
+  <g>
+  <rect x="462" y="330" width="248" height="58" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="586" y="355.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">私有化部署开源模型</text>
+  <text x="586" y="373.3" font-size="12.5" fill="#525252" text-anchor="middle">数据不出自有或专属环境</text>
+  </g>
+  <g>
+  <polygon points="272,218 376,218 392,247 376,276 272,276 256,247" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="324" y="252" font-size="14" fill="#12263a" text-anchor="middle">能可靠脱敏？</text>
+  </g>
+  <polygon points="462,67 453.5,70.8 453.5,63.2" fill="#8D8D8D"/>
+  <path d="M222 67L454.5 67" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="462,141 453.5,144.8 453.5,137.2" fill="#8D8D8D"/>
+  <path d="M222 141L454.5 141" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="462,359 453.5,362.8 453.5,355.2" fill="#8D8D8D"/>
+  <path d="M222 359L454.5 359" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="256,247 247.5,250.8 247.5,243.2" fill="#8D8D8D"/>
+  <path d="M222 247L248.5 247" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="462,213 453.5,216.8 453.5,209.2" fill="#8D8D8D"/>
+  <path d="M392 247L410 247Q416 247 416 241L416 219Q416 213 422 213L454.5 213" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <polygon points="462,281 453.5,284.8 453.5,277.2" fill="#8D8D8D"/>
+  <path d="M392 247L410 247Q416 247 416 253L416 275Q416 281 422 281L454.5 281" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+  <text x="438" y="205.5" font-size="12.5" fill="#12263a" text-anchor="middle">能</text>
+  <text x="438" y="299.5" font-size="12.5" fill="#12263a" text-anchor="middle">不能</text>
+</svg>

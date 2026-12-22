@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="268" viewBox="0 0 720 268" role="img" font-family="Inter, Helvetica, Arial, sans-serif">
+  <title>Haier COSMOPlat’s data flywheel</title>
+  <desc>Collect production line data, build an industry knowledge base, train task-specific models, and assemble agents. Agents in operation produce new data, which feeds the first step.</desc>
+  <rect width="720" height="268" fill="#FFFFFF"/>
+  <g>
+  <rect x="60" y="14" width="250" height="68" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="185" y="44.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">① Collect line data</text>
+  <text x="185" y="62.3" font-size="12.5" fill="#525252" text-anchor="middle">builds on existing plant IT systems</text>
+  </g>
+  <g>
+  <rect x="410" y="14" width="250" height="68" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="535" y="44.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">② Build a knowledge base</text>
+  <text x="535" y="62.3" font-size="12.5" fill="#525252" text-anchor="middle">mechanistic models, expert algorithms</text>
+  </g>
+  <g>
+  <rect x="410" y="186" width="250" height="68" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="535" y="225" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">③ Train task-specific models</text>
+  </g>
+  <g>
+  <rect x="60" y="186" width="250" height="68" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+  <text x="185" y="216.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">④ Assemble and run agents</text>
+  <text x="185" y="234.3" font-size="12.5" fill="#525252" text-anchor="middle">energy saving, scheduling, and more</text>
+  </g>
+  <polygon points="410,48 401.5,51.8 401.5,44.2" fill="#1f3b5c"/>
+  <path d="M310 48L402.5 48" fill="none" stroke="#1f3b5c" stroke-width="1.8"/>
+  <polygon points="535,186 531.2,177.5 538.8,177.5" fill="#1f3b5c"/>
+  <path d="M535 82L535 178.5" fill="none" stroke="#1f3b5c" stroke-width="1.8"/>
+  <polygon points="310,220 318.5,216.2 318.5,223.8" fill="#1f3b5c"/>
+  <path d="M410 220L317.5 220" fill="none" stroke="#1f3b5c" stroke-width="1.8"/>
+  <polygon points="185,82 188.8,90.5 181.2,90.5" fill="#1f3b5c"/>
+  <path d="M185 186L185 89.5" fill="none" stroke="#1f3b5c" stroke-width="1.8"/>
+  <text x="197" y="138.7" font-size="13" fill="#12263a" font-weight="600">operation produces new data</text>
+</svg>

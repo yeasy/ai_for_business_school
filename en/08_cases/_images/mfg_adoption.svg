@@ -1,40 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="487" viewBox="0 0 920 487" role="img" font-family="Arial, Helvetica, sans-serif">
-  <title>AI adoption among industrial firms in China</title>
-  <desc>2024 and 2025. Any use 9.6% and 47.5%. Use across several functions 1.7% and 35%.</desc>
-  <rect x="0" y="0" width="920" height="487" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
-  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">AI adoption among industrial firms in China</text>
-  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M116 354L889 354" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="100" y="361" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">0%</text>
-  <path d="M116 309.4L889 309.4" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="100" y="316.4" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">10%</text>
-  <path d="M116 264.8L889 264.8" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="100" y="271.8" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">20%</text>
-  <path d="M116 220.2L889 220.2" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="100" y="227.2" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">30%</text>
-  <path d="M116 175.6L889 175.6" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="100" y="182.6" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">40%</text>
-  <path d="M116 131L889 131" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="100" y="138" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">50%</text>
-  <rect x="185" y="311.184" width="120" height="42.816" fill="#eaf1f8" rx="0" stroke="#285785" stroke-width="2"/>
-  <rect x="197" y="279.184" width="96" height="28" fill="#ffffff" rx="0" stroke="none" stroke-width="0"/>
-  <text x="245" y="301.184" font-size="26" font-weight="700" fill="#122f4b" text-anchor="middle">9.6%</text>
-  <rect x="315" y="142.15" width="120" height="211.85" fill="#122f4b" rx="0" stroke="#122f4b" stroke-width="2"/>
-  <rect x="327" y="110.15" width="96" height="28" fill="#ffffff" rx="0" stroke="none" stroke-width="0"/>
-  <text x="375" y="132.15" font-size="26" font-weight="700" fill="#122f4b" text-anchor="middle">47.5%</text>
-  <text x="310" y="389" font-size="23" font-weight="500" fill="#122f4b" text-anchor="middle">Any use</text>
-  <rect x="572" y="346.418" width="120" height="7.582" fill="#eaf1f8" rx="0" stroke="#285785" stroke-width="2"/>
-  <rect x="584" y="314.418" width="96" height="28" fill="#ffffff" rx="0" stroke="none" stroke-width="0"/>
-  <text x="632" y="336.418" font-size="26" font-weight="700" fill="#122f4b" text-anchor="middle">1.7%</text>
-  <rect x="702" y="197.9" width="120" height="156.1" fill="#122f4b" rx="0" stroke="#122f4b" stroke-width="2"/>
-  <rect x="714" y="165.9" width="96" height="28" fill="#ffffff" rx="0" stroke="none" stroke-width="0"/>
-  <text x="762" y="187.9" font-size="26" font-weight="700" fill="#122f4b" text-anchor="middle">35%</text>
-  <text x="697" y="389" font-size="23" font-weight="500" fill="#122f4b" text-anchor="middle">Several functions</text>
-  <rect x="640" y="82" width="20" height="16" fill="#eaf1f8" rx="0" stroke="#285785" stroke-width="2"/>
-  <text x="668" y="97" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">2024</text>
-  <rect x="766" y="82" width="20" height="16" fill="#122f4b" rx="0" stroke="#122f4b" stroke-width="2"/>
-  <text x="794" y="97" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">2025</text>
-  <path d="M30 419L890 419" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="30" y="444" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">Source: IDC 2025 survey, as reported in the press. The sample and the threshold for</text>
-  <text x="30" y="469" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">counting a firm as a user were not published.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="182" viewBox="0 0 720 182" role="img" font-family="Inter, Helvetica, Arial, sans-serif">
+  <title>Industrial companies using large models and agents</title>
+  <desc>Any use rose from 9.6% in 2024 to 47.5% in 2025. Use across several functions rose from 1.7% to 35%.</desc>
+  <rect width="720" height="182" fill="#FFFFFF"/>
+  <text x="10" y="22.7" font-size="13" fill="#525252">Share of surveyed industrial companies</text>
+  <text x="158" y="70" font-size="14" fill="#12263a" text-anchor="end">Any use</text>
+  <path d="M208 42H289.4Q293.4 42 293.4 46V60Q293.4 64 289.4 64H208Z" fill="#b4c1ce"/>
+  <text x="198" y="57.5" font-size="12.5" fill="#525252" text-anchor="end">2024</text>
+  <text x="301.4" y="58" font-size="14" fill="#12263a">9.6%</text>
+  <path d="M208 66H626.8Q630.8 66 630.8 70V84Q630.8 88 626.8 88H208Z" fill="#1f3b5c"/>
+  <text x="198" y="81.5" font-size="12.5" fill="#525252" text-anchor="end">2025</text>
+  <text x="638.8" y="82" font-size="14" fill="#12263a" font-weight="600">47.5%</text>
+  <text x="158" y="140" font-size="14" fill="#12263a" text-anchor="end">In several functions</text>
+  <path d="M208 112H219.1Q223.1 112 223.1 116V130Q223.1 134 219.1 134H208Z" fill="#b4c1ce"/>
+  <text x="198" y="127.5" font-size="12.5" fill="#525252" text-anchor="end">2024</text>
+  <text x="231.1" y="128" font-size="14" fill="#12263a">1.7%</text>
+  <path d="M208 136H515.5Q519.5 136 519.5 140V154Q519.5 158 515.5 158H208Z" fill="#1f3b5c"/>
+  <text x="198" y="151.5" font-size="12.5" fill="#525252" text-anchor="end">2025</text>
+  <text x="527.5" y="152" font-size="14" fill="#12263a" font-weight="600">35%</text>
+  <path d="M208 36L208 164" fill="none" stroke="#8D8D8D" stroke-width="1"/>
 </svg>
