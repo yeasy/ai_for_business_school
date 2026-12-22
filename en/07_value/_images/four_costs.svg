@@ -1,20 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="539" viewBox="0 0 920 539" role="img" font-family="Arial, Helvetica, sans-serif">
-  <title>Four types of AI project costs</title>
-  <rect x="0" y="0" width="920" height="539" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
-  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">Four types of AI project costs</text>
-  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <rect x="37" y="84" width="846" height="89" fill="#122f4b" rx="3" stroke="none" stroke-width="1.5"/>
-  <text x="460" y="119" font-size="23" font-weight="700" fill="#ffffff" text-anchor="middle">Data  ·  Usually the largest expense</text>
-  <text x="460" y="151" font-size="20" font-weight="400" fill="#ffffff" text-anchor="middle">Cleaning, governance, connections and access rights</text>
-  <rect x="95" y="183" width="730" height="89" fill="#285785" rx="3" stroke="none" stroke-width="1.5"/>
-  <text x="460" y="218" font-size="23" font-weight="700" fill="#ffffff" text-anchor="middle">Operations  ·  Easy to underestimate</text>
-  <text x="460" y="250" font-size="20" font-weight="400" fill="#ffffff" text-anchor="middle">Monitoring, evaluation, upgrades and spot checks</text>
-  <rect x="155" y="282" width="610" height="89" fill="#087b74" rx="3" stroke="none" stroke-width="1.5"/>
-  <text x="460" y="317" font-size="23" font-weight="700" fill="#ffffff" text-anchor="middle">Implementation  ·  Often the smallest expense</text>
-  <text x="460" y="349" font-size="20" font-weight="400" fill="#ffffff" text-anchor="middle">Models, development and integration</text>
-  <rect x="236" y="381" width="448" height="89" fill="#fff1dc" rx="3" stroke="none" stroke-width="1.5"/>
-  <text x="460" y="416" font-size="23" font-weight="700" fill="#122f4b" text-anchor="middle">Risk  ·  Rare but potentially costly</text>
-  <text x="460" y="448" font-size="20" font-weight="400" fill="#122f4b" text-anchor="middle">A single incident can erase a year’s gains.</text>
-  <path d="M30 496L890 496" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="30" y="521" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">Bar lengths illustrate the relative size of routine costs. See Section 7.3.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Four types of costs in exercise TCO-01</title>
+  <rect x="0" y="0" width="920" height="560" fill="#ffffff"/>
+  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">Four types of costs in exercise TCO-01</text>
+  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none"/>
+  <text x="30" y="98" font-size="20" font-weight="400" fill="#425c73" text-anchor="start">Three-year total: RMB 4.24 million (hypothetical data)</text>
+  <text x="184" y="169" font-size="21" font-weight="700" fill="#122f4b" text-anchor="end">Implementation</text>
+  <rect x="200" y="122" width="117" height="76" fill="#122f4b" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="258.5" y="155" font-size="18" font-weight="400" fill="#ffffff" text-anchor="middle">Build</text>
+  <text x="258.5" y="180" font-size="18" font-weight="400" fill="#ffffff" text-anchor="middle">0.60</text>
+  <rect x="317" y="122" width="210.6" height="76" fill="#285785" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="422.3" y="155" font-size="18" font-weight="400" fill="#ffffff" text-anchor="middle">Model fees</text>
+  <text x="422.3" y="180" font-size="18" font-weight="400" fill="#ffffff" text-anchor="middle">1.08</text>
+  <rect x="527.6" y="122" width="140.4" height="76" fill="#4a6d92" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="597.8" y="155" font-size="18" font-weight="400" fill="#ffffff" text-anchor="middle">Platform</text>
+  <text x="597.8" y="180" font-size="18" font-weight="400" fill="#ffffff" text-anchor="middle">0.72</text>
+  <text x="680" y="168" font-size="19" font-weight="400" fill="#122f4b" text-anchor="start">2.40 million (57%)</text>
+  <text x="184" y="263" font-size="21" font-weight="700" fill="#122f4b" text-anchor="end">Operations</text>
+  <rect x="200" y="216" width="280.8" height="76" fill="#087b74" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="340.4" y="249" font-size="18" font-weight="400" fill="#ffffff" text-anchor="middle">Monitoring, upkeep</text>
+  <text x="340.4" y="274" font-size="18" font-weight="400" fill="#ffffff" text-anchor="middle">1.44</text>
+  <text x="492.8" y="262" font-size="19" font-weight="400" fill="#122f4b" text-anchor="start">1.44 million (34%)</text>
+  <text x="184" y="357" font-size="21" font-weight="700" fill="#122f4b" text-anchor="end">Data</text>
+  <rect x="200" y="310" width="78" height="76" fill="#8a5a00" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="290" y="356" font-size="19" font-weight="400" fill="#122f4b" text-anchor="start">0.40 million (9%)</text>
+  <text x="184" y="451" font-size="21" font-weight="700" fill="#122f4b" text-anchor="end">Risk</text>
+  <rect x="200" y="404" width="250" height="76" fill="#ffffff" stroke="#425c73" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <text x="325" y="449" font-size="19" font-weight="400" fill="#425c73" text-anchor="middle">Not estimated here</text>
+  <path d="M30 504L890 504" stroke="#ccd8e3" stroke-width="1.5" fill="none"/>
+  <text x="30" y="534" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">An exercise, not an industry breakdown. Weak data or higher usage changes the mix.</text>
 </svg>

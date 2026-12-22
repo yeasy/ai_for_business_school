@@ -14,8 +14,8 @@
   <circle cx="326" cy="364" r="7" fill="#ba4d28" stroke="none" stroke-width="2"/>
   <text x="121" y="132" font-size="24" font-weight="700" fill="#ba4d28" text-anchor="start">Initial investment</text>
   <text x="121" y="167" font-size="21" font-weight="400" fill="#243e56" text-anchor="start">Costs appear before the gains.</text>
-  <text x="121" y="193" font-size="21" font-weight="400" fill="#243e56" text-anchor="start">Many pilots look unsuccessful</text>
-  <text x="121" y="219" font-size="21" font-weight="400" fill="#243e56" text-anchor="start">at this stage.</text>
+  <text x="121" y="193" font-size="21" font-weight="400" fill="#243e56" text-anchor="start">A pilot judged here may</text>
+  <text x="121" y="219" font-size="21" font-weight="400" fill="#243e56" text-anchor="start">look worse than it is.</text>
   <path d="M278 231L326 350" stroke="#ba4d28" stroke-width="1.8" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
   <text x="474" y="123" font-size="24" font-weight="700" fill="#087b74" text-anchor="start">Productivity rises</text>
   <text x="474" y="156" font-size="21" font-weight="400" fill="#243e56" text-anchor="start">New processes, better data</text>

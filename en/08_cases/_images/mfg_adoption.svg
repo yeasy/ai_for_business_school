@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="487" viewBox="0 0 920 487" role="img" font-family="Arial, Helvetica, sans-serif">
   <title>AI adoption among industrial firms in China</title>
-  <desc>2024 9.6%, 2025 47.5%</desc>
+  <desc>2024 and 2025. Any use 9.6% and 47.5%. Use across several functions 1.7% and 35%.</desc>
   <rect x="0" y="0" width="920" height="487" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
   <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">AI adoption among industrial firms in China</text>
   <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
@@ -16,13 +16,25 @@
   <text x="100" y="182.6" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">40%</text>
   <path d="M116 131L889 131" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
   <text x="100" y="138" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">50%</text>
-  <rect x="185" y="311.18" width="250" height="42.82" fill="#eaf1f8" rx="0" stroke="#285785" stroke-width="2"/>
-  <text x="310" y="299.18" font-size="28" font-weight="700" fill="#122f4b" text-anchor="middle">9.6%</text>
-  <text x="310" y="389" font-size="23" font-weight="500" fill="#122f4b" text-anchor="middle">2024</text>
-  <rect x="572" y="142.15" width="250" height="211.85" fill="#122f4b" rx="0" stroke="#122f4b" stroke-width="2"/>
-  <text x="697" y="130.15" font-size="28" font-weight="700" fill="#122f4b" text-anchor="middle">47.5%</text>
-  <text x="697" y="389" font-size="23" font-weight="500" fill="#122f4b" text-anchor="middle">2025</text>
+  <rect x="185" y="311.184" width="120" height="42.816" fill="#eaf1f8" rx="0" stroke="#285785" stroke-width="2"/>
+  <rect x="197" y="279.184" width="96" height="28" fill="#ffffff" rx="0" stroke="none" stroke-width="0"/>
+  <text x="245" y="301.184" font-size="26" font-weight="700" fill="#122f4b" text-anchor="middle">9.6%</text>
+  <rect x="315" y="142.15" width="120" height="211.85" fill="#122f4b" rx="0" stroke="#122f4b" stroke-width="2"/>
+  <rect x="327" y="110.15" width="96" height="28" fill="#ffffff" rx="0" stroke="none" stroke-width="0"/>
+  <text x="375" y="132.15" font-size="26" font-weight="700" fill="#122f4b" text-anchor="middle">47.5%</text>
+  <text x="310" y="389" font-size="23" font-weight="500" fill="#122f4b" text-anchor="middle">Any use</text>
+  <rect x="572" y="346.418" width="120" height="7.582" fill="#eaf1f8" rx="0" stroke="#285785" stroke-width="2"/>
+  <rect x="584" y="314.418" width="96" height="28" fill="#ffffff" rx="0" stroke="none" stroke-width="0"/>
+  <text x="632" y="336.418" font-size="26" font-weight="700" fill="#122f4b" text-anchor="middle">1.7%</text>
+  <rect x="702" y="197.9" width="120" height="156.1" fill="#122f4b" rx="0" stroke="#122f4b" stroke-width="2"/>
+  <rect x="714" y="165.9" width="96" height="28" fill="#ffffff" rx="0" stroke="none" stroke-width="0"/>
+  <text x="762" y="187.9" font-size="26" font-weight="700" fill="#122f4b" text-anchor="middle">35%</text>
+  <text x="697" y="389" font-size="23" font-weight="500" fill="#122f4b" text-anchor="middle">Several functions</text>
+  <rect x="640" y="82" width="20" height="16" fill="#eaf1f8" rx="0" stroke="#285785" stroke-width="2"/>
+  <text x="668" y="97" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">2024</text>
+  <rect x="766" y="82" width="20" height="16" fill="#122f4b" rx="0" stroke="#122f4b" stroke-width="2"/>
+  <text x="794" y="97" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">2025</text>
   <path d="M30 419L890 419" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="30" y="444" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">Source: IDC, first half of 2025. The survey counted firms using or testing foundation models</text>
-  <text x="30" y="469" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">and agents in at least one operation, including small pilots.</text>
+  <text x="30" y="444" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">Source: IDC 2025 survey, as reported in the press. The sample and the threshold for</text>
+  <text x="30" y="469" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">counting a firm as a user were not published.</text>
 </svg>
