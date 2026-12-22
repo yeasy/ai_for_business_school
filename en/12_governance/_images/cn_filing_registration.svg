@@ -1,27 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="492" viewBox="0 0 920 492" role="img" font-family="Arial, Helvetica, sans-serif">
-  <title>Generative AI filings and registrations in China</title>
-  <desc>Filings Generative AI services 796, Registrations Applications and features 481</desc>
-  <rect x="0" y="0" width="920" height="492" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
-  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">Generative AI filings and registrations in China</text>
-  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M116 354L889 354" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="100" y="361" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">0</text>
-  <path d="M116 298.25L889 298.25" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="100" y="305.25" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">200</text>
-  <path d="M116 242.5L889 242.5" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="100" y="249.5" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">400</text>
-  <path d="M116 186.75L889 186.75" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="100" y="193.75" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">600</text>
-  <path d="M116 131L889 131" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="100" y="138" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">800</text>
-  <rect x="185" y="132.12" width="250" height="221.88" fill="#122f4b" rx="0" stroke="#122f4b" stroke-width="2"/>
-  <text x="310" y="120.12" font-size="28" font-weight="700" fill="#122f4b" text-anchor="middle">796</text>
-  <text x="310" y="389" font-size="23" font-weight="500" fill="#122f4b" text-anchor="middle">Filings</text>
-  <text x="310" y="419" font-size="23" font-weight="500" fill="#122f4b" text-anchor="middle">Generative AI services</text>
-  <rect x="572" y="219.92" width="250" height="134.08" fill="#eaf1f8" rx="0" stroke="#285785" stroke-width="2"/>
-  <text x="697" y="207.92" font-size="28" font-weight="700" fill="#122f4b" text-anchor="middle">481</text>
-  <text x="697" y="389" font-size="23" font-weight="500" fill="#122f4b" text-anchor="middle">Registrations</text>
-  <text x="697" y="419" font-size="23" font-weight="500" fill="#122f4b" text-anchor="middle">Applications and features</text>
-  <path d="M30 449L890 449" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="30" y="474" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">Source: Cyberspace Administration of China. Cumulative totals through February 2026.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="500" viewBox="0 0 920 500" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Generative AI filings and registrations in China, 2026</title>
+  <desc>Feb.: 796/481; Apr.: 868/530; June: 988/598; Aug.: 1112/731; Oct.: 1245/955</desc>
+  <rect x="0" y="0" width="920" height="500" fill="#ffffff"/>
+  <text x="30" y="46" font-size="28" font-weight="700" fill="#122f4b" text-anchor="start">Generative AI filings and registrations in China, 2026</text>
+  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none"/>
+  <path d="M110 390L740 390" stroke="#ccd8e3" stroke-width="1.5" fill="none"/>
+  <text x="98" y="397" font-size="19" font-weight="400" fill="#425c73" text-anchor="end">0</text>
+  <path d="M110 304L740 304" stroke="#ccd8e3" stroke-width="1.5" fill="none"/>
+  <text x="98" y="311" font-size="19" font-weight="400" fill="#425c73" text-anchor="end">400</text>
+  <path d="M110 218L740 218" stroke="#ccd8e3" stroke-width="1.5" fill="none"/>
+  <text x="98" y="225" font-size="19" font-weight="400" fill="#425c73" text-anchor="end">800</text>
+  <path d="M110 132L740 132" stroke="#ccd8e3" stroke-width="1.5" fill="none"/>
+  <text x="98" y="139" font-size="19" font-weight="400" fill="#425c73" text-anchor="end">1,200</text>
+  <polyline points="140,218.86 280,203.38 420,177.58 560,150.92 700,122.325" fill="none" stroke="#122f4b" stroke-width="3"/>
+  <circle cx="140" cy="218.86" r="6" fill="#122f4b" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="280" cy="203.38" r="6" fill="#122f4b" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="420" cy="177.58" r="6" fill="#122f4b" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="560" cy="150.92" r="6" fill="#122f4b" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="700" cy="122.325" r="6" fill="#122f4b" stroke="#ffffff" stroke-width="2"/>
+  <text x="140" y="202.86" font-size="22" font-weight="700" fill="#122f4b" text-anchor="middle">796</text>
+  <text x="718" y="120.325" font-size="22" font-weight="700" fill="#122f4b" text-anchor="start">1,245</text>
+  <text x="718" y="144.325" font-size="17" font-weight="400" fill="#425c73" text-anchor="start">Services filed</text>
+  <polyline points="140,286.585 280,276.05 420,261.43 560,232.835 700,184.675" fill="none" stroke="#2a9d8f" stroke-width="3"/>
+  <circle cx="140" cy="286.585" r="6" fill="#2a9d8f" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="280" cy="276.05" r="6" fill="#2a9d8f" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="420" cy="261.43" r="6" fill="#2a9d8f" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="560" cy="232.835" r="6" fill="#2a9d8f" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="700" cy="184.675" r="6" fill="#2a9d8f" stroke="#ffffff" stroke-width="2"/>
+  <text x="140" y="270.585" font-size="22" font-weight="700" fill="#122f4b" text-anchor="middle">481</text>
+  <text x="718" y="182.675" font-size="22" font-weight="700" fill="#122f4b" text-anchor="start">955</text>
+  <text x="718" y="206.675" font-size="17" font-weight="400" fill="#425c73" text-anchor="start">Applications registered</text>
+  <text x="140" y="420" font-size="20" font-weight="500" fill="#122f4b" text-anchor="middle">Feb.</text>
+  <text x="280" y="420" font-size="20" font-weight="500" fill="#122f4b" text-anchor="middle">Apr.</text>
+  <text x="420" y="420" font-size="20" font-weight="500" fill="#122f4b" text-anchor="middle">June</text>
+  <text x="560" y="420" font-size="20" font-weight="500" fill="#122f4b" text-anchor="middle">Aug.</text>
+  <text x="700" y="420" font-size="20" font-weight="500" fill="#122f4b" text-anchor="middle">Oct.</text>
+  <path d="M30 452L890 452" stroke="#ccd8e3" stroke-width="1.5" fill="none"/>
+  <text x="30" y="480" font-size="17" font-weight="400" fill="#425c73" text-anchor="start">Source: Cyberspace Administration of China. Cumulative totals at the end of each month shown.</text>
 </svg>
