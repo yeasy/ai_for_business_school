@@ -10,4 +10,4 @@ Which tools should a company use to build agents? Where can it buy them, where s
 
 The chapter focuses on procurement, deployment, and quality control for individual agents. The [2×2 framework in Section 10.4](../10_strategy/10.4_decision_matrix.md) addresses the strategic decision to build or buy. [Section 12.2](../12_governance/12.2_regulation.md) covers regulatory requirements and compliance timelines. [Section 9.5](../09_landing/9.5_trust_control.md) explains how to build trust gradually within a project, and [Section 12.3](../12_governance/12.3_governance_system.md) covers enterprise-wide governance.
 
-Product and version details reflect the market in mid-2026 and may date quickly. The selection principles are more durable. Classify data, match options to requirements, verify results against acceptance criteria, and retain control.
+Product and version details were checked in mid-2026. Major later changes, such as shutdowns and renamings, are noted in the text. Products will keep changing, but the method still applies. Classify data, match options to requirements, verify results against acceptance criteria, and retain control.

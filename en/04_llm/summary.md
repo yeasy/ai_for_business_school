@@ -1,14 +1,10 @@
 ## Chapter Summary
 
-A model’s design affects the work it can perform, the errors it makes, and the cost of using it.
+**A language model can always write a fluent continuation, but nothing guarantees that it is correct. Managers need to define the task clearly, verify the output, and match the model to the task.**
 
-- **Generation.** Predicting the next token teaches a model patterns in grammar, factual associations, and reasoning. A likely continuation can still be inaccurate.
-- **Training.** Pretraining develops a base model. Post-training improves instruction following and shapes the model’s behavior. Since late 2024, developers have increasingly used reinforcement learning with verifiable rewards. By mid-2026, advanced reasoning was common in flagship models.
-- **Scale.** Scaling laws help predict training loss. Performance on particular tasks can appear to change abruptly, sometimes because of how it is measured. Retest earlier judgments after about six months.
-- **Delegation.** Define the task, supply relevant context, and specify who will verify the result and how.
-- **Hallucinations.** Probabilistic generation, gaps in training data, and incentives to guess can all produce errors. Retrieval, external tools, and independent evaluation help manage the risk.
-- **Selection.** Match each task to a model’s capabilities, cost, and response time. Flagship models can cost 10 to 100 times as much per token as lightweight alternatives. On the benchmarks covered by the 2026 AI Index, open-weight models trailed proprietary flagships by several months to two years. DeepSeek and Qwen offer options for private deployment. A common gateway, task-specific model choices, and an internal evaluation set make switching easier.
+- **Mechanism and training (4.1).** A model predicts one token at a time. Its output varies, and its knowledge stops at its training data. Pretraining produces a base model, post-training teaches it to follow instructions, and reinforcement learning with verifiable rewards improves reasoning. Revisit any “AI can’t do this” conclusion every six months or so.
+- **Delegation (4.2).** Clever wording matters less than it did. Defining the task, supplying context, and setting acceptance criteria still matter. Industry experience reaches the model as context.
+- **Hallucinations (4.3).** Probabilistic generation, gaps in training data, and evaluations that reward guessing all contribute. Current technology cannot eliminate errors, but retrieval, tools, and workflow checks can manage them. Keep human review for outputs where mistakes are costly.
+- **Selection (4.4).** Capability, cost, and latency usually pull against one another. Match model tiers to tasks and control usage. Open-weight models trail the proprietary frontier by about four months on average (Epoch AI) and suit many private deployments, but check each license. A common access layer, a task-to-model map, and an internal evaluation set keep switching possible.
 
-These properties give managers a basis for deciding how much work to delegate and how much review to require.
-
-Chapter 5 examines the technology agents use to reason, retrieve information, and act on a company’s behalf.
+Chapter 5 examines how agents use reasoning, tools, knowledge, and memory to work around these limits, and what new risks follow.
