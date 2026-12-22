@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 258" width="720" height="258" role="img" aria-labelledby="title desc" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#12263a">
+<title id="title">How employees develop AI skills</title>
+<desc id="desc">Select people who know the business and will experiment, practice on a real departmental problem, achieve a verifiable improvement in two or three weeks, reward it, share it with the community, and draw in the next group.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8d8d8d"/></marker></defs>
+<rect width="720" height="258" fill="#ffffff"/>
+<rect x="12" y="16" width="208" height="72" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="116" y="39" text-anchor="middle" font-weight="600">1. Select people</text>
+<text x="116" y="56.3" text-anchor="middle" font-size="12">Know the business best,</text>
+<text x="116" y="74.3" text-anchor="middle" font-size="12">willing to experiment</text>
+<rect x="256" y="16" width="208" height="72" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="360" y="39" text-anchor="middle" font-weight="600">2. Practice on real work</text>
+<text x="360" y="56.3" text-anchor="middle" font-size="12">A real problem in</text>
+<text x="360" y="74.3" text-anchor="middle" font-size="12">their own department</text>
+<rect x="500" y="16" width="208" height="72" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="604" y="39" text-anchor="middle" font-weight="600">3. Small wins</text>
+<text x="604" y="56.3" text-anchor="middle" font-size="12">Verifiable improvement</text>
+<text x="604" y="74.3" text-anchor="middle" font-size="12">in two or three weeks</text>
+<rect x="378" y="168" width="208" height="72" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="482" y="191" text-anchor="middle" font-weight="600">4. Incentives</text>
+<text x="482" y="208.3" text-anchor="middle" font-size="12">Visible recognition, credit</text>
+<text x="482" y="226.3" text-anchor="middle" font-size="12">in performance reviews</text>
+<rect x="134" y="168" width="208" height="72" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="238" y="191" text-anchor="middle" font-weight="600">5. Community</text>
+<text x="238" y="208.3" text-anchor="middle" font-size="12">Template and case libraries,</text>
+<text x="238" y="226.3" text-anchor="middle" font-size="12">regular sharing</text>
+<path d="M220 52L255 52" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M464 52L499 52" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M648 88L648 198Q648 204 642 204L587 204" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M378 204L343 204" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M134 204L78 204Q72 204 72 198L72 89" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="84" y="130" font-size="13" fill="#525252">Draws in the next group</text>
+</svg>

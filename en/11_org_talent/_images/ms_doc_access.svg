@@ -1,27 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="354" viewBox="0 0 920 354" role="img" font-family="Arial, Helvetica, sans-serif">
-  <title>Access to Morgan Stanley’s wealth research</title>
-  <desc>Before launch 20%, After launch 80%.</desc>
-  <rect x="0" y="0" width="920" height="354" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
-  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">Access to Morgan Stanley’s wealth research</text>
-  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M140 154L140 222" stroke="#ccd8e3" stroke-width="1.4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="140" y="252" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">20%</text>
-  <path d="M300 154L300 222" stroke="#ccd8e3" stroke-width="1.4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="300" y="252" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">35%</text>
-  <path d="M460 154L460 222" stroke="#ccd8e3" stroke-width="1.4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="460" y="252" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">50%</text>
-  <path d="M620 154L620 222" stroke="#ccd8e3" stroke-width="1.4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="620" y="252" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">65%</text>
-  <path d="M780 154L780 222" stroke="#ccd8e3" stroke-width="1.4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="780" y="252" font-size="20" font-weight="400" fill="#425c73" text-anchor="middle">80%</text>
-  <path d="M140 190L780 190" stroke="#ccd8e3" stroke-width="6" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="140" y="110" font-size="23" font-weight="700" fill="#122f4b" text-anchor="middle">Before launch</text>
-  <text x="140" y="148" font-size="30" font-weight="700" fill="#087b74" text-anchor="middle">20%</text>
-  <circle cx="140" cy="190" r="12" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
-  <text x="780" y="110" font-size="23" font-weight="700" fill="#122f4b" text-anchor="middle">After launch</text>
-  <text x="780" y="148" font-size="30" font-weight="700" fill="#285785" text-anchor="middle">80%</text>
-  <circle cx="780" cy="190" r="12" fill="#285785" stroke="#ffffff" stroke-width="2"/>
-  <path d="M30 286L890 286" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="30" y="311" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">Source: OpenAI and Morgan Stanley. Advisors could access about 80% of internal research</text>
-  <text x="30" y="336" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">after launch. More than 98% of advisory teams used the assistant.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 138" width="720" height="138" role="img" aria-labelledby="title desc" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#12263a">
+<title id="title">Access to internal research at Morgan Stanley Wealth Management</title>
+<desc id="desc">About 20% before the AI assistant launched, about 80% after.</desc>
+<rect width="720" height="138" fill="#ffffff"/>
+<text x="132" y="24" font-size="13" fill="#525252">Share of internal research documents accessible</text>
+<text x="118" y="57" text-anchor="end">Before launch</text>
+<rect x="132" y="38" width="560" height="28" fill="#eef1f5"/>
+<path d="M132 38H240Q244 38 244 42V62Q244 66 240 66H132Z" fill="#8493a3"/>
+<text x="254" y="58" font-size="16" font-weight="600">about 20%</text>
+<text x="118" y="99" text-anchor="end" font-weight="600">After launch</text>
+<rect x="132" y="80" width="560" height="28" fill="#eef1f5"/>
+<path d="M132 80H576Q580 80 580 84V104Q580 108 576 108H132Z" fill="#1f3b5c"/>
+<text x="590" y="100" font-size="16" font-weight="600">about 80%</text>
+<text x="132" y="128" font-size="12" fill="#525252">0</text>
+<text x="692" y="128" text-anchor="end" font-size="12" fill="#525252">100%</text>
 </svg>

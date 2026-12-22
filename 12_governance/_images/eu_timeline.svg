@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 398" width="720" height="398" role="img" aria-labelledby="title desc" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#12263a">
+<title id="title">欧盟《人工智能法案》合规时间线</title>
+<desc id="desc">法案 2024 年 8 月生效。禁止性条款 2025 年 2 月起适用，通用目的模型义务 2025 年 8 月起适用，第 50 条透明度义务 2026 年 8 月 2 日起适用，存量系统机器可读标识宽限到 2026 年 12 月 2 日，两项新增禁令 2026 年 12 月 2 日起适用。2026 年 7 月 27 日生效的修正案把附件三高风险系统的义务由 2026 年 8 月推迟到 2027 年 12 月 2 日，把受监管产品所涉高风险系统的义务由 2027 年 8 月推迟到 2028 年 8 月 2 日。</desc>
+<rect width="720" height="398" fill="#ffffff"/>
+<path d="M273.7 40L273.7 338" fill="none" stroke="#e4e7eb" stroke-width="1"/>
+<text x="319" y="356" text-anchor="middle" font-size="12" fill="#525252">2025</text>
+<path d="M364.3 40L364.3 338" fill="none" stroke="#e4e7eb" stroke-width="1"/>
+<text x="409.6" y="356" text-anchor="middle" font-size="12" fill="#525252">2026</text>
+<path d="M454.9 40L454.9 338" fill="none" stroke="#e4e7eb" stroke-width="1"/>
+<text x="500.2" y="356" text-anchor="middle" font-size="12" fill="#525252">2027</text>
+<path d="M545.5 40L545.5 338" fill="none" stroke="#e4e7eb" stroke-width="1"/>
+<text x="590.8" y="356" text-anchor="middle" font-size="12" fill="#525252">2028</text>
+<path d="M636.1 40L636.1 338" fill="none" stroke="#e4e7eb" stroke-width="1"/>
+<text x="670" y="356" text-anchor="middle" font-size="12" fill="#525252">2029</text>
+<text x="254.9" y="356" text-anchor="middle" font-size="12" fill="#525252">2024</text>
+<path d="M236 338L704 338" fill="none" stroke="#c6c6c6" stroke-width="1"/>
+<path d="M416.2 28L416.2 338" fill="none" stroke="#525252" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="416.2" y="20" text-anchor="middle" font-size="13" font-weight="600">2026.7.27 修正案生效</text>
+<text x="12" y="65" font-size="13">法案生效</text>
+<circle cx="241" cy="61" r="5" fill="#1f3b5c"/>
+<rect x="249" y="52" width="44" height="18" fill="#ffffff"/>
+<text x="252" y="65.5" font-size="12">2024.8</text>
+<text x="12" y="101" font-size="13">禁止性条款（第 5 条）</text>
+<path d="M281.5 87H704V107H281.5Z" fill="#e8eef5" stroke="#1f3b5c"/>
+<text x="289.5" y="101.5" font-size="12">2025.2</text>
+<text x="12" y="137" font-size="13">通用目的模型义务</text>
+<path d="M326.8 123H704V143H326.8Z" fill="#e8eef5" stroke="#1f3b5c"/>
+<text x="334.8" y="137.5" font-size="12">2025.8</text>
+<text x="12" y="173" font-size="13">透明度义务（第 50 条）</text>
+<path d="M417.4 159H704V179H417.4Z" fill="#e8eef5" stroke="#1f3b5c"/>
+<text x="425.4" y="173.5" font-size="12">2026.8.2</text>
+<text x="12" y="209" font-size="13">存量系统的机器可读标识</text>
+<rect x="417.4" y="195" width="28.2" height="20" fill="#ffffff" stroke="#a8a8a8" stroke-dasharray="4 3"/>
+<path d="M447.6 195H704V215H447.6Z" fill="#e8eef5" stroke="#1f3b5c"/>
+<text x="455.6" y="209.5" font-size="12">2026.12.2</text>
+<text x="12" y="245" font-size="13">两项新增禁令（第 5 条）</text>
+<path d="M447.6 231H704V251H447.6Z" fill="#e8eef5" stroke="#1f3b5c"/>
+<text x="455.6" y="245.5" font-size="12">2026.12.2</text>
+<text x="12" y="281" font-size="13">附件三高风险系统</text>
+<rect x="417.4" y="267" width="118.8" height="20" fill="#f7ecd4" stroke="#a03a3a" stroke-dasharray="4 3"/>
+<path d="M538.2 267H704V287H538.2Z" fill="#e8eef5" stroke="#1f3b5c"/>
+<text x="546.2" y="281.5" font-size="12">2027.12.2</text>
+<text x="12" y="317" font-size="13">受监管产品所涉高风险系统</text>
+<rect x="508" y="303" width="88.6" height="20" fill="#f7ecd4" stroke="#a03a3a" stroke-dasharray="4 3"/>
+<path d="M598.6 303H704V323H598.6Z" fill="#e8eef5" stroke="#1f3b5c"/>
+<text x="606.6" y="317.5" font-size="12">2028.8.2</text>
+<rect x="236" y="373" width="26" height="13" fill="#e8eef5" stroke="#1f3b5c"/>
+<text x="268" y="384" font-size="12" fill="#525252">适用时段</text>
+<rect x="352" y="373" width="26" height="13" fill="#f7ecd4" stroke="#a03a3a" stroke-dasharray="4 3"/>
+<text x="384" y="384" font-size="12" fill="#525252">比原定日期推迟</text>
+<rect x="500" y="373" width="26" height="13" fill="#ffffff" stroke="#a8a8a8" stroke-dasharray="4 3"/>
+<text x="532" y="384" font-size="12" fill="#525252">宽限期</text>
+</svg>

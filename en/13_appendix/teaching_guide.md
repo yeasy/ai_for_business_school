@@ -16,7 +16,7 @@ The 12-week plan covers one chapter per week. Its brisk pace suits an elective o
 |---|---|---|---|---|---|
 | 1 | [Chapter 1](../01_essence/README.md) | What AI means for business and its three stages of development | The electrification “productivity paradox” (1.2) | Discussion Questions 1-1 and 1-3. Icebreaker: Ask each student for an example that illustrates the difference between an assistant and an employee. | 2 / 1 |
 | 2 | [Chapter 2](../02_agent/README.md) | Agents as digital employees that deliver results | How OpenAI calculated its internal 99.8% token figure and measured task costs (2.1) | Practice interpreting metrics with Discussion Question 2-2. Apply the “three questions” to classify AI applications students have used. | 1.5 / 1.5 |
-| 3 | [Chapter 3](../03_why_now/README.md) | The economics of inflection points | Kodak and Nokia (3.4) | Debate Discussion Question 3-3: “Start early and risk disorder” vs. “Wait and proceed cautiously.” | 1.5 / 1.5 |
+| 3 | [Chapter 3](../03_why_now/README.md) | The economics of the tipping point | Kodak and Nokia (3.4) | Debate Discussion Question 3-3: “Better early and disorderly than late” vs. “Early, but done right.” | 1.5 / 1.5 |
 | 4 | [Chapter 4](../04_llm/README.md) | Capabilities and limitations of language models | Three levels of causes of hallucinations and how to design acceptance criteria (4.3) | Debate Discussion Question 4-3. Homework: Have AI complete a small, real task and verify the result yourself, following the approach in 9.4.2. | 2 / 1 |
 | 5 | [Chapter 5](../05_agent_tech/README.md) | How core agent technologies work | A risk assessment using the “lethal trifecta” (5.6) | Assess the scenario in Discussion Question 5-3. Create a table matching technical mechanisms to their managerial implications. | 2 / 1 |
 | 6 | [Chapter 6](../06_ecosystem/README.md) | Platform ecosystems, vendor selection, and negotiation | Five questions for vendors and how the 67%/33% figures were calculated (6.3) | Role-play Discussion Question 6-2: the buyer’s evaluation team vs. the vendor’s presales team. | 1.5 / 1.5 |
@@ -37,7 +37,7 @@ The 16-week plan adds four weeks to the 12-week structure: a midterm workshop on
 |---|---|---|---|---|---|
 | 1 | Chapter 1 | What AI means for business and its three stages of development | The electrification “productivity paradox” | Same as Week 1 of the 12-week plan | 2 / 1 |
 | 2 | Chapter 2 | Agents as digital employees that deliver results | How OpenAI calculated its 99.8% figure and measured task costs | Same as Week 2 of the 12-week plan | 1.5 / 1.5 |
-| 3 | Chapter 3 | The economics of inflection points | Kodak and Nokia | Same as Week 3 of the 12-week plan | 1.5 / 1.5 |
+| 3 | Chapter 3 | The economics of the tipping point | Kodak and Nokia | Same as Week 3 of the 12-week plan | 1.5 / 1.5 |
 | 4 | Chapter 4 | Capabilities and limitations of language models | Three levels of causes of hallucinations and how to design acceptance criteria | Same as Week 4 of the 12-week plan | 2 / 1 |
 | 5 | Chapter 5 | How core agent technologies work | A risk assessment using the “lethal trifecta” | Same as Week 5 of the 12-week plan | 2 / 1 |
 | 6 | Chapter 6 | Platform ecosystems, vendor selection, and negotiation | Five questions for vendors and three essentials of a proof of concept (POC) | Same as Week 6 of the 12-week plan | 1.5 / 1.5 |

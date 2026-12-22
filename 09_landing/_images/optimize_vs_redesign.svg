@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 368" width="720" height="368" role="img" aria-labelledby="title desc" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#12263a">
+<title id="title">优化与重构两条路径对比（以报价流程为例）</title>
+<desc id="desc">优化：流程不变，销售收到询价后用 AI 助手查资料、起草报价单，每一单仍走三级审批，全程两天。重构：客户询价直接进入智能体，由它识别客户、测算成本、起草报价；在授权区间内的按规则即时报出，超出的由人审批，全程两小时。</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8d8d8d"/></marker></defs>
+<rect width="720" height="368" fill="#ffffff"/>
+<rect x="8" y="8" width="704" height="122" rx="8" fill="#f7f8fa" stroke="#dde1e6"/>
+<text x="24" y="35" font-weight="600">优化：流程不变，每人配一个 AI 助手</text>
+<text x="696" y="35" text-anchor="end" font-weight="600">全程两天</text>
+<rect x="24" y="52" width="134" height="58" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="91" y="75.7" text-anchor="middle" font-size="13">销售</text>
+<text x="91" y="95.7" text-anchor="middle" font-size="13">收到询价</text>
+<path d="M158 81L189 81" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="190" y="52" width="156" height="58" rx="5" fill="#e8eef5" stroke="#1f3b5c"/>
+<text x="268" y="75.7" text-anchor="middle" font-size="13">AI 助手查资料</text>
+<text x="268" y="95.7" text-anchor="middle" font-size="13">起草报价单</text>
+<path d="M346 81L377 81" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="378" y="52" width="156" height="58" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="456" y="75.7" text-anchor="middle" font-size="13">三级审批</text>
+<text x="456" y="95.7" text-anchor="middle" font-size="13">每一单都由人经手</text>
+<path d="M534 81L565 81" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="566" y="52" width="130" height="58" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="631" y="75.7" text-anchor="middle" font-size="13">报价单</text>
+<text x="631" y="95.7" text-anchor="middle" font-size="13">发出</text>
+<rect x="8" y="142" width="704" height="192" rx="8" fill="#f7f8fa" stroke="#dde1e6"/>
+<text x="24" y="169" font-weight="600">重构：围绕 AI 重排流程</text>
+<text x="696" y="169" text-anchor="end" font-weight="600">全程两小时</text>
+<rect x="24" y="219" width="110" height="58" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="79" y="242.7" text-anchor="middle" font-size="13">客户询价</text>
+<text x="79" y="262.7" text-anchor="middle" font-size="13">直接进入</text>
+<rect x="166" y="212" width="150" height="72" rx="5" fill="#e8eef5" stroke="#1f3b5c"/>
+<text x="241" y="242.7" text-anchor="middle" font-size="13">智能体识别客户</text>
+<text x="241" y="262.7" text-anchor="middle" font-size="13">测算成本、起草报价</text>
+<path d="M364 212H468L484 248L468 284H364L348 248Z" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="416" y="242.7" text-anchor="middle" font-size="13">在授权</text>
+<text x="416" y="262.7" text-anchor="middle" font-size="13">区间内？</text>
+<path d="M134 248L165 248" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M316 248L347 248" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="550" y="186" width="146" height="54" rx="5" fill="#e8eef5" stroke="#1f3b5c"/>
+<text x="623" y="207.7" text-anchor="middle" font-size="13">智能体按规则</text>
+<text x="623" y="227.7" text-anchor="middle" font-size="13">即时报出</text>
+<rect x="550" y="262" width="146" height="54" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="623" y="283.7" text-anchor="middle" font-size="13">人审批例外</text>
+<text x="623" y="303.7" text-anchor="middle" font-size="13">批准后报出</text>
+<path d="M484 248L502 248Q508 248 508 242L508 219Q508 213 514 213L549 213" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M508 246L508 283Q508 289 514 289L549 289" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="530" y="206" text-anchor="middle" font-size="13" fill="#525252">是</text>
+<text x="530" y="306" text-anchor="middle" font-size="13" fill="#525252">否</text>
+<rect x="24" y="346" width="22" height="13" rx="2" fill="#e8eef5" stroke="#1f3b5c"/>
+<text x="54" y="357" font-size="12" fill="#525252">AI 承担的步骤</text>
+</svg>

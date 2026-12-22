@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 452" width="720" height="452" role="img" aria-labelledby="title desc" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#12263a">
+<title id="title">Traditional reporting chain versus direct access through an agent</title>
+<desc id="desc">Left: a question passes from the chief executive through department head, supervisor, and frontline staff, and the answer returns the same way. The supervisor compiles and polishes it and the department head edits it again. Right: the chief executive asks an agent, which reads the business systems directly and returns data with sources and definitions.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8d8d8d"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#a03a3a"/></marker></defs>
+<rect width="720" height="452" fill="#ffffff"/>
+<rect x="8" y="8" width="346" height="436" rx="8" fill="#f7f8fa" stroke="#dde1e6"/>
+<rect x="366" y="8" width="346" height="436" rx="8" fill="#f7f8fa" stroke="#dde1e6"/>
+<text x="181" y="32" text-anchor="middle" font-weight="600">Traditional reporting chain</text>
+<text x="539" y="32" text-anchor="middle" font-weight="600">Direct access through an agent</text>
+<rect x="113" y="50" width="136" height="42" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="181" y="76" text-anchor="middle" font-weight="600">Chief executive</text>
+<rect x="113" y="132" width="136" height="42" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="181" y="158" text-anchor="middle" font-weight="600">Department head</text>
+<rect x="113" y="214" width="136" height="42" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="181" y="240" text-anchor="middle" font-weight="600">Supervisor</text>
+<rect x="113" y="296" width="136" height="42" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="181" y="322" text-anchor="middle" font-weight="600">Frontline staff</text>
+<rect x="113" y="378" width="136" height="42" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="181" y="404" text-anchor="middle" font-weight="600">Systems and data</text>
+<path d="M159 92L159 131" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="149" y="116.7" text-anchor="end" font-size="13" fill="#525252">Asks</text>
+<path d="M203 132L203 93" fill="none" stroke="#a03a3a" stroke-width="1.2" marker-end="url(#r)"/>
+<text x="213" y="116.7" font-size="13" fill="#a03a3a">Edits further</text>
+<path d="M159 174L159 213" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="149" y="198.7" text-anchor="end" font-size="13" fill="#525252">Relays</text>
+<path d="M203 214L203 175" fill="none" stroke="#a03a3a" stroke-width="1.2" marker-end="url(#r)"/>
+<text x="213" y="190.7" font-size="13" fill="#a03a3a">Compiles</text>
+<text x="213" y="206.7" font-size="13" fill="#a03a3a">and polishes</text>
+<path d="M159 256L159 295" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="149" y="272.7" text-anchor="end" font-size="13" fill="#525252">Breaks down</text>
+<text x="149" y="288.7" text-anchor="end" font-size="13" fill="#525252">the task</text>
+<path d="M203 296L203 257" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="213" y="272.7" font-size="13" fill="#525252">Reports</text>
+<text x="213" y="288.7" font-size="13" fill="#525252">the figures</text>
+<path d="M159 338L159 377" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="149" y="362.7" text-anchor="end" font-size="13" fill="#525252">Retrieves</text>
+<path d="M203 378L203 339" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="213" y="362.7" font-size="13" fill="#525252">Data</text>
+<rect x="471" y="50" width="136" height="42" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="539" y="76" text-anchor="middle" font-weight="600">Chief executive</text>
+<rect x="471" y="208" width="136" height="54" rx="5" fill="#e8eef5" stroke="#1f3b5c" stroke-width="2"/>
+<text x="539" y="230.5" text-anchor="middle" font-weight="600">Agent</text>
+<text x="539" y="248.8" text-anchor="middle" font-size="12">Read-only access</text>
+<rect x="471" y="378" width="136" height="42" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="539" y="404" text-anchor="middle" font-weight="600">Systems and data</text>
+<path d="M517 92L517 207" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="507" y="146.2" text-anchor="end" font-size="13" fill="#525252">Asks</text>
+<text x="507" y="163.2" text-anchor="end" font-size="13" fill="#525252">directly</text>
+<path d="M561 208L561 93" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="571" y="136.7" font-size="13" fill="#525252">Data with source,</text>
+<text x="571" y="154.7" font-size="13" fill="#525252">period, and</text>
+<text x="571" y="172.7" font-size="13" fill="#525252">definition</text>
+<path d="M517 262L517 377" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="507" y="324.7" text-anchor="end" font-size="13" fill="#525252">Retrieves</text>
+<path d="M561 378L561 263" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="571" y="324.7" font-size="13" fill="#525252">Data</text>
+</svg>

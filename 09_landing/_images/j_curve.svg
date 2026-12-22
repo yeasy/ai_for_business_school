@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 316" width="720" height="316" role="img" aria-labelledby="title desc" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#12263a">
+<title id="title">通用目的技术的生产率 J 曲线（示意）</title>
+<desc id="desc">示意曲线，没有实测数据。测得的生产率在互补投资期先降到投入前水平以下，到达谷底后随投资见效加速上升。</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#525252"/></marker></defs>
+<rect width="720" height="316" fill="#ffffff"/>
+<path d="M56 160C116 162 160 236 240 236C311.9 236 373.6 204 450.2 160Z" fill="#f7ecd4" fill-opacity="0.7"/>
+<path d="M56 284L56 34" fill="none" stroke="#525252" stroke-width="1.2" marker-end="url(#s)"/>
+<path d="M56 284L704 284" fill="none" stroke="#525252" stroke-width="1.2" marker-end="url(#s)"/>
+<path d="M56 160L696 160" fill="none" stroke="#525252" stroke-width="1.2" stroke-dasharray="6 4"/>
+<path d="M56 160C116 162 160 236 240 236C372 236 470 128 688 36" fill="none" stroke="#1f3b5c" stroke-width="3" stroke-linecap="round"/>
+<circle cx="240" cy="236" r="6" fill="#a03a3a" stroke="#ffffff" stroke-width="2"/>
+<text x="48" y="22" font-size="13" fill="#525252">测得的生产率</text>
+<text x="704" y="304" text-anchor="end" font-size="13" fill="#525252">时间</text>
+<text x="696" y="178" text-anchor="end" font-size="12" fill="#525252">投入前的水平</text>
+<text x="240" y="262" text-anchor="middle" font-size="13">谷底：投入已经发生，回报还看不见</text>
+<text x="76" y="98.7" font-size="13">流程再造、数据治理、技能培训、组织调整</text>
+<text x="76" y="118.7" font-size="13">大多计为当期费用，测得的生产率先被低估</text>
+<path d="M118 132L118 168" fill="none" stroke="#8d8d8d" stroke-width="1"/>
+<text x="560" y="60.7" text-anchor="end" font-size="13">互补投资见效</text>
+<text x="560" y="80.7" text-anchor="end" font-size="13">生产率加速上升</text>
+<rect x="560" y="212" width="136" height="26" rx="13" fill="#f7f8fa" stroke="#dde1e6"/>
+<text x="628" y="230" text-anchor="middle" font-size="12" fill="#525252">示意，非实测数据</text>
+<text x="148" y="304" text-anchor="middle" font-size="13">互补投资期</text>
+<text x="440" y="304" text-anchor="middle" font-size="13">见效期</text>
+<path d="M240 278L240 290" fill="none" stroke="#525252" stroke-width="1.2"/>
+</svg>

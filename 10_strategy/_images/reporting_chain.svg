@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 452" width="720" height="452" role="img" aria-labelledby="title desc" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#12263a">
+<title id="title">传统信息链与智能体直连的对比</title>
+<desc id="desc">左：问题从一把手经部门负责人、主管、一线员工逐层下达，数据再逐层上报，主管汇总修饰，部门负责人再加工，一把手看到的是处理过的业务。右：一把手直接向智能体提问，智能体以只读权限从业务系统取数，返回附来源与口径的数据。</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8d8d8d"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#a03a3a"/></marker></defs>
+<rect width="720" height="452" fill="#ffffff"/>
+<rect x="8" y="8" width="346" height="436" rx="8" fill="#f7f8fa" stroke="#dde1e6"/>
+<rect x="366" y="8" width="346" height="436" rx="8" fill="#f7f8fa" stroke="#dde1e6"/>
+<text x="181" y="32" text-anchor="middle" font-weight="600">传统信息链：层层过手</text>
+<text x="539" y="32" text-anchor="middle" font-weight="600">智能体直连：即时取数</text>
+<rect x="113" y="50" width="136" height="42" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="181" y="76" text-anchor="middle" font-weight="600">一把手</text>
+<rect x="113" y="132" width="136" height="42" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="181" y="158" text-anchor="middle" font-weight="600">部门负责人</text>
+<rect x="113" y="214" width="136" height="42" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="181" y="240" text-anchor="middle" font-weight="600">主管</text>
+<rect x="113" y="296" width="136" height="42" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="181" y="322" text-anchor="middle" font-weight="600">一线员工</text>
+<rect x="113" y="378" width="136" height="42" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="181" y="404" text-anchor="middle" font-weight="600">业务系统与数据</text>
+<path d="M159 92L159 131" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="149" y="116.7" text-anchor="end" font-size="13" fill="#525252">提问</text>
+<path d="M203 132L203 93" fill="none" stroke="#a03a3a" stroke-width="1.2" marker-end="url(#r)"/>
+<text x="213" y="116.7" font-size="13" fill="#a03a3a">再加工后上报</text>
+<path d="M159 174L159 213" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="149" y="198.7" text-anchor="end" font-size="13" fill="#525252">转达</text>
+<path d="M203 214L203 175" fill="none" stroke="#a03a3a" stroke-width="1.2" marker-end="url(#r)"/>
+<text x="213" y="198.7" font-size="13" fill="#a03a3a">汇总、修饰</text>
+<path d="M159 256L159 295" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="149" y="280.7" text-anchor="end" font-size="13" fill="#525252">拆解任务</text>
+<path d="M203 296L203 257" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="213" y="280.7" font-size="13" fill="#525252">报数</text>
+<path d="M159 338L159 377" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="149" y="362.7" text-anchor="end" font-size="13" fill="#525252">取数</text>
+<path d="M203 378L203 339" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="213" y="362.7" font-size="13" fill="#525252">返回数据</text>
+<rect x="471" y="50" width="136" height="42" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="539" y="76" text-anchor="middle" font-weight="600">一把手</text>
+<rect x="471" y="208" width="136" height="54" rx="5" fill="#e8eef5" stroke="#1f3b5c" stroke-width="2"/>
+<text x="539" y="230.5" text-anchor="middle" font-weight="600">智能体</text>
+<text x="539" y="248.8" text-anchor="middle" font-size="12">只有只读权限</text>
+<rect x="471" y="378" width="136" height="42" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="539" y="404" text-anchor="middle" font-weight="600">业务系统与数据</text>
+<path d="M517 92L517 207" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="507" y="154.7" text-anchor="end" font-size="13" fill="#525252">直接提问</text>
+<path d="M561 208L561 93" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="571" y="145.7" font-size="13" fill="#525252">数据，附来源</text>
+<text x="571" y="163.7" font-size="13" fill="#525252">时间范围与口径</text>
+<path d="M517 262L517 377" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="507" y="324.7" text-anchor="end" font-size="13" fill="#525252">取数</text>
+<path d="M561 378L561 263" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="571" y="324.7" font-size="13" fill="#525252">返回数据</text>
+</svg>

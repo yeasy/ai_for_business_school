@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 368" width="720" height="368" role="img" aria-labelledby="title desc" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#12263a">
+<title id="title">Optimization versus redesign in a quoting workflow</title>
+<desc id="desc">Optimization: the process stays the same. A salesperson receives the inquiry, an AI assistant finds information and drafts the quote, and every quote goes through three levels of approval. It takes two days. Redesign: the inquiry goes straight to an agent that identifies the customer, calculates costs, and drafts the quote. Quotes within the authorized range go out at once and people approve only the exceptions. It takes two hours.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8d8d8d"/></marker></defs>
+<rect width="720" height="368" fill="#ffffff"/>
+<rect x="8" y="8" width="704" height="122" rx="8" fill="#f7f8fa" stroke="#dde1e6"/>
+<text x="24" y="35" font-weight="600">Optimization: same process, one AI assistant each</text>
+<text x="696" y="35" text-anchor="end" font-weight="600">Two days</text>
+<rect x="24" y="52" width="134" height="58" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="91" y="75.7" text-anchor="middle" font-size="13">Salesperson</text>
+<text x="91" y="95.7" text-anchor="middle" font-size="13">receives inquiry</text>
+<path d="M158 81L189 81" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="190" y="52" width="156" height="58" rx="5" fill="#e8eef5" stroke="#1f3b5c"/>
+<text x="268" y="75.7" text-anchor="middle" font-size="13">AI assistant finds</text>
+<text x="268" y="95.7" text-anchor="middle" font-size="13">info, drafts quote</text>
+<path d="M346 81L377 81" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="378" y="52" width="156" height="58" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="456" y="75.7" text-anchor="middle" font-size="13">Three levels of</text>
+<text x="456" y="95.7" text-anchor="middle" font-size="13">approval, every quote</text>
+<path d="M534 81L565 81" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="566" y="52" width="130" height="58" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="631" y="75.7" text-anchor="middle" font-size="13">Quote</text>
+<text x="631" y="95.7" text-anchor="middle" font-size="13">issued</text>
+<rect x="8" y="142" width="704" height="192" rx="8" fill="#f7f8fa" stroke="#dde1e6"/>
+<text x="24" y="169" font-weight="600">Redesign: process rebuilt around AI</text>
+<text x="696" y="169" text-anchor="end" font-weight="600">Two hours</text>
+<rect x="24" y="219" width="110" height="58" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="79" y="242.7" text-anchor="middle" font-size="13">Inquiry goes</text>
+<text x="79" y="262.7" text-anchor="middle" font-size="13">to the agent</text>
+<rect x="166" y="212" width="150" height="72" rx="5" fill="#e8eef5" stroke="#1f3b5c"/>
+<text x="241" y="233.7" text-anchor="middle" font-size="13">Agent identifies</text>
+<text x="241" y="252.7" text-anchor="middle" font-size="13">customer, calculates</text>
+<text x="241" y="271.7" text-anchor="middle" font-size="13">costs, drafts quote</text>
+<path d="M364 212H468L484 248L468 284H364L348 248Z" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="416" y="243.3" text-anchor="middle" font-size="12">Within the</text>
+<text x="416" y="261.3" text-anchor="middle" font-size="12">authorized range?</text>
+<path d="M134 248L165 248" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M316 248L347 248" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="550" y="186" width="146" height="54" rx="5" fill="#e8eef5" stroke="#1f3b5c"/>
+<text x="623" y="208.3" text-anchor="middle" font-size="12">Agent issues it at</text>
+<text x="623" y="226.3" text-anchor="middle" font-size="12">once under set rules</text>
+<rect x="550" y="262" width="146" height="54" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="623" y="284.3" text-anchor="middle" font-size="12">Person approves</text>
+<text x="623" y="302.3" text-anchor="middle" font-size="12">the exception</text>
+<path d="M484 248L502 248Q508 248 508 242L508 219Q508 213 514 213L549 213" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M508 246L508 283Q508 289 514 289L549 289" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="530" y="206" text-anchor="middle" font-size="13" fill="#525252">Yes</text>
+<text x="530" y="306" text-anchor="middle" font-size="13" fill="#525252">No</text>
+<rect x="24" y="346" width="22" height="13" rx="2" fill="#e8eef5" stroke="#1f3b5c"/>
+<text x="54" y="357" font-size="12" fill="#525252">Step performed by AI</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 392" width="720" height="392" role="img" aria-labelledby="title desc" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#12263a">
+<title id="title">AI 场景决策的 2×2 矩阵</title>
+<desc id="desc">纵轴为战略影响，贴护城河数据或动核心流程即为高；横轴为可核验性，有可量化 KPI 且出事能回滚才算可核验。高影响难核验：小注验证。高影响可核验：主导掌控。低影响难核验：暂缓观察。低影响可核验：买现成。工具与评测成熟后，场景逐渐右移。</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#525252"/></marker></defs>
+<rect width="720" height="392" fill="#ffffff"/>
+<text x="12" y="62.5" font-weight="600">战略影响高</text>
+<text x="12" y="80.8" font-size="12" fill="#525252">贴护城河数据</text>
+<text x="12" y="99.8" font-size="12" fill="#525252">或动核心流程</text>
+<text x="12" y="118.8" font-size="12" fill="#525252">有一条就算高</text>
+<text x="12" y="241.5" font-weight="600">战略影响低</text>
+<text x="12" y="259.8" font-size="12" fill="#525252">两条都不沾</text>
+<rect x="122" y="12" width="273" height="148" rx="6" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="258.5" y="48" text-anchor="middle" font-size="17" font-weight="600">小注验证</text>
+<text x="258.5" y="78" text-anchor="middle" font-size="13">小范围试点，写明验证什么</text>
+<text x="258.5" y="98" text-anchor="middle" font-size="13">紧盯数据与风险</text>
+<text x="258.5" y="132" text-anchor="middle" font-size="12" fill="#525252">例：可能重写模式的新业务</text>
+<rect x="439" y="12" width="273" height="148" rx="6" fill="#e8eef5" stroke="#1f3b5c" stroke-width="2"/>
+<text x="575.5" y="48" text-anchor="middle" font-size="17" font-weight="600">主导掌控</text>
+<text x="575.5" y="78" text-anchor="middle" font-size="13">数据、规则和评估自建自控</text>
+<text x="575.5" y="98" text-anchor="middle" font-size="13">绝不外包成黑箱</text>
+<text x="575.5" y="132" text-anchor="middle" font-size="12" fill="#525252">例：自有数据风控、定价、核心排产</text>
+<rect x="122" y="172" width="273" height="148" rx="6" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="258.5" y="208" text-anchor="middle" font-size="17" font-weight="600">暂缓观察</text>
+<text x="258.5" y="238" text-anchor="middle" font-size="13">不投入</text>
+<text x="258.5" y="258" text-anchor="middle" font-size="13">持续观察信号</text>
+<text x="258.5" y="292" text-anchor="middle" font-size="12" fill="#525252">例：赶热点的展示型应用</text>
+<rect x="439" y="172" width="273" height="148" rx="6" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="575.5" y="208" text-anchor="middle" font-size="17" font-weight="600">买现成</text>
+<text x="575.5" y="238" text-anchor="middle" font-size="13">用成熟工具</text>
+<text x="575.5" y="258" text-anchor="middle" font-size="13">随时可替换</text>
+<text x="575.5" y="292" text-anchor="middle" font-size="12" fill="#525252">例：会议纪要、文书初稿、通用问答</text>
+<path d="M401 86L432 86" fill="none" stroke="#525252" stroke-width="1.6" marker-end="url(#s)"/>
+<path d="M401 246L432 246" fill="none" stroke="#525252" stroke-width="1.6" marker-end="url(#s)"/>
+<text x="258.5" y="357" text-anchor="middle" font-weight="600">难核验</text>
+<text x="258.5" y="376.3" text-anchor="middle" font-size="12" fill="#525252">两条缺一，就算难核验</text>
+<text x="575.5" y="357" text-anchor="middle" font-weight="600">可核验</text>
+<text x="575.5" y="376.3" text-anchor="middle" font-size="12" fill="#525252">KPI 可量化，且出事能回滚</text>
+</svg>

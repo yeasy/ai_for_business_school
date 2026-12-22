@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 258" width="720" height="258" role="img" aria-labelledby="title desc" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#12263a">
+<title id="title">复合型人才的培养飞轮</title>
+<desc id="desc">挑出最懂业务且敢试的人，用本部门真实痛点练手，两三周内做出可核验的改进，给予认可与考核倾斜，把做法沉淀到社区，再吸引下一批人。</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8d8d8d"/></marker></defs>
+<rect width="720" height="258" fill="#ffffff"/>
+<rect x="12" y="16" width="208" height="72" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="116" y="46" text-anchor="middle" font-weight="600">① 挑人</text>
+<text x="116" y="67.7" text-anchor="middle" font-size="13">最懂业务、又敢试的人</text>
+<rect x="256" y="16" width="208" height="72" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="360" y="46" text-anchor="middle" font-weight="600">② 真场景练手</text>
+<text x="360" y="67.7" text-anchor="middle" font-size="13">用本部门的真实痛点练习</text>
+<rect x="500" y="16" width="208" height="72" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="604" y="46" text-anchor="middle" font-weight="600">③ 小胜利</text>
+<text x="604" y="67.7" text-anchor="middle" font-size="13">两三周内拿出可核验的改进</text>
+<rect x="378" y="168" width="208" height="72" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="482" y="198" text-anchor="middle" font-weight="600">④ 激励</text>
+<text x="482" y="219.7" text-anchor="middle" font-size="13">内部可见的认可与考核倾斜</text>
+<rect x="134" y="168" width="208" height="72" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="238" y="198" text-anchor="middle" font-weight="600">⑤ 社区</text>
+<text x="238" y="219.7" text-anchor="middle" font-size="13">模板库、案例库与定期分享</text>
+<path d="M220 52L255 52" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M464 52L499 52" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M648 88L648 198Q648 204 642 204L587 204" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M378 204L343 204" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M134 204L78 204Q72 204 72 198L72 89" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="84" y="134" font-size="13" fill="#525252">吸引下一批人</text>
+</svg>

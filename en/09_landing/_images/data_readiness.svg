@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 628" width="720" height="628" role="img" aria-labelledby="title desc" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#12263a">
+<title id="title">Four-part data readiness assessment</title>
+<desc id="desc">A target use case is checked first for existence, and missing records are collected. If the records contain personal or contract-restricted data, confirm rights of use before continuing. Then check accessibility, quality, and usage rights in order. Inaccessible data is consolidated, poor data is cleaned, and rights at risk are resolved. Once all checks pass, the pilot begins.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8d8d8d"/></marker></defs>
+<rect width="720" height="628" fill="#ffffff"/>
+<rect x="76" y="12" width="260" height="40" rx="20" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="206" y="36.7" text-anchor="middle" font-size="13">Target use case (e.g., automated quoting)</text>
+<path d="M206 52L206 75" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M28 76H384L400 108L384 140H28L12 108Z" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="206" y="102.5" text-anchor="middle" font-weight="600">1. Existence</text>
+<text x="206" y="123.2" text-anchor="middle" font-size="13">Do we have records of the critical steps?</text>
+<path d="M400 108L471 108" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="434" y="100" text-anchor="middle" font-size="13" fill="#525252">No</text>
+<rect x="472" y="76" width="236" height="64" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="590" y="95" text-anchor="middle" font-weight="600">Collect</text>
+<text x="590" y="112.3" text-anchor="middle" font-size="12">Use forms for key actions and</text>
+<text x="590" y="130.3" text-anchor="middle" font-size="12">record them in the system</text>
+<path d="M206 140L206 175" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="218" y="162" font-size="13" fill="#525252">Yes</text>
+<path d="M28 176H384L400 200L384 224H28L12 200Z" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="206" y="204.7" text-anchor="middle" font-size="13">Personal or contract-restricted data?</text>
+<path d="M400 200L471 200" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="434" y="192" text-anchor="middle" font-size="13" fill="#525252">Yes</text>
+<rect x="472" y="174" width="236" height="52" rx="5" fill="#e8eef5" stroke="#1f3b5c" stroke-width="2"/>
+<text x="590" y="196" text-anchor="middle" font-weight="600">Confirm rights of use first</text>
+<text x="590" y="213.3" text-anchor="middle" font-size="12">Continue only once cleared</text>
+<path d="M206 224L206 275" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="194" y="244" text-anchor="end" font-size="13" fill="#525252">No</text>
+<path d="M590 226L590 244Q590 250 584 250L208 250" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="434" y="243" text-anchor="middle" font-size="13" fill="#525252">Cleared</text>
+<path d="M28 276H384L400 308L384 340H28L12 308Z" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="206" y="302.5" text-anchor="middle" font-weight="600">2. Accessibility</text>
+<text x="206" y="323.2" text-anchor="middle" font-size="13">Can we retrieve the records?</text>
+<path d="M400 308L471 308" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="434" y="300" text-anchor="middle" font-size="13" fill="#525252">No</text>
+<rect x="472" y="276" width="236" height="64" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="590" y="295" text-anchor="middle" font-weight="600">Consolidate and connect</text>
+<text x="590" y="312.3" text-anchor="middle" font-size="12">Digitize paper, import spreadsheets,</text>
+<text x="590" y="330.3" text-anchor="middle" font-size="12">connect system interfaces</text>
+<path d="M206 340L206 375" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="218" y="362" font-size="13" fill="#525252">Yes</text>
+<path d="M28 376H384L400 408L384 440H28L12 408Z" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="206" y="402.5" text-anchor="middle" font-weight="600">3. Quality</text>
+<text x="206" y="423.2" text-anchor="middle" font-size="13">Accurate, current, consistently defined?</text>
+<path d="M400 408L471 408" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="434" y="400" text-anchor="middle" font-size="13" fill="#525252">No</text>
+<rect x="472" y="376" width="236" height="64" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="590" y="395" text-anchor="middle" font-weight="600">Clean and govern</text>
+<text x="590" y="412.3" text-anchor="middle" font-size="12">Remove duplicates, correct errors,</text>
+<text x="590" y="430.3" text-anchor="middle" font-size="12">align definitions, update regularly</text>
+<path d="M206 440L206 475" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="218" y="462" font-size="13" fill="#525252">Yes</text>
+<path d="M28 476H384L400 508L384 540H28L12 508Z" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="206" y="502.5" text-anchor="middle" font-weight="600">4. Usage rights</text>
+<text x="206" y="523.2" text-anchor="middle" font-size="13">Can we use the data legally and compliantly?</text>
+<path d="M400 508L471 508" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="434" y="500" text-anchor="middle" font-size="13" fill="#525252">At risk</text>
+<rect x="472" y="476" width="236" height="64" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="590" y="495" text-anchor="middle" font-weight="600">Mask data and secure rights</text>
+<text x="590" y="512.3" text-anchor="middle" font-size="12">Protect privacy, get contract permission,</text>
+<text x="590" y="530.3" text-anchor="middle" font-size="12">choose a suitable deployment</text>
+<path d="M206 540L206 575" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="218" y="562" font-size="13" fill="#525252">Cleared</text>
+<rect x="106" y="576" width="200" height="40" rx="20" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="206" y="601" text-anchor="middle">Data ready, begin the pilot</text>
+</svg>

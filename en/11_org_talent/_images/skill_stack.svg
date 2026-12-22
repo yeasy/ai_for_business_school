@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 284" width="720" height="284" role="img" aria-labelledby="title desc" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#12263a">
+<title id="title">Four skills for managers working with AI</title>
+<desc id="desc">Four layers from the bottom up: use AI to complete a real task yourself; delegate by defining the task, context, and acceptance criteria; verify by spotting hallucinations and questioning figures; and know the limits, keeping decisions, accountability, and discretion.</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#525252"/></marker></defs>
+<rect width="720" height="284" fill="#ffffff"/>
+<rect x="216" y="10" width="492" height="60" rx="6" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="234" y="45" font-size="15" font-weight="600">4. Know the limits</text>
+<text x="388" y="35.7" font-size="13">Keep decisions, accountability,</text>
+<text x="388" y="53.7" font-size="13">and discretionary judgment</text>
+<rect x="160" y="78" width="548" height="60" rx="6" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="178" y="113" font-size="15" font-weight="600">3. Verify</text>
+<text x="332" y="103.7" font-size="13">Spot hallucinations, question how figures were</text>
+<text x="332" y="121.7" font-size="13">calculated, tell fluency from accuracy</text>
+<rect x="104" y="146" width="604" height="60" rx="6" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="122" y="181" font-size="15" font-weight="600">2. Delegate</text>
+<text x="276" y="171.7" font-size="13">Define the task, provide context,</text>
+<text x="276" y="189.7" font-size="13">set acceptance criteria</text>
+<rect x="48" y="214" width="660" height="60" rx="6" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="66" y="249" font-size="15" font-weight="600">1. Use AI</text>
+<text x="220" y="239.7" font-size="13">Complete a real task yourself</text>
+<text x="220" y="257.7" font-size="13">from start to finish</text>
+<path d="M24 268L24 12" fill="none" stroke="#525252" stroke-width="1.6" marker-end="url(#s)"/>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 398" width="720" height="398" role="img" aria-labelledby="title desc" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#12263a">
+<title id="title">EU AI Act compliance timeline</title>
+<desc id="desc">The Act entered into force in August 2024. Prohibitions apply from February 2025, general-purpose model obligations from August 2025, Article 50 transparency from August 2, 2026, with machine-readable marking for existing systems from December 2, 2026, and two new prohibitions from December 2, 2026. The amendment in force from July 27, 2026 moved Annex III high-risk obligations from August 2026 to December 2, 2027, and those for regulated products from August 2027 to August 2, 2028.</desc>
+<rect width="720" height="398" fill="#ffffff"/>
+<path d="M273.7 40L273.7 338" fill="none" stroke="#e4e7eb" stroke-width="1"/>
+<text x="319" y="356" text-anchor="middle" font-size="12" fill="#525252">2025</text>
+<path d="M364.3 40L364.3 338" fill="none" stroke="#e4e7eb" stroke-width="1"/>
+<text x="409.6" y="356" text-anchor="middle" font-size="12" fill="#525252">2026</text>
+<path d="M454.9 40L454.9 338" fill="none" stroke="#e4e7eb" stroke-width="1"/>
+<text x="500.2" y="356" text-anchor="middle" font-size="12" fill="#525252">2027</text>
+<path d="M545.5 40L545.5 338" fill="none" stroke="#e4e7eb" stroke-width="1"/>
+<text x="590.8" y="356" text-anchor="middle" font-size="12" fill="#525252">2028</text>
+<path d="M636.1 40L636.1 338" fill="none" stroke="#e4e7eb" stroke-width="1"/>
+<text x="670" y="356" text-anchor="middle" font-size="12" fill="#525252">2029</text>
+<text x="254.9" y="356" text-anchor="middle" font-size="12" fill="#525252">2024</text>
+<path d="M236 338L704 338" fill="none" stroke="#c6c6c6" stroke-width="1"/>
+<path d="M416.2 28L416.2 338" fill="none" stroke="#525252" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="416.2" y="20" text-anchor="middle" font-size="13" font-weight="600">July 27, 2026: amendment in force</text>
+<text x="12" y="65" font-size="13">Act enters into force</text>
+<circle cx="241" cy="61" r="5" fill="#1f3b5c"/>
+<rect x="249" y="52" width="62" height="18" fill="#ffffff"/>
+<text x="252" y="65.5" font-size="12">Aug. 2024</text>
+<text x="12" y="101" font-size="13">Prohibitions (Article 5)</text>
+<path d="M281.5 87H704V107H281.5Z" fill="#e8eef5" stroke="#1f3b5c"/>
+<text x="289.5" y="101.5" font-size="12">Feb. 2025</text>
+<text x="12" y="137" font-size="13">General-purpose models</text>
+<path d="M326.8 123H704V143H326.8Z" fill="#e8eef5" stroke="#1f3b5c"/>
+<text x="334.8" y="137.5" font-size="12">Aug. 2025</text>
+<text x="12" y="173" font-size="13">Transparency (Article 50)</text>
+<path d="M417.4 159H704V179H417.4Z" fill="#e8eef5" stroke="#1f3b5c"/>
+<text x="425.4" y="173.5" font-size="12">Aug. 2, 2026</text>
+<text x="12" y="209" font-size="13">Marking by existing systems</text>
+<rect x="417.4" y="195" width="28.2" height="20" fill="#ffffff" stroke="#a8a8a8" stroke-dasharray="4 3"/>
+<path d="M447.6 195H704V215H447.6Z" fill="#e8eef5" stroke="#1f3b5c"/>
+<text x="455.6" y="209.5" font-size="12">Dec. 2, 2026</text>
+<text x="12" y="245" font-size="13">Two new prohibitions (Art. 5)</text>
+<path d="M447.6 231H704V251H447.6Z" fill="#e8eef5" stroke="#1f3b5c"/>
+<text x="455.6" y="245.5" font-size="12">Dec. 2, 2026</text>
+<text x="12" y="281" font-size="13">High-risk systems, Annex III</text>
+<rect x="417.4" y="267" width="118.8" height="20" fill="#f7ecd4" stroke="#a03a3a" stroke-dasharray="4 3"/>
+<path d="M538.2 267H704V287H538.2Z" fill="#e8eef5" stroke="#1f3b5c"/>
+<text x="546.2" y="281.5" font-size="12">Dec. 2, 2027</text>
+<text x="12" y="317" font-size="13">High-risk, regulated products</text>
+<rect x="508" y="303" width="88.6" height="20" fill="#f7ecd4" stroke="#a03a3a" stroke-dasharray="4 3"/>
+<path d="M598.6 303H704V323H598.6Z" fill="#e8eef5" stroke="#1f3b5c"/>
+<text x="606.6" y="317.5" font-size="12">Aug. 2, 2028</text>
+<rect x="236" y="373" width="26" height="13" fill="#e8eef5" stroke="#1f3b5c"/>
+<text x="268" y="384" font-size="12" fill="#525252">Applies</text>
+<rect x="352" y="373" width="26" height="13" fill="#f7ecd4" stroke="#a03a3a" stroke-dasharray="4 3"/>
+<text x="384" y="384" font-size="12" fill="#525252">Postponed from original date</text>
+<rect x="560" y="373" width="26" height="13" fill="#ffffff" stroke="#a8a8a8" stroke-dasharray="4 3"/>
+<text x="592" y="384" font-size="12" fill="#525252">Grace period</text>
+</svg>

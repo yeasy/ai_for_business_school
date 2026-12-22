@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 284" width="720" height="284" role="img" aria-labelledby="title desc" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#12263a">
+<title id="title">管理者个人技能栈的四层结构</title>
+<desc id="desc">自下而上四层：会用，亲手用 AI 从头到尾完成真实任务；会派活，说清任务、给足上下文、定好验收标准；会验收，识别幻觉、追问口径、分辨流畅与正确；懂边界，知道决断、担责、拿捏分寸不能交给 AI。</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#525252"/></marker></defs>
+<rect width="720" height="284" fill="#ffffff"/>
+<rect x="216" y="10" width="492" height="60" rx="6" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="234" y="45" font-size="15" font-weight="600">第四层 懂边界</text>
+<text x="358" y="44.7" font-size="13">决断、担责、拿捏分寸，不交给 AI</text>
+<rect x="160" y="78" width="548" height="60" rx="6" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="178" y="113" font-size="15" font-weight="600">第三层 会验收</text>
+<text x="302" y="112.7" font-size="13">识别幻觉、追问口径、分辨流畅与正确</text>
+<rect x="104" y="146" width="604" height="60" rx="6" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="122" y="181" font-size="15" font-weight="600">第二层 会派活</text>
+<text x="246" y="180.7" font-size="13">说清任务、给足上下文、定好验收标准</text>
+<rect x="48" y="214" width="660" height="60" rx="6" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="66" y="249" font-size="15" font-weight="600">第一层 会用</text>
+<text x="190" y="248.7" font-size="13">亲手用 AI 从头到尾完成一件真实任务</text>
+<path d="M24 268L24 12" fill="none" stroke="#525252" stroke-width="1.6" marker-end="url(#s)"/>
+</svg>

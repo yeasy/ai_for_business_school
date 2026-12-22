@@ -1,40 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="500" viewBox="0 0 920 500" role="img" font-family="Arial, Helvetica, sans-serif">
-  <title>Generative AI filings and registrations in China, 2026</title>
-  <desc>Feb.: 796/481; Apr.: 868/530; June: 988/598; Aug.: 1112/731; Oct.: 1245/955</desc>
-  <rect x="0" y="0" width="920" height="500" fill="#ffffff"/>
-  <text x="30" y="46" font-size="28" font-weight="700" fill="#122f4b" text-anchor="start">Generative AI filings and registrations in China, 2026</text>
-  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none"/>
-  <path d="M110 390L740 390" stroke="#ccd8e3" stroke-width="1.5" fill="none"/>
-  <text x="98" y="397" font-size="19" font-weight="400" fill="#425c73" text-anchor="end">0</text>
-  <path d="M110 304L740 304" stroke="#ccd8e3" stroke-width="1.5" fill="none"/>
-  <text x="98" y="311" font-size="19" font-weight="400" fill="#425c73" text-anchor="end">400</text>
-  <path d="M110 218L740 218" stroke="#ccd8e3" stroke-width="1.5" fill="none"/>
-  <text x="98" y="225" font-size="19" font-weight="400" fill="#425c73" text-anchor="end">800</text>
-  <path d="M110 132L740 132" stroke="#ccd8e3" stroke-width="1.5" fill="none"/>
-  <text x="98" y="139" font-size="19" font-weight="400" fill="#425c73" text-anchor="end">1,200</text>
-  <polyline points="140,218.86 280,203.38 420,177.58 560,150.92 700,122.325" fill="none" stroke="#122f4b" stroke-width="3"/>
-  <circle cx="140" cy="218.86" r="6" fill="#122f4b" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="280" cy="203.38" r="6" fill="#122f4b" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="420" cy="177.58" r="6" fill="#122f4b" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="560" cy="150.92" r="6" fill="#122f4b" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="700" cy="122.325" r="6" fill="#122f4b" stroke="#ffffff" stroke-width="2"/>
-  <text x="140" y="202.86" font-size="22" font-weight="700" fill="#122f4b" text-anchor="middle">796</text>
-  <text x="718" y="120.325" font-size="22" font-weight="700" fill="#122f4b" text-anchor="start">1,245</text>
-  <text x="718" y="144.325" font-size="17" font-weight="400" fill="#425c73" text-anchor="start">Services filed</text>
-  <polyline points="140,286.585 280,276.05 420,261.43 560,232.835 700,184.675" fill="none" stroke="#2a9d8f" stroke-width="3"/>
-  <circle cx="140" cy="286.585" r="6" fill="#2a9d8f" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="280" cy="276.05" r="6" fill="#2a9d8f" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="420" cy="261.43" r="6" fill="#2a9d8f" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="560" cy="232.835" r="6" fill="#2a9d8f" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="700" cy="184.675" r="6" fill="#2a9d8f" stroke="#ffffff" stroke-width="2"/>
-  <text x="140" y="270.585" font-size="22" font-weight="700" fill="#122f4b" text-anchor="middle">481</text>
-  <text x="718" y="182.675" font-size="22" font-weight="700" fill="#122f4b" text-anchor="start">955</text>
-  <text x="718" y="206.675" font-size="17" font-weight="400" fill="#425c73" text-anchor="start">Applications registered</text>
-  <text x="140" y="420" font-size="20" font-weight="500" fill="#122f4b" text-anchor="middle">Feb.</text>
-  <text x="280" y="420" font-size="20" font-weight="500" fill="#122f4b" text-anchor="middle">Apr.</text>
-  <text x="420" y="420" font-size="20" font-weight="500" fill="#122f4b" text-anchor="middle">June</text>
-  <text x="560" y="420" font-size="20" font-weight="500" fill="#122f4b" text-anchor="middle">Aug.</text>
-  <text x="700" y="420" font-size="20" font-weight="500" fill="#122f4b" text-anchor="middle">Oct.</text>
-  <path d="M30 452L890 452" stroke="#ccd8e3" stroke-width="1.5" fill="none"/>
-  <text x="30" y="480" font-size="17" font-weight="400" fill="#425c73" text-anchor="start">Source: Cyberspace Administration of China. Cumulative totals at the end of each month shown.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 312" width="720" height="312" role="img" aria-labelledby="title desc" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#12263a">
+<title id="title">Cumulative generative AI filings and registrations in China, 2026</title>
+<desc id="desc">Filings: end of February 796, April 868, June 988, August 1,112, October 1,245. Registrations: 481, 530, 598, 731, 955.</desc>
+<rect width="720" height="312" fill="#ffffff"/>
+<text x="20" y="20" font-size="13" fill="#525252">Cumulative number</text>
+<path d="M60 278L584 278" fill="none" stroke="#c6c6c6" stroke-width="1"/>
+<text x="52" y="282" text-anchor="end" font-size="12" fill="#525252">0</text>
+<path d="M60 206L584 206" fill="none" stroke="#e4e7eb" stroke-width="1"/>
+<text x="52" y="210" text-anchor="end" font-size="12" fill="#525252">400</text>
+<path d="M60 134L584 134" fill="none" stroke="#e4e7eb" stroke-width="1"/>
+<text x="52" y="138" text-anchor="end" font-size="12" fill="#525252">800</text>
+<path d="M60 62L584 62" fill="none" stroke="#e4e7eb" stroke-width="1"/>
+<text x="52" y="66" text-anchor="end" font-size="12" fill="#525252">1,200</text>
+<polyline points="84,134.7 206,121.8 328,100.2 450,77.8 572,53.9" fill="none" stroke="#1f3b5c" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="84" cy="134.7" r="5" fill="#1f3b5c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="206" cy="121.8" r="5" fill="#1f3b5c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="328" cy="100.2" r="5" fill="#1f3b5c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="450" cy="77.8" r="5" fill="#1f3b5c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="572" cy="53.9" r="5" fill="#1f3b5c" stroke="#ffffff" stroke-width="2"/>
+<text x="84" y="120.7" text-anchor="middle" font-size="15" font-weight="600">796</text>
+<text x="590" y="54.9" font-size="17" font-weight="600">1,245</text>
+<text x="590" y="73.9" font-size="12" fill="#525252">Services filed</text>
+<polyline points="84,191.4 206,182.6 328,170.4 450,146.4 572,106.1" fill="none" stroke="#2a9d8f" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="84" cy="191.4" r="5" fill="#2a9d8f" stroke="#ffffff" stroke-width="2"/>
+<circle cx="206" cy="182.6" r="5" fill="#2a9d8f" stroke="#ffffff" stroke-width="2"/>
+<circle cx="328" cy="170.4" r="5" fill="#2a9d8f" stroke="#ffffff" stroke-width="2"/>
+<circle cx="450" cy="146.4" r="5" fill="#2a9d8f" stroke="#ffffff" stroke-width="2"/>
+<circle cx="572" cy="106.1" r="5" fill="#2a9d8f" stroke="#ffffff" stroke-width="2"/>
+<text x="84" y="177.4" text-anchor="middle" font-size="15" font-weight="600">481</text>
+<text x="590" y="107.1" font-size="17" font-weight="600">955</text>
+<text x="590" y="126.1" font-size="12" fill="#525252">Apps registered</text>
+<text x="84" y="300" text-anchor="middle" font-size="13">End of Feb.</text>
+<text x="206" y="300" text-anchor="middle" font-size="13">Apr.</text>
+<text x="328" y="300" text-anchor="middle" font-size="13">June</text>
+<text x="450" y="300" text-anchor="middle" font-size="13">Aug.</text>
+<text x="572" y="300" text-anchor="middle" font-size="13">Oct.</text>
 </svg>

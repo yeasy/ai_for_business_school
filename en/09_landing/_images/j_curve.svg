@@ -1,27 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="495" viewBox="0 0 920 495" role="img" font-family="Arial, Helvetica, sans-serif">
-  <title>How investment affects measured productivity</title>
-  <rect x="0" y="0" width="920" height="495" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
-  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">How investment affects measured productivity</text>
-  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M92 387L870.4 387" stroke="#425c73" stroke-width="2" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(880 387) rotate(0)" d="M0 0L-12 -7.2V7.2Z" fill="#425c73"/>
-  <path d="M92 387L92 95.6" stroke="#425c73" stroke-width="2" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(92 86) rotate(-90)" d="M0 0L-12 -7.2V7.2Z" fill="#425c73"/>
-  <text x="36" y="240" font-size="22" font-weight="500" fill="#425c73" text-anchor="middle" transform="rotate(-90 36 240)">Productivity gains</text>
-  <path d="M92 268L880 268" stroke="#425c73" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="7 5"/>
-  <text x="77" y="276" font-size="21" font-weight="400" fill="#425c73" text-anchor="end">0</text>
-  <path d="M110 277 C195 290 234 368 326 364 C442 358 592 291 860 90" stroke="#122f4b" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <circle cx="326" cy="364" r="7" fill="#ba4d28" stroke="none" stroke-width="2"/>
-  <text x="121" y="132" font-size="24" font-weight="700" fill="#ba4d28" text-anchor="start">Initial investment</text>
-  <text x="121" y="167" font-size="21" font-weight="400" fill="#243e56" text-anchor="start">Costs appear before the gains.</text>
-  <text x="121" y="193" font-size="21" font-weight="400" fill="#243e56" text-anchor="start">A pilot judged here may</text>
-  <text x="121" y="219" font-size="21" font-weight="400" fill="#243e56" text-anchor="start">look worse than it is.</text>
-  <path d="M278 231L326 350" stroke="#ba4d28" stroke-width="1.8" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="474" y="123" font-size="24" font-weight="700" fill="#087b74" text-anchor="start">Productivity rises</text>
-  <text x="474" y="156" font-size="21" font-weight="400" fill="#243e56" text-anchor="start">New processes, better data</text>
-  <text x="474" y="182" font-size="21" font-weight="400" fill="#243e56" text-anchor="start">and skills begin to pay off.</text>
-  <path d="M655 193L700 198" stroke="#087b74" stroke-width="1.8" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="495" y="420" font-size="22" font-weight="500" fill="#122f4b" text-anchor="middle">Time</text>
-  <path d="M30 452L890 452" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="30" y="477" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">Illustration based on the productivity J-curve in Brynjolfsson, Rock and Syverson (2021).</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 316" width="720" height="316" role="img" aria-labelledby="title desc" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#12263a">
+<title id="title">The productivity J-curve for general-purpose technologies (schematic)</title>
+<desc id="desc">Schematic, not drawn from data. Measured productivity first falls below its starting level while complementary investments are made, then rises faster as they pay off.</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#525252"/></marker></defs>
+<rect width="720" height="316" fill="#ffffff"/>
+<path d="M56 160C116 162 160 236 240 236C311.9 236 373.6 204 450.2 160Z" fill="#f7ecd4" fill-opacity="0.7"/>
+<path d="M56 284L56 34" fill="none" stroke="#525252" stroke-width="1.2" marker-end="url(#s)"/>
+<path d="M56 284L704 284" fill="none" stroke="#525252" stroke-width="1.2" marker-end="url(#s)"/>
+<path d="M56 160L696 160" fill="none" stroke="#525252" stroke-width="1.2" stroke-dasharray="6 4"/>
+<path d="M56 160C116 162 160 236 240 236C372 236 470 128 688 36" fill="none" stroke="#1f3b5c" stroke-width="3" stroke-linecap="round"/>
+<circle cx="240" cy="236" r="6" fill="#a03a3a" stroke="#ffffff" stroke-width="2"/>
+<text x="48" y="22" font-size="13" fill="#525252">Measured productivity</text>
+<text x="704" y="304" text-anchor="end" font-size="13" fill="#525252">Time</text>
+<text x="696" y="178" text-anchor="end" font-size="12" fill="#525252">Level before investment</text>
+<text x="240" y="262" text-anchor="middle" font-size="13">Low point: money spent, returns not yet visible</text>
+<text x="76" y="98.7" font-size="13">Process redesign, data, training, and organizational</text>
+<text x="76" y="118.7" font-size="13">change are expensed, so measured productivity dips</text>
+<path d="M118 132L118 168" fill="none" stroke="#8d8d8d" stroke-width="1"/>
+<text x="540" y="50.7" text-anchor="end" font-size="13">Investments pay off,</text>
+<text x="540" y="70.7" text-anchor="end" font-size="13">productivity rises faster</text>
+<rect x="560" y="212" width="136" height="26" rx="13" fill="#f7f8fa" stroke="#dde1e6"/>
+<text x="628" y="230" text-anchor="middle" font-size="12" fill="#525252">Schematic, not data</text>
+<text x="148" y="304" text-anchor="middle" font-size="13">Investment phase</text>
+<text x="440" y="304" text-anchor="middle" font-size="13">Payoff phase</text>
+<path d="M240 278L240 290" fill="none" stroke="#525252" stroke-width="1.2"/>
 </svg>

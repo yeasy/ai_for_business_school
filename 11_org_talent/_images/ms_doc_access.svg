@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 138" width="720" height="138" role="img" aria-labelledby="title desc" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#12263a">
+<title id="title">摩根士丹利财富管理内部研究文档的可得性</title>
+<desc id="desc">AI 助手上线前约 20%，上线后约 80%。</desc>
+<rect width="720" height="138" fill="#ffffff"/>
+<text x="118" y="24" font-size="13" fill="#525252">内部研究文档的可得性</text>
+<text x="104" y="57" text-anchor="end">上线前</text>
+<rect x="118" y="38" width="574" height="28" fill="#eef1f5"/>
+<path d="M118 38H228.8Q232.8 38 232.8 42V62Q232.8 66 228.8 66H118Z" fill="#8493a3"/>
+<text x="242.8" y="58" font-size="16" font-weight="600">约 20%</text>
+<text x="104" y="99" text-anchor="end" font-weight="600">上线后</text>
+<rect x="118" y="80" width="574" height="28" fill="#eef1f5"/>
+<path d="M118 80H573.2Q577.2 80 577.2 84V104Q577.2 108 573.2 108H118Z" fill="#1f3b5c"/>
+<text x="587.2" y="100" font-size="16" font-weight="600">约 80%</text>
+<text x="118" y="128" font-size="12" fill="#525252">0</text>
+<text x="692" y="128" text-anchor="end" font-size="12" fill="#525252">100%</text>
+</svg>

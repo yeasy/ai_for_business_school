@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | LangChain / LangGraph | 开源框架 | 企业采用较多的组合：LangChain 提供大模型应用通用组件，LangGraph 专注智能体编排，长于持久化状态管理与人在环中的审批 | 有专职研发、要上生产环境的团队 | [GitHub](https://github.com/langchain-ai/langgraph)｜[官网](https://www.langchain.com) |
 | CrewAI | 开源框架 | 以“角色班组”为范式的多智能体协作框架，隐喻贴近管理直觉、上手快 | 快速验证多角色分工的场景 | [GitHub](https://github.com/crewAIInc/crewAI)｜[官网](https://www.crewai.com) |
-| Microsoft Agent Framework | 开源框架 | AutoGen 与 Semantic Kernel 合流后的微软系智能体框架，2026 年 4 月发布 1.0 | .NET / Azure 技术栈的企业 | [GitHub](https://github.com/microsoft/agent-framework)｜[文档](https://learn.microsoft.com/en-us/agent-framework/overview/) |
+| Microsoft Agent Framework | 开源框架 | AutoGen 与 Semantic Kernel 合流后的微软系智能体框架，2026 年 4 月发布 1.0 | 已用微软技术栈的企业（.NET 或 Python） | [GitHub](https://github.com/microsoft/agent-framework)｜[文档](https://learn.microsoft.com/en-us/agent-framework/overview/) |
 | OpenAI Agents SDK | 开源框架 | 轻量智能体框架，内建交接、护栏与追踪，与 OpenAI 模型及工具链衔接最顺 | 已锁定 OpenAI 系模型的团队 | [GitHub](https://github.com/openai/openai-agents-python)｜[文档](https://openai.github.io/openai-agents-python/) |
 | Dify | 开源框架（低代码） | 国产开源可视化低代码平台：模型接入、RAG、工作流做成拖拽画布，GitHub 星标超 15 万；商用前须核对许可证的附加条件 | 业务部门做原型与轻量应用 | [GitHub](https://github.com/langgenius/dify)｜[官网](https://dify.ai) |
 | Coze Studio | 开源框架（低代码） | 字节扣子平台核心引擎，2025 年 7 月以 Apache 2.0 协议开源 | 零代码搭建与插件生态（商业侧见下表“扣子”） | [GitHub](https://github.com/coze-dev/coze-studio) |
@@ -30,7 +30,7 @@
 | Google Gemini Enterprise | 商业平台 | 统一入口加智能体编排，配套的开发平台由 Vertex AI 于 2026 年 4 月演进为 Gemini Enterprise Agent Platform，现已[更名 Gemini platform](https://docs.cloud.google.com/gemini/platform/name-changes)；力推 A2A 协议 | Google Cloud / Workspace 生态；跨系统编排 | [官网](https://cloud.google.com/gemini-enterprise) |
 | AWS Bedrock AgentCore | 商业平台 | 基础设施中立的托管运行时：“自带框架、自带模型、自带协议”，配安全、记忆与可观测能力 | 技术自主性强、多云多模型并存的组织 | [官网](https://aws.amazon.com/bedrock/agentcore/) |
 | 阿里云百炼 | 商业平台 | 一站式模型服务与智能体开发平台，依托通义系模型，企业级集成能力较全 | 国内企业级应用开发 | [官网](https://www.aliyun.com/product/bailian) |
-| 字节扣子（Coze） | 商业平台 | 零代码搭建与插件生态见长，核心引擎已开源；据[媒体转述的公告](https://tech.ifeng.com/c/8xmo4I7aWVN)，企业版自 2026 年 11 月 30 日起暂停向新客户销售，2027 年底全面下线 | 轻量应用、面客分发 | [官网](https://www.coze.cn) |
+| 字节扣子（Coze） | 商业平台 | 零代码搭建与插件生态见长，核心引擎已开源；据[媒体转述的公告](https://tech.ifeng.com/c/8xmo4I7aWVN)，企业标准版、旗舰版自 2026 年 11 月 30 日起暂停向新客户销售，2027 年底下线，在火山引擎购买的旧版套餐 2026 年底即下线 | 轻量应用、面客分发 | [官网](https://www.coze.cn) |
 | 百度千帆 | 商业平台 | 覆盖模型开发到应用搭建的全流程平台，依托文心系模型 | 国内企业级应用开发 | [官网](https://cloud.baidu.com/product-s/qianfan_home) |
 | 腾讯云智能体开发平台（ADP） | 商业平台 | 智能体搭建、知识库与多渠道发布；面向轻量创作的腾讯元器已于 2026 年 11 月 9 日[停止服务](https://yuanqi.tencent.com/cl/service-discontinuation)，官方引导用户迁移至此 | 国内企业级应用开发 | [官网](https://cloud.tencent.com/product/adp) |
 | SAP Joule / ServiceNow AI Agents 等 | 商业平台（SaaS 内嵌） | SaaS 产品原地长出的智能体能力，国内用友、金蝶等 ERP 与财务软件同样在版本升级中内嵌 | 采购独立 AI 产品前，先盘点现有软件供应商的智能体路线图，避免重复付费 | —（见各自产品页） |
@@ -64,10 +64,10 @@
 
 | 名称 | 类型 | 一句话定位 | 适用场景 | 链接 |
 |---|---|---|---|---|
-| DeepSeek V3 / R1 / V4 | 开放权重 | MIT 许可开放权重；R1 公开了训练方法，论文经《自然》同行评审并登上封面，大幅下修行业训练成本预期；2026 年 4 月发布 V4 预览版 | 私有化部署、低成本推理 | [V4 公告](https://api-docs.deepseek.com/news/news260424/)｜[R1 论文](https://arxiv.org/abs/2501.12948)｜[《自然》论文](https://www.nature.com/articles/s41586-025-09422-z) |
+| DeepSeek V3 / R1 / V4 | 开放权重 | R1、V3-0324 及以后的版本以 MIT 许可开放权重，初版 V3 的权重用 DeepSeek 自有许可；R1 公开了训练方法，论文经《自然》同行评审并登上封面，大幅下修行业训练成本预期；V4 于 2026 年 4 月发布预览版，V4-Pro 8 月转为正式版 | 私有化部署、低成本推理 | [V4 公告](https://api-docs.deepseek.com/news/news260424/)｜[更新日志](https://api-docs.deepseek.com/updates/)｜[R1 论文](https://arxiv.org/abs/2501.12948)｜[《自然》论文](https://www.nature.com/articles/s41586-025-09422-z) |
 | 通义千问（Qwen） | 开放权重 | 覆盖大小尺寸的完整家族，全球衍生模型最多的开源模型系之一（Hugging Face 统计口径）；多数型号为 Apache 2.0 许可，部分新旗舰（如 Qwen3.8 最大尺寸）改用[自有许可](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/blob/main/LICENSE)，对大规模商用另设条件 | 私有化部署、按任务混搭不同尺寸 | [GitHub](https://github.com/QwenLM) |
-| 智谱 GLM、月之暗面 Kimi | 开放权重 | 持续开放旗舰级权重的国产模型系；Kimi K3.1-Pro 等型号用自定义许可，须逐个核对 | 私有化部署备选 | — |
-| Meta Llama、Muse Spark Open | 开放权重 | Llama 曾是海外开放权重的代表，2025 年以来迭代放缓；2026 年 10 月 Meta 发布 Muse Spark Open | 海外生态兼容场景 | [Muse Spark Open 公告](https://research.meta.ai/blog/muse-spark-open) |
+| 智谱 GLM、月之暗面 Kimi | 开放权重 | 持续开放旗舰级权重的国产模型系；GLM-5.3、Kimi K3.1-Pro 等型号用自定义许可，须逐个核对 | 私有化部署备选 | — |
+| Meta Llama、Muse Spark Open | 开放权重 | Llama 曾是海外开放权重的代表，2025 年以来迭代放缓；2026 年 10 月 Meta 发布 Muse Spark Open，用自有许可，商用前须核对条款 | 海外生态兼容场景 | [Muse Spark Open 公告](https://research.meta.ai/blog/muse-spark-open) |
 | OpenAI gpt-oss | 开放权重 | OpenAI 2025 年 8 月以该系列重返开放权重 | 私有化部署备选 | [GitHub](https://github.com/openai/gpt-oss) |
 
 ### 使用本清单的三条提醒

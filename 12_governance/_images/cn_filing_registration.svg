@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 312" width="720" height="312" role="img" aria-labelledby="title desc" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#12263a">
+<title id="title">2026 年中国生成式 AI 服务备案与登记累计数量</title>
+<desc id="desc">备案：2 月底 796，4 月底 868，6 月底 988，8 月底 1112，10 月底 1245。登记：481、530、598、731、955。</desc>
+<rect width="720" height="312" fill="#ffffff"/>
+<text x="20" y="20" font-size="13" fill="#525252">累计数量（款）</text>
+<path d="M60 278L584 278" fill="none" stroke="#c6c6c6" stroke-width="1"/>
+<text x="52" y="282" text-anchor="end" font-size="12" fill="#525252">0</text>
+<path d="M60 206L584 206" fill="none" stroke="#e4e7eb" stroke-width="1"/>
+<text x="52" y="210" text-anchor="end" font-size="12" fill="#525252">400</text>
+<path d="M60 134L584 134" fill="none" stroke="#e4e7eb" stroke-width="1"/>
+<text x="52" y="138" text-anchor="end" font-size="12" fill="#525252">800</text>
+<path d="M60 62L584 62" fill="none" stroke="#e4e7eb" stroke-width="1"/>
+<text x="52" y="66" text-anchor="end" font-size="12" fill="#525252">1200</text>
+<polyline points="84,134.7 206,121.8 328,100.2 450,77.8 572,53.9" fill="none" stroke="#1f3b5c" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="84" cy="134.7" r="5" fill="#1f3b5c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="206" cy="121.8" r="5" fill="#1f3b5c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="328" cy="100.2" r="5" fill="#1f3b5c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="450" cy="77.8" r="5" fill="#1f3b5c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="572" cy="53.9" r="5" fill="#1f3b5c" stroke="#ffffff" stroke-width="2"/>
+<text x="84" y="120.7" text-anchor="middle" font-size="15" font-weight="600">796</text>
+<text x="590" y="54.9" font-size="17" font-weight="600">1245</text>
+<text x="590" y="73.9" font-size="12" fill="#525252">备案（服务）</text>
+<polyline points="84,191.4 206,182.6 328,170.4 450,146.4 572,106.1" fill="none" stroke="#2a9d8f" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="84" cy="191.4" r="5" fill="#2a9d8f" stroke="#ffffff" stroke-width="2"/>
+<circle cx="206" cy="182.6" r="5" fill="#2a9d8f" stroke="#ffffff" stroke-width="2"/>
+<circle cx="328" cy="170.4" r="5" fill="#2a9d8f" stroke="#ffffff" stroke-width="2"/>
+<circle cx="450" cy="146.4" r="5" fill="#2a9d8f" stroke="#ffffff" stroke-width="2"/>
+<circle cx="572" cy="106.1" r="5" fill="#2a9d8f" stroke="#ffffff" stroke-width="2"/>
+<text x="84" y="177.4" text-anchor="middle" font-size="15" font-weight="600">481</text>
+<text x="590" y="107.1" font-size="17" font-weight="600">955</text>
+<text x="590" y="126.1" font-size="12" fill="#525252">登记（应用或功能）</text>
+<text x="84" y="300" text-anchor="middle" font-size="13">2 月底</text>
+<text x="206" y="300" text-anchor="middle" font-size="13">4 月底</text>
+<text x="328" y="300" text-anchor="middle" font-size="13">6 月底</text>
+<text x="450" y="300" text-anchor="middle" font-size="13">8 月底</text>
+<text x="572" y="300" text-anchor="middle" font-size="13">10 月底</text>
+</svg>

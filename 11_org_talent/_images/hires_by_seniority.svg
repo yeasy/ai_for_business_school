@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 318" width="720" height="318" role="img" aria-labelledby="title desc" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#12263a">
+<title id="title">大型科技公司各经验段新招人数的变化，2024 年比 2023 年</title>
+<desc id="desc">经验 1 年以内 −24.8%，1—2 年 −1.0%，2—5 年 +27.2%，5—10 年 +33.9%，10 年以上 +27.1%。</desc>
+<rect width="720" height="318" fill="#ffffff"/>
+<path d="M56 148V218.4Q56 222.4 60 222.4H116Q120 222.4 120 218.4V148Z" fill="#1f3b5c"/>
+<text x="88" y="242.4" text-anchor="middle" font-size="16" font-weight="600">−24.8%</text>
+<text x="88" y="284" text-anchor="middle" font-weight="600">1 年以内</text>
+<path d="M192 148V149.5Q192 151 193.5 151H254.5Q256 151 256 149.5V148Z" fill="#8493a3"/>
+<text x="224" y="171" text-anchor="middle" font-size="16" font-weight="600">−1.0%</text>
+<text x="224" y="284" text-anchor="middle">1—2 年</text>
+<path d="M328 148V70.4Q328 66.4 332 66.4H388Q392 66.4 392 70.4V148Z" fill="#8493a3"/>
+<text x="360" y="57.4" text-anchor="middle" font-size="16" font-weight="600">+27.2%</text>
+<text x="360" y="284" text-anchor="middle">2—5 年</text>
+<path d="M464 148V50.3Q464 46.3 468 46.3H524Q528 46.3 528 50.3V148Z" fill="#8493a3"/>
+<text x="496" y="37.3" text-anchor="middle" font-size="16" font-weight="600">+33.9%</text>
+<text x="496" y="284" text-anchor="middle">5—10 年</text>
+<path d="M600 148V70.7Q600 66.7 604 66.7H660Q664 66.7 664 70.7V148Z" fill="#8493a3"/>
+<text x="632" y="57.7" text-anchor="middle" font-size="16" font-weight="600">+27.1%</text>
+<text x="632" y="284" text-anchor="middle">10 年以上</text>
+<path d="M20 148L700 148" fill="none" stroke="#525252" stroke-width="1.2"/>
+<path d="M20 262L700 262" fill="none" stroke="#dde1e6" stroke-width="1"/>
+<text x="360" y="307" text-anchor="middle" font-size="12" fill="#525252">入职时的工作经验</text>
+<text x="20" y="20" font-size="13" fill="#525252">新招人数，2024 年比 2023 年</text>
+</svg>

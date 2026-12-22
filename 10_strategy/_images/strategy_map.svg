@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330" role="img" aria-labelledby="title desc" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#12263a">
+<title id="title">三张面孔与三大战略的对应</title>
+<desc id="desc">降本对应防御，守住既有壁垒，案例为邮储银行、宁波银行。增长对应延伸，做原来够不着的市场，案例为亚马逊 Rufus、阿里全站推广。价值重估对应颠覆，重写商业模式，案例为新进入者英矽智能。</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8d8d8d"/></marker></defs>
+<rect width="720" height="330" fill="#ffffff"/>
+<text x="12" y="29.7" font-size="13" font-weight="600">价值来源</text>
+<text x="12" y="47.3" font-size="12" fill="#525252">第七章</text>
+<text x="12" y="109.7" font-size="13" font-weight="600">战略</text>
+<text x="12" y="127.3" font-size="12" fill="#525252">第十章</text>
+<text x="12" y="206" font-size="13" font-weight="600">适合的企业</text>
+<text x="12" y="286" font-size="13" font-weight="600">锚点案例</text>
+<rect x="124" y="14" width="156" height="40" rx="20" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="202" y="39" text-anchor="middle">降本</text>
+<path d="M202 54L202 81" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="104" y="82" width="196" height="64" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="202" y="109" text-anchor="middle" font-weight="600">防御</text>
+<text x="202" y="128.7" text-anchor="middle" font-size="13">守住既有壁垒</text>
+<text x="202" y="196.7" text-anchor="middle" font-size="13">壁垒尚在，执行成本占比高</text>
+<text x="202" y="216.7" text-anchor="middle" font-size="13">行业成本线正被 AI 拉低</text>
+<text x="202" y="276.7" text-anchor="middle" font-size="13">邮储银行</text>
+<text x="202" y="296.7" text-anchor="middle" font-size="13">宁波银行</text>
+<rect x="328" y="14" width="156" height="40" rx="20" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="406" y="39" text-anchor="middle">增长</text>
+<path d="M406 54L406 81" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="308" y="82" width="196" height="64" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="406" y="109" text-anchor="middle" font-weight="600">延伸</text>
+<text x="406" y="128.7" text-anchor="middle" font-size="13">做原来够不着的市场</text>
+<text x="406" y="196.7" text-anchor="middle" font-size="13">已有产品和渠道</text>
+<text x="406" y="216.7" text-anchor="middle" font-size="13">被单次服务成本挡在长尾外</text>
+<text x="406" y="276.7" text-anchor="middle" font-size="13">亚马逊 Rufus</text>
+<text x="406" y="296.7" text-anchor="middle" font-size="13">阿里全站推广</text>
+<rect x="532" y="14" width="156" height="40" rx="20" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="610" y="39" text-anchor="middle">价值重估</text>
+<path d="M610 54L610 81" fill="none" stroke="#8d8d8d" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="512" y="82" width="196" height="64" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="610" y="109" text-anchor="middle" font-weight="600">颠覆</text>
+<text x="610" y="128.7" text-anchor="middle" font-size="13">重写商业模式</text>
+<text x="610" y="196.7" text-anchor="middle" font-size="13">收费基础正在被 AI 动摇</text>
+<text x="610" y="216.7" text-anchor="middle" font-size="13">例如按席位收费的软件</text>
+<text x="610" y="276.7" text-anchor="middle" font-size="13">英矽智能</text>
+<text x="610" y="296.7" text-anchor="middle" font-size="13">（新进入者）</text>
+<path d="M12 162L708 162" fill="none" stroke="#dde1e6" stroke-width="1"/>
+<path d="M12 242L708 242" fill="none" stroke="#dde1e6" stroke-width="1"/>
+<path d="M12 322L708 322" fill="none" stroke="#dde1e6" stroke-width="1"/>
+</svg>

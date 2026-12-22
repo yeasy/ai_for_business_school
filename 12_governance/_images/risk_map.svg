@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 394" width="720" height="394" role="img" aria-labelledby="title desc" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#12263a">
+<title id="title">智能体的五类风险图谱</title>
+<desc id="desc">技术风险：幻觉、提示注入、越权操作。运营风险：质量漂移、过度依赖、供应商中断。合规风险：数据合规、内容合规、行业监管。声誉风险：体验受损、对外承诺失控。战略风险：锁定、投入错配、错过窗口。</desc>
+<rect width="720" height="394" fill="#ffffff"/>
+<rect x="8" y="10" width="704" height="68" rx="6" fill="#f7f8fa" stroke="#dde1e6"/>
+<text x="22" y="38.9" font-size="15" font-weight="600">技术风险</text>
+<text x="22" y="58.8" font-size="12" fill="#525252">模型本身会出错</text>
+<rect x="186" y="18" width="166" height="52" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="269" y="39" text-anchor="middle" font-weight="600">幻觉</text>
+<text x="269" y="58.3" text-anchor="middle" font-size="12">以确定的口吻编造事实</text>
+<rect x="360" y="18" width="166" height="52" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="443" y="39" text-anchor="middle" font-weight="600">提示注入</text>
+<text x="443" y="58.3" text-anchor="middle" font-size="12">恶意文本诱导执行指令</text>
+<rect x="534" y="18" width="166" height="52" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="617" y="39" text-anchor="middle" font-weight="600">越权操作</text>
+<text x="617" y="58.3" text-anchor="middle" font-size="12">做了不该做的动作</text>
+<rect x="8" y="86" width="704" height="68" rx="6" fill="#f7f8fa" stroke="#dde1e6"/>
+<text x="22" y="114.9" font-size="15" font-weight="600">运营风险</text>
+<text x="22" y="134.8" font-size="12" fill="#525252">系统整体会退化</text>
+<rect x="186" y="94" width="166" height="52" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="269" y="115" text-anchor="middle" font-weight="600">质量漂移</text>
+<text x="269" y="134.3" text-anchor="middle" font-size="12">昨天合格，今天悄悄出错</text>
+<rect x="360" y="94" width="166" height="52" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="443" y="115" text-anchor="middle" font-weight="600">过度依赖</text>
+<text x="443" y="134.3" text-anchor="middle" font-size="12">技能萎缩，没有人工兜底</text>
+<rect x="534" y="94" width="166" height="52" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="617" y="115" text-anchor="middle" font-weight="600">供应商中断</text>
+<text x="617" y="134.3" text-anchor="middle" font-size="12">停服、退役、调价</text>
+<rect x="8" y="162" width="704" height="68" rx="6" fill="#f7f8fa" stroke="#dde1e6"/>
+<text x="22" y="190.9" font-size="15" font-weight="600">合规风险</text>
+<text x="22" y="210.8" font-size="12" fill="#525252">规则会追上来</text>
+<rect x="186" y="170" width="166" height="52" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="269" y="191" text-anchor="middle" font-weight="600">数据合规</text>
+<text x="269" y="210.3" text-anchor="middle" font-size="12">个人信息、数据出境</text>
+<rect x="360" y="170" width="166" height="52" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="443" y="191" text-anchor="middle" font-weight="600">内容合规</text>
+<text x="443" y="210.3" text-anchor="middle" font-size="12">标识义务、虚假信息</text>
+<rect x="534" y="170" width="166" height="52" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="617" y="191" text-anchor="middle" font-weight="600">行业监管</text>
+<text x="617" y="210.3" text-anchor="middle" font-size="12">金融、医疗等专门规定</text>
+<rect x="8" y="238" width="704" height="68" rx="6" fill="#f7f8fa" stroke="#dde1e6"/>
+<text x="22" y="266.9" font-size="15" font-weight="600">声誉风险</text>
+<text x="22" y="286.8" font-size="12" fill="#525252">社交媒体会放大</text>
+<rect x="186" y="246" width="166" height="52" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="269" y="267" text-anchor="middle" font-weight="600">体验受损</text>
+<text x="269" y="286.3" text-anchor="middle" font-size="12">服务下降被公开放大</text>
+<rect x="360" y="246" width="166" height="52" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="443" y="267" text-anchor="middle" font-weight="600">对外承诺失控</text>
+<text x="443" y="286.3" text-anchor="middle" font-size="12">说错话，企业要担责</text>
+<rect x="8" y="314" width="704" height="68" rx="6" fill="#f7f8fa" stroke="#dde1e6"/>
+<text x="22" y="342.9" font-size="15" font-weight="600">战略风险</text>
+<text x="22" y="362.8" font-size="12" fill="#525252">方向错，执行越好损失越大</text>
+<rect x="186" y="322" width="166" height="52" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="269" y="343" text-anchor="middle" font-weight="600">锁定</text>
+<text x="269" y="362.3" text-anchor="middle" font-size="12">数据与流程主导权旁落</text>
+<rect x="360" y="322" width="166" height="52" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="443" y="343" text-anchor="middle" font-weight="600">投入错配</text>
+<text x="443" y="362.3" text-anchor="middle" font-size="12">在错误的场景下重注</text>
+<rect x="534" y="322" width="166" height="52" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="617" y="343" text-anchor="middle" font-weight="600">错过窗口</text>
+<text x="617" y="362.3" text-anchor="middle" font-size="12">不作为也是风险</text>
+</svg>

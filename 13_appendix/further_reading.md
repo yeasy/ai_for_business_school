@@ -15,14 +15,14 @@
 
 - **Jason Wei 等, _Chain-of-Thought Prompting Elicits Reasoning in Large Language Models_（2022，[arXiv](https://arxiv.org/abs/2201.11903)）**——思维链的源头论文，[5.1](../05_agent_tech/5.1_cot.md) 的起点；对照 DeepSeek-R1 经同行评审的[《自然》论文](https://www.nature.com/articles/s41586-025-09422-z)（2025），可见“先想后答”如何从提示技巧变成训练出来的内生能力。
 - **Patrick Lewis 等, _Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks_（2020，[arXiv](https://arxiv.org/abs/2005.11401)）**——RAG 的原始论文，[5.3](../05_agent_tech/5.3_rag.md)“开卷考试”比喻的学术起点；管理者读引言与结论即可，重在理解“检索质量决定生成质量”的因果链。
-- **Kalai 等, _Why Language Models Hallucinate_（OpenAI，2025，[原文](https://openai.com/index/why-language-models-hallucinate/)）**——[4.3](../04_llm/4.3_hallucination.md) 幻觉第三层成因（评测激励奖励猜测）的依据；读懂它，就能理解为什么改变评测激励可以减少幻觉，却不能根除。
+- **Kalai 等, _Why Language Models Hallucinate_（OpenAI，2025，[原文](https://openai.com/index/why-language-models-hallucinate/)）**——[4.3](../04_llm/4.3_hallucination.md) 幻觉第三层成因（评测激励奖励猜测）的依据；读懂它，就能理解为什么准确率到不了 100%，而幻觉并非必然：模型没有把握时可以不答，但多数评测不奖励弃答。
 - **Anthropic 工程博客, _Effective Context Engineering for AI Agents_（[原文](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)）**——[5.4](../05_agent_tech/5.4_context_eng.md) 上下文工程的实操延伸，讲怎样决定给模型哪些信息、舍弃哪些信息。
 - **Simon Willison, _The Lethal Trifecta for AI Agents_（2025，[原文](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/)）**——[5.6](../05_agent_tech/5.6_security.md)“致命三件套”的出处，用来快速检查智能体的数据外泄风险；更完整的风险清单见 OWASP [《LLM 应用十大风险》2026 版](https://genai.owasp.org/top-10-for-llm-applications-2026/)。
 - **Anthropic 工程博客, _Demystifying Evals for AI Agents_（[原文](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)）**——[6.5](../06_ecosystem/6.5_evaluation.md) 评测产线的方法来源；说明评测集为什么要取自真实失败，以及评测怎样持续运行。
 
 ### 第三部分 落地篇（第七至九章）
 
-- **罗纳德·科斯, _The Nature of the Firm_（《企业的性质》，1937，[原文](https://onlinelibrary.wiley.com/doi/10.1111/j.1468-0335.1937.tb00002.x)）**——交易成本理论的开端，[7.1](../07_value/7.1_value_shift.md) 用它解释智能体压缩协调与执行成本后企业边界为何松动；也是 6.3 与 10.4 讨论自建与外购的理论依据。
+- **罗纳德·科斯, _The Nature of the Firm_（《企业的性质》，1937，[原文](https://onlinelibrary.wiley.com/doi/10.1111/j.1468-0335.1937.tb00002.x)）**——交易成本理论的开端，[7.1](../07_value/7.1_value_shift.md) 用它解释智能体压低协调成本与市场交易成本后企业边界为何松动；也是 6.3 与 10.4 讨论自建与外购的理论依据。
 - **Erik Brynjolfsson, Daniel Rock & Chad Syverson, _The Productivity J-Curve_（AEJ: Macroeconomics, 2021，[原文](https://www.aeaweb.org/articles?id=10.1257/mac.20180386)）**——[9.1](../09_landing/9.1_why_fail.md) 解释回报滞后的主要依据；与 Bresnahan & Trajtenberg 的论文连读，可以看清通用目的技术、互补性投资与回报滞后之间的关系。
 - **Fortune 对 MIT NANDA《State of AI in Business 2025》的报道（2025 年 8 月，[原文](https://fortune.com/2025/08/18/mit-report-95-percent-generative-ai-pilots-at-companies-failing-cfo/)）**——“约 95%”这个数字由此广泛传播；宜与[报告原文](https://web.archive.org/web/20250818145714/https://nanda.media.mit.edu/ai_report_2025.pdf)和 9.1.1 对照，看清样本与口径。
 - **Gartner 新闻稿, _Gartner Predicts Over 40% of Agentic AI Projects Will Be Canceled by End of 2027_（2025 年 6 月，[原文](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027)）**——[7.4](../07_value/7.4_budget.md) 与 9.1 引用的预测原文；它是预测，不是统计，宜当作风险提示使用。

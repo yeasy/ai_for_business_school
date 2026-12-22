@@ -8,7 +8,7 @@ Three notes on these references. First, the links were accessible when the manus
 
 - [Policy] State Council of China. “Opinions on Further Implementing the ‘AI Plus’ Initiative” (Guo Fa [2025] No. 11), 2025. <https://www.gov.cn/zhengce/content/202508/content_7037861.htm>
 
-### Chapter 1 The Business Fundamentals of Artificial Intelligence
+### Chapter 1 The Business Fundamentals of AI
 
 - [Paper] Bresnahan, T. F., & Trajtenberg, M. “General Purpose Technologies: Engines of Growth?” NBER Working Paper No. 4148 (issued in 1992 and published in the Journal of Econometrics in 1995). <https://www.nber.org/papers/w4148>
 - [Paper] David, P. A. “The Dynamo and the Computer: An Historical Perspective on the Modern Productivity Paradox.” American Economic Review (Papers and Proceedings), 1990. <https://www.jstor.org/stable/2006600>
@@ -27,7 +27,7 @@ Three notes on these references. First, the links were accessible when the manus
 - [Institution] Gartner. “Gartner Identifies the Top Strategic Technology Trends for 2026” (press release), 2025. <https://www.gartner.com/en/newsroom/press-releases/2025-10-20-gartner-identifies-the-top-strategic-technology-trends-for-2026>
 - [Institution] Gartner. “Gartner Predicts 40% of Enterprise Apps Will Feature Task-Specific AI Agents by 2026” (press release), 2025. <https://www.gartner.com/en/newsroom/press-releases/2025-08-26-gartner-predicts-40-percent-of-enterprise-apps-will-feature-task-specific-ai-agents-by-2026-up-from-less-than-5-percent-in-2025>
 
-### Chapter 3 Why Now? The Economics of the Inflection Point
+### Chapter 3 Why Now? The Economics of the Tipping Point
 
 - [Official] Anthropic. “Donating the Model Context Protocol and establishing the Agentic AI Foundation” (MCP donation announcement), 2025. <https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation>
 - [Official] OpenAI. “How countries can end the capability overhang” (introducing the report “Ending the Capability Overhang”), 2026. <https://openai.com/index/how-countries-can-end-the-capability-overhang/>
@@ -44,7 +44,7 @@ Three notes on these references. First, the links were accessible when the manus
 - [Institution] INSEAD Knowledge. “Who Killed Nokia? Nokia Did” (interview-based study of Nokia). <https://knowledge.insead.edu/strategy/who-killed-nokia-nokia-did>
 - [Media] MacFarquhar, L. “When Giants Fail.” The New Yorker, 2012. <https://www.newyorker.com/magazine/2012/05/14/when-giants-fail>
 
-### Chapter 4 Capabilities and Limitations of Language Models
+### Chapter 4 The Capabilities and Limitations of Language Models
 
 - [Paper] Kaplan, J., et al. “Scaling Laws for Neural Language Models.” arXiv:2001.08361, 2020. <https://arxiv.org/abs/2001.08361>
 - [Paper] Wei, J., et al. “Emergent Abilities of Large Language Models.” arXiv:2206.07682, 2022. <https://arxiv.org/abs/2206.07682>
@@ -61,7 +61,7 @@ Three notes on these references. First, the links were accessible when the manus
 - [Official] Meta. “Introducing Muse Spark Open, The Most Capable US Open-Weight Model to Date,” 2026. <https://research.meta.ai/blog/muse-spark-open>
 - [Institution] Stanford Institute for Human-Centered Artificial Intelligence (HAI). “AI Index Report 2026,” Technical Performance chapter, 2026. <https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance>
 
-### Chapter 5 How the Core Technologies Behind Agents Work
+### Chapter 5 The Core Technologies Behind Agents
 
 - [Paper] Wei, J., et al. “Chain-of-Thought Prompting Elicits Reasoning in Large Language Models.” arXiv:2201.11903, 2022. <https://arxiv.org/abs/2201.11903>
 - [Paper] Yao, S., et al. “ReAct: Synergizing Reasoning and Acting in Language Models.” arXiv:2210.03629, 2022. <https://arxiv.org/abs/2210.03629>
@@ -174,7 +174,7 @@ Open-source projects and product homepages (all accessed mid-2026; for a systema
 - [Media] CX Dive. “Klarna credits AI for slashing customer service costs,” 2025. <https://www.customerexperiencedive.com/news/klarna-ai-slash-customer-service-costs/748647/>
 - [Media] Fortune. Coverage of Klarna hiring human agents again (citing Bloomberg’s interview with the CEO), 2025. <https://fortune.com/2025/05/09/klarna-ai-humans-return-on-investment/>
 
-### Chapter 9 Implementation: From Pilot to Scale
+### Chapter 9 Implementing AI: From Pilot to Scale
 
 - [Paper] Brynjolfsson, E., Rock, D., & Syverson, C. “The Productivity J-Curve: How Intangibles Complement General Purpose Technologies.” American Economic Journal: Macroeconomics, 2021. <https://www.aeaweb.org/articles?id=10.1257/mac.20180386>
 - [Institution] Gartner. “The 2025 Hype Cycle for Artificial Intelligence Goes Beyond GenAI” (archived), 2025. For the 2026 Hype Cycle for agentic AI, see [Gartner’s website](https://www.gartner.com/en/articles/hype-cycle-for-agentic-ai). <https://web.archive.org/web/20251231151227/https://www.gartner.com/en/articles/hype-cycle-for-artificial-intelligence>
@@ -188,7 +188,7 @@ Open-source projects and product homepages (all accessed mid-2026; for a systema
 
 - [Policy] U.S. Securities and Exchange Commission (SEC). Administrative enforcement action against Presto Automation (Administrative Proceeding, Release No. 33-11352), 2025. <https://www.sec.gov/enforcement-litigation/administrative-proceedings/33-11352-s>
 
-### Chapter 11 Organizations and Talent: Augmentation Rather Than Replacement
+### Chapter 11 Organizations and Talent: Building Skills Instead of Replacing People
 
 - [Institution] SignalFire. State of Talent Report, [2025](https://www.signalfire.com/blog/signalfire-state-of-talent-report-2025) and [2026](https://www.signalfire.com/blog/signalfire-state-of-talent-report-2026) editions.
 - [Media] Crunchbase News. Tracker of layoffs at US tech companies (continually updated). <https://news.crunchbase.com/startups/tech-layoffs/>

@@ -1,32 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" role="img" font-family="Arial, Helvetica, sans-serif">
-  <title>Change in new hires at large tech companies, 2023–2024</title>
-  <desc>≤1 year -24.8%, 1–2 years -1.0%, 2–5 years +27.2%, 5–10 years +33.9%, 10+ years +27.1%</desc>
-  <rect x="0" y="0" width="920" height="520" fill="#ffffff"/>
-  <text x="30" y="46" font-size="28" font-weight="700" fill="#122f4b" text-anchor="start">Change in new hires at large tech companies, 2023–2024</text>
-  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none"/>
-  <path d="M116 373.6L889 373.6" stroke="#ccd8e3" stroke-width="1.5" fill="none"/>
-  <text x="100" y="380.6" font-size="19" font-weight="400" fill="#425c73" text-anchor="end">−20%</text>
-  <path d="M116 280L889 280" stroke="#8fa3b5" stroke-width="1.5" fill="none"/>
-  <text x="100" y="287" font-size="19" font-weight="400" fill="#425c73" text-anchor="end">0%</text>
-  <path d="M116 186.4L889 186.4" stroke="#ccd8e3" stroke-width="1.5" fill="none"/>
-  <text x="100" y="193.4" font-size="19" font-weight="400" fill="#425c73" text-anchor="end">+20%</text>
-  <path d="M116 92.8L889 92.8" stroke="#ccd8e3" stroke-width="1.5" fill="none"/>
-  <text x="100" y="99.8" font-size="19" font-weight="400" fill="#425c73" text-anchor="end">+40%</text>
-  <rect x="153.3" y="280" width="80" height="116.064" fill="#122f4b"/>
-  <text x="193.3" y="421.064" font-size="22" font-weight="700" fill="#122f4b" text-anchor="middle">−24.8%</text>
-  <rect x="307.9" y="280" width="80" height="4.68" fill="#122f4b"/>
-  <text x="347.9" y="309.68" font-size="22" font-weight="700" fill="#122f4b" text-anchor="middle">−1.0%</text>
-  <rect x="462.5" y="152.704" width="80" height="127.296" fill="#122f4b"/>
-  <text x="502.5" y="142.704" font-size="22" font-weight="700" fill="#122f4b" text-anchor="middle">+27.2%</text>
-  <rect x="617.1" y="121.348" width="80" height="158.652" fill="#122f4b"/>
-  <text x="657.1" y="111.348" font-size="22" font-weight="700" fill="#122f4b" text-anchor="middle">+33.9%</text>
-  <rect x="771.7" y="153.172" width="80" height="126.828" fill="#122f4b"/>
-  <text x="811.7" y="143.172" font-size="22" font-weight="700" fill="#122f4b" text-anchor="middle">+27.1%</text>
-  <text x="193.3" y="456" font-size="20" font-weight="500" fill="#122f4b" text-anchor="middle">≤1 year</text>
-  <text x="347.9" y="456" font-size="20" font-weight="500" fill="#122f4b" text-anchor="middle">1–2 years</text>
-  <text x="502.5" y="456" font-size="20" font-weight="500" fill="#122f4b" text-anchor="middle">2–5 years</text>
-  <text x="657.1" y="456" font-size="20" font-weight="500" fill="#122f4b" text-anchor="middle">5–10 years</text>
-  <text x="811.7" y="456" font-size="20" font-weight="500" fill="#122f4b" text-anchor="middle">10+ years</text>
-  <path d="M30 476L890 476" stroke="#ccd8e3" stroke-width="1.5" fill="none"/>
-  <text x="30" y="502" font-size="17" font-weight="400" fill="#425c73" text-anchor="start">Source: SignalFire, 2025 State of Talent Report (15 largest technology companies by market cap).</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 318" width="720" height="318" role="img" aria-labelledby="title desc" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#12263a">
+<title id="title">Change in new hires at large technology companies by experience, 2024 versus 2023</title>
+<desc id="desc">1 year or less −24.8%, 1–2 years −1.0%, 2–5 years +27.2%, 5–10 years +33.9%, more than 10 years +27.1%.</desc>
+<rect width="720" height="318" fill="#ffffff"/>
+<path d="M56 148V218.4Q56 222.4 60 222.4H116Q120 222.4 120 218.4V148Z" fill="#1f3b5c"/>
+<text x="88" y="242.4" text-anchor="middle" font-size="16" font-weight="600">−24.8%</text>
+<text x="88" y="284" text-anchor="middle" font-weight="600">1 year or less</text>
+<path d="M192 148V149.5Q192 151 193.5 151H254.5Q256 151 256 149.5V148Z" fill="#8493a3"/>
+<text x="224" y="171" text-anchor="middle" font-size="16" font-weight="600">−1.0%</text>
+<text x="224" y="284" text-anchor="middle">1–2 years</text>
+<path d="M328 148V70.4Q328 66.4 332 66.4H388Q392 66.4 392 70.4V148Z" fill="#8493a3"/>
+<text x="360" y="57.4" text-anchor="middle" font-size="16" font-weight="600">+27.2%</text>
+<text x="360" y="284" text-anchor="middle">2–5 years</text>
+<path d="M464 148V50.3Q464 46.3 468 46.3H524Q528 46.3 528 50.3V148Z" fill="#8493a3"/>
+<text x="496" y="37.3" text-anchor="middle" font-size="16" font-weight="600">+33.9%</text>
+<text x="496" y="284" text-anchor="middle">5–10 years</text>
+<path d="M600 148V70.7Q600 66.7 604 66.7H660Q664 66.7 664 70.7V148Z" fill="#8493a3"/>
+<text x="632" y="57.7" text-anchor="middle" font-size="16" font-weight="600">+27.1%</text>
+<text x="632" y="284" text-anchor="middle">10+ years</text>
+<path d="M20 148L700 148" fill="none" stroke="#525252" stroke-width="1.2"/>
+<path d="M20 262L700 262" fill="none" stroke="#dde1e6" stroke-width="1"/>
+<text x="360" y="307" text-anchor="middle" font-size="12" fill="#525252">Experience when hired</text>
+<text x="20" y="20" font-size="13" fill="#525252">New hires, 2024 versus 2023</text>
 </svg>

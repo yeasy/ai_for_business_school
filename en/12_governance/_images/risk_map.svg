@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 394" width="720" height="394" role="img" aria-labelledby="title desc" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#12263a">
+<title id="title">Map of the five categories of agent risk</title>
+<desc id="desc">Technical: hallucinations, prompt injection, unauthorized actions. Operational: quality drift, overreliance, vendor disruption. Compliance: data, content, industry rules. Reputational: poor experiences amplified, loss of control over commitments. Strategic: lock-in, misallocated investment, missed window.</desc>
+<rect width="720" height="394" fill="#ffffff"/>
+<rect x="8" y="10" width="704" height="68" rx="6" fill="#f7f8fa" stroke="#dde1e6"/>
+<text x="22" y="38.9" font-size="15" font-weight="600">Technical risk</text>
+<text x="22" y="58.8" font-size="12" fill="#525252">The model makes mistakes</text>
+<rect x="180" y="18" width="170" height="52" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="265" y="39" text-anchor="middle" font-weight="600">Hallucinations</text>
+<text x="265" y="58.3" text-anchor="middle" font-size="12">Invents facts with confidence</text>
+<rect x="356" y="18" width="170" height="52" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="441" y="39" text-anchor="middle" font-weight="600">Prompt injection</text>
+<text x="441" y="58.3" text-anchor="middle" font-size="12">Crafted text steers the agent</text>
+<rect x="532" y="18" width="170" height="52" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="617" y="39" text-anchor="middle" font-weight="600">Unauthorized actions</text>
+<text x="617" y="58.3" text-anchor="middle" font-size="12">Acts beyond its authority</text>
+<rect x="8" y="86" width="704" height="68" rx="6" fill="#f7f8fa" stroke="#dde1e6"/>
+<text x="22" y="114.9" font-size="15" font-weight="600">Operational risk</text>
+<text x="22" y="134.8" font-size="12" fill="#525252">The system deteriorates</text>
+<rect x="180" y="94" width="170" height="52" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="265" y="115" text-anchor="middle" font-weight="600">Quality drift</text>
+<text x="265" y="134.3" text-anchor="middle" font-size="12">Passed yesterday, fails today</text>
+<rect x="356" y="94" width="170" height="52" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="441" y="115" text-anchor="middle" font-weight="600">Overreliance</text>
+<text x="441" y="134.3" text-anchor="middle" font-size="12">Skills fade, no manual fallback</text>
+<rect x="532" y="94" width="170" height="52" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="617" y="115" text-anchor="middle" font-weight="600">Vendor disruption</text>
+<text x="617" y="134.3" text-anchor="middle" font-size="12">Shutdowns, price changes</text>
+<rect x="8" y="162" width="704" height="68" rx="6" fill="#f7f8fa" stroke="#dde1e6"/>
+<text x="22" y="190.9" font-size="15" font-weight="600">Compliance risk</text>
+<text x="22" y="210.8" font-size="12" fill="#525252">Regulation will catch up</text>
+<rect x="180" y="170" width="170" height="52" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="265" y="191" text-anchor="middle" font-weight="600">Data</text>
+<text x="265" y="210.3" text-anchor="middle" font-size="12">Personal data, data transfers</text>
+<rect x="356" y="170" width="170" height="52" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="441" y="191" text-anchor="middle" font-weight="600">Content</text>
+<text x="441" y="210.3" text-anchor="middle" font-size="12">Labeling, false information</text>
+<rect x="532" y="170" width="170" height="52" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="617" y="191" text-anchor="middle" font-weight="600">Industry</text>
+<text x="617" y="210.3" text-anchor="middle" font-size="12">Finance, health care, others</text>
+<rect x="8" y="238" width="704" height="68" rx="6" fill="#f7f8fa" stroke="#dde1e6"/>
+<text x="22" y="266.9" font-size="15" font-weight="600">Reputational risk</text>
+<text x="22" y="286.8" font-size="12" fill="#525252">Social media amplifies it</text>
+<rect x="180" y="246" width="170" height="52" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="265" y="267" text-anchor="middle" font-weight="600">Poor experiences</text>
+<text x="265" y="286.3" text-anchor="middle" font-size="12">Service lapses go public</text>
+<rect x="356" y="246" width="170" height="52" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="441" y="267" text-anchor="middle" font-weight="600">Uncontrolled promises</text>
+<text x="441" y="286.3" text-anchor="middle" font-size="12">The company is held liable</text>
+<rect x="8" y="314" width="704" height="68" rx="6" fill="#f7f8fa" stroke="#dde1e6"/>
+<text x="22" y="342.9" font-size="15" font-weight="600">Strategic risk</text>
+<text x="22" y="362.8" font-size="12" fill="#525252">Doing the wrong thing well</text>
+<rect x="180" y="322" width="170" height="52" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="265" y="343" text-anchor="middle" font-weight="600">Lock-in</text>
+<text x="265" y="362.3" text-anchor="middle" font-size="12">Data and process control lost</text>
+<rect x="356" y="322" width="170" height="52" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="441" y="343" text-anchor="middle" font-weight="600">Misallocation</text>
+<text x="441" y="362.3" text-anchor="middle" font-size="12">Betting big on the wrong use</text>
+<rect x="532" y="322" width="170" height="52" rx="5" fill="#ffffff" stroke="#a8a8a8"/>
+<text x="617" y="343" text-anchor="middle" font-weight="600">Missed window</text>
+<text x="617" y="362.3" text-anchor="middle" font-size="12">Inaction is a risk too</text>
+</svg>

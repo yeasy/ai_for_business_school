@@ -1,19 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="474" viewBox="0 0 920 474" role="img" font-family="Arial, Helvetica, sans-serif">
-  <title>Profit impact of enterprise generative AI pilots</title>
-  <desc>No measurable profit impact 95%, Millions of dollars in value 5%</desc>
-  <rect x="0" y="0" width="920" height="474" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
-  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">Profit impact of enterprise generative AI pilots</text>
-  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <circle cx="220" cy="231" r="124" fill="none" stroke="#dce5ef" stroke-width="54"/>
-  <path d="M220 107 A124 124 0 0 0 181.68 113.07" stroke="#087b74" stroke-width="54" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="220" y="244" font-size="39" font-weight="700" fill="#122f4b" text-anchor="middle">95%</text>
-  <rect x="435" y="165" width="24" height="24" fill="#dce5ef" rx="3" stroke="none" stroke-width="1.5"/>
-  <text x="475" y="185" font-size="23" font-weight="500" fill="#122f4b" text-anchor="start">No measurable profit impact</text>
-  <text x="475" y="223" font-size="28" font-weight="700" fill="#122f4b" text-anchor="start">95%</text>
-  <rect x="435" y="263" width="24" height="24" fill="#087b74" rx="3" stroke="none" stroke-width="1.5"/>
-  <text x="475" y="283" font-size="23" font-weight="500" fill="#122f4b" text-anchor="start">Millions of dollars in value</text>
-  <text x="475" y="321" font-size="28" font-weight="700" fill="#122f4b" text-anchor="start">5%</text>
-  <path d="M30 406L890 406" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="30" y="431" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">Source: MIT NANDA, 2025. Preliminary findings from interviews with 52 organizations,</text>
-  <text x="30" y="456" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">a survey of 153 executives and more than 300 publicly documented projects.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 206" width="720" height="206" role="img" aria-labelledby="title desc" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#12263a">
+<title id="title">Task-specific generative AI tools: share of organizations that evaluated, piloted, and succeeded</title>
+<desc id="desc">Share of all organizations studied: evaluated 60%, reached a pilot 20%, succeeded in production 5%. Among those that ran a pilot, about one in four succeeded.</desc>
+<rect width="720" height="206" fill="#ffffff"/>
+<text x="190" y="24" font-size="13" fill="#525252">Share of all organizations studied</text>
+<text x="176" y="63" text-anchor="end">Evaluated</text>
+<rect x="190" y="44" width="502" height="28" fill="#eef1f5"/>
+<path d="M190 44H487.2Q491.2 44 491.2 48V68Q491.2 72 487.2 72H190Z" fill="#8493a3"/>
+<text x="501.2" y="64" font-size="16" font-weight="600">60%</text>
+<text x="176" y="115" text-anchor="end">Reached a pilot</text>
+<rect x="190" y="96" width="502" height="28" fill="#eef1f5"/>
+<path d="M190 96H286.4Q290.4 96 290.4 100V120Q290.4 124 286.4 124H190Z" fill="#8493a3"/>
+<text x="300.4" y="116" font-size="16" font-weight="600">20%</text>
+<text x="176" y="167" text-anchor="end" font-weight="600">Succeeded in production</text>
+<rect x="190" y="148" width="502" height="28" fill="#eef1f5"/>
+<path d="M190 148H211.1Q215.1 148 215.1 152V172Q215.1 176 211.1 176H190Z" fill="#1f3b5c"/>
+<text x="225.1" y="168" font-size="16" font-weight="600">5%</text>
+<text x="263.1" y="167" font-size="13">About one in four of those that ran a pilot</text>
+<text x="190" y="196" font-size="12" fill="#525252">0</text>
+<text x="692" y="196" text-anchor="end" font-size="12" fill="#525252">100%</text>
 </svg>
