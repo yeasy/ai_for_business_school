@@ -67,7 +67,7 @@
   * [Chapter Summary](08_cases/summary.md)
 * [Chapter 9 Implementing AI: From Pilot to Scale](09_landing/README.md)
   * [9.1 Why Most Pilots Have Yet to Pay Off](09_landing/9.1_why_fail.md)
-  * [9.2 Data Readiness: The Largest Cost and the Deepest Competitive Moat](09_landing/9.2_data_readiness.md)
+  * [9.2 Data Readiness: An Unavoidable Cost and the Deepest Competitive Moat](09_landing/9.2_data_readiness.md)
   * [9.3 Optimize or Redesign? Rethinking Workflows](09_landing/9.3_workflow_rebuild.md)
   * [9.4 Five Steps to a First AI Pilot](09_landing/9.4_five_steps.md)
   * [9.5 Trust and Control: Manage AI Like a New Hire](09_landing/9.5_trust_control.md)

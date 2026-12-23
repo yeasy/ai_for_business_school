@@ -67,7 +67,7 @@
   * [本章小结](08_cases/summary.md)
 * [第九章 落地方法论：从试点到规模化](09_landing/README.md)
   * [9.1 为什么多数试点没有回报](09_landing/9.1_why_fail.md)
-  * [9.2 数据就绪：最大的成本，最深的护城河](09_landing/9.2_data_readiness.md)
+  * [9.2 数据就绪：绕不开的成本，最深的护城河](09_landing/9.2_data_readiness.md)
   * [9.3 优化还是重构：工作流再造](09_landing/9.3_workflow_rebuild.md)
   * [9.4 起步五步法：亲手跑通第一个场景](09_landing/9.4_five_steps.md)
   * [9.5 可信可控：像带新人一样带 AI](09_landing/9.5_trust_control.md)
