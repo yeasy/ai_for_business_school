@@ -5,7 +5,7 @@
 book:
   title: "商学院 AI 必修课：企业如何迎接智能体浪潮"
   author: "杨保华"
-  version: "1.2.1"
+  version: "1.3.0"
   language: "zh-CN"
 
 # No chapters section required. Chapters are loaded from SUMMARY.md
