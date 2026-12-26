@@ -197,6 +197,7 @@
 - 【论文】Brynjolfsson, E., Li, D. & Raymond, L.：《Generative AI at Work》，斯坦福数字经济实验室，2023 年工作论文。<https://digitaleconomy.stanford.edu/publication/generative-ai-at-work/>
 - 【媒体】OfficeChai：博通 CEO 陈福阳谈资深工程师使用 AI 的报道，2026 年。<https://officechai.com/ai/a-senior-engineer-with-ai-can-now-do-in-1-week-what-10-engineers-can-do-in-3-months-broadcom-ceo-hock-tan/>
 - 【论文】Dell'Acqua, F., Ayoubi, C., Lifshitz, H., Sadun, R., Mollick, E., Mollick, L., Han, Y., Goldman, J., Nair, H., Taub, S. & Lakhani, K. R.：《The Cybernetic Teammate: A Field Experiment on Generative AI Reshaping Teamwork and Expertise》，NBER Working Paper 33641，2025 年。<https://www.nber.org/papers/w33641>
+- 【论文】Counts, S. 等：《AI in the Enterprise: How People Use M365 Copilot Chat》，arXiv:2605.23958，2026 年。<https://arxiv.org/abs/2605.23958>
 - 【机构】The Geography of Transport Systems：《First Containership, Ideal-X, 1956》。<https://transportgeography.org/contents/chapter1/the-setting-of-global-transportation-systems/idealx-first-containeriship-1956/>
 - 【官方】OpenAI：Moderna 客户案例。<https://openai.com/index/moderna/>
 - 【机构】哈佛商学院教学案例：《Moderna: Democratizing Artificial Intelligence》。<https://store.hbr.org/product/moderna-democratizing-artificial-intelligence/625070>

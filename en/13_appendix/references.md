@@ -197,6 +197,7 @@ Open-source projects and product homepages (all accessed mid-2026; for a systema
 - [Paper] Brynjolfsson, E., Li, D., & Raymond, L. “Generative AI at Work.” Stanford Digital Economy Lab working paper, 2023. <https://digitaleconomy.stanford.edu/publication/generative-ai-at-work/>
 - [Media] OfficeChai. Coverage of Broadcom CEO Hock Tan on senior engineers using AI, 2026. <https://officechai.com/ai/a-senior-engineer-with-ai-can-now-do-in-1-week-what-10-engineers-can-do-in-3-months-broadcom-ceo-hock-tan/>
 - [Paper] Dell'Acqua, F., Ayoubi, C., Lifshitz, H., Sadun, R., Mollick, E., Mollick, L., Han, Y., Goldman, J., Nair, H., Taub, S., & Lakhani, K. R. “The Cybernetic Teammate: A Field Experiment on Generative AI Reshaping Teamwork and Expertise.” NBER Working Paper 33641, 2025. <https://www.nber.org/papers/w33641>
+- [Paper] Counts, S., et al. “AI in the Enterprise: How People Use M365 Copilot Chat.” arXiv:2605.23958, 2026. <https://arxiv.org/abs/2605.23958>
 - [Institution] The Geography of Transport Systems. “First Containership, Ideal-X, 1956.” <https://transportgeography.org/contents/chapter1/the-setting-of-global-transportation-systems/idealx-first-containeriship-1956/>
 - [Official] OpenAI. Moderna customer case study. <https://openai.com/index/moderna/>
 - [Institution] Harvard Business School teaching case. “Moderna: Democratizing Artificial Intelligence.” <https://store.hbr.org/product/moderna-democratizing-artificial-intelligence/625070>
