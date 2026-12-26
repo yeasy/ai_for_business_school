@@ -176,6 +176,7 @@
 
 ### 第九章 落地方法论：从试点到规模化
 
+- 【机构】英国财政部《The Green Book》，2026 年，第 6.32 段。<https://assets.publishing.service.gov.uk/media/6ae0ba897b7111c482d80a3b/The_Green_Book_2026.pdf#page=43>
 - 【论文】Brynjolfsson, E., Rock, D. & Syverson, C.：《The Productivity J-Curve: How Intangibles Complement General Purpose Technologies》，American Economic Journal: Macroeconomics，2021 年。<https://www.aeaweb.org/articles?id=10.1257/mac.20180386>
 - 【机构】Gartner：《The 2025 Hype Cycle for Artificial Intelligence Goes Beyond GenAI》（存档版），2025 年；2026 年智能体技术成熟度曲线见[官网页面](https://www.gartner.com/en/articles/hype-cycle-for-agentic-ai)。<https://web.archive.org/web/20251231151227/https://www.gartner.com/en/articles/hype-cycle-for-artificial-intelligence>
 - 【媒体】Fortune：《MIT report: 95% of generative AI pilots at companies are failing》，2025 年。<https://fortune.com/2025/08/18/mit-report-95-percent-generative-ai-pilots-at-companies-failing-cfo/>

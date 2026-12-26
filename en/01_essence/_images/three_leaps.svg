@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="366" viewBox="0 0 720 366" role="img" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14">
   <title>The three leaps in AI capabilities</title>
-  <desc>Three steps: seeing, writing, and getting work done. The first two change how capable machines are while people still run the work. The third changes cost and organizational structures, and people shift to defining work, reviewing results, and taking responsibility.</desc>
+  <desc>Three steps: seeing, writing, and getting work done. The first two can change costs and roles at a single step. Agents can take on entire tasks while people define work, review results, and remain accountable.</desc>
   <defs>
     <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7d8b99"/></marker>
     <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f3b5c"/></marker>
@@ -33,9 +33,9 @@
   <path d="M20 280H700" stroke="#e3e8ee" stroke-width="1"/>
   <text x="20" y="327" font-size="13" font-weight="600" fill="#425466" text-anchor="start">Changes</text>
   <rect x="100" y="292" width="397" height="60" rx="6" fill="#ffffff" stroke="#a9b4c0" stroke-width="1"/>
-  <text x="298.5" y="317" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">How capable machines are</text>
+  <text x="298.5" y="317" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">Costs and roles at one step</text>
   <text x="298.5" y="337" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">People still run the work</text>
   <rect x="506" y="292" width="194" height="60" rx="6" fill="#e8eef5" stroke="#1f3b5c" stroke-width="2"/>
-  <text x="603" y="317" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">Costs and organization</text>
+  <text x="603" y="317" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">Roles across a workflow</text>
   <text x="603" y="337" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">People define and review work</text>
 </svg>

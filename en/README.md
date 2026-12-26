@@ -12,7 +12,7 @@ A guide to selecting AI projects, measuring returns, and scaling up successful p
 
 > An assistant answers questions. An employee delivers results. The competitive threat comes from companies that use AI well.
 
-AI systems can now do more than recognize images and write text. Agents built on large language models can plan a task, use tools, and deliver the result. Managers can delegate work to them. Yet most corporate AI pilots have yet to show a measurable effect on profits, and analysts have repeatedly warned that many agent projects will be canceled.
+AI systems can now do more than recognize images and write text. Agents built on large language models can plan a task, use tools, and deliver the result. Managers can delegate work to them. Yet many companies still struggle to measure how pilots affect profits, and analysts have repeatedly warned that many agent projects will be canceled.
 
 This book examines what agents can do, why they have become viable, and where companies have succeeded or gone wrong. It covers the technical principles managers need to judge whether a project makes business sense.
 

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="346" viewBox="0 0 720 346" role="img" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
   <title>预算三档之间的升级闸门</title>
-  <desc>试点要通过第一道闸门（收益可衡量，数据缺口已查明且能在第二档预算内补齐）才能进入扩展，扩展要通过第二道闸门（单位经济模型成立，能力可跨场景复用）才能进入规模化；任何一道不通过，就止损退出，沉淀数据与认知。</desc>
+  <desc>试点达到目标、没有叫停条件且扩展预算能补齐数据缺口，才可扩展。规模化还需单位经济模型成立、能力可跨场景复用并核对第 10.5 节的三个信号。未过关暂不加码，按第 9.6 节复核。</desc>
   <rect width="720" height="346" fill="#FFFFFF"/>
   <g>
   <rect x="10" y="10" width="212" height="98" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
@@ -26,7 +26,7 @@
   <path d="M116 108L116 138.5" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
   <g>
   <polygon points="26,146 206,146 222,189 206,232 26,232 10,189" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
-  <text x="116" y="175.2" font-size="13" fill="#12263a" text-anchor="middle">收益可衡量？</text>
+  <text x="116" y="175.2" font-size="13" fill="#12263a" text-anchor="middle">已达标且无叫停条件？</text>
   <text x="116" y="193.5" font-size="13" fill="#12263a" text-anchor="middle">数据缺口已查明，且能</text>
   <text x="116" y="212" font-size="13" fill="#12263a" text-anchor="middle">在第二档预算内补齐？</text>
   </g>
@@ -51,7 +51,7 @@
   <text x="370" y="263.5" font-size="12.5" fill="#12263a">不通过</text>
   <g>
   <rect x="10" y="288" width="456" height="48" rx="4" fill="#f7ecd4" stroke="#a03a3a" stroke-width="1.2"/>
-  <text x="238" y="308.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">止损退出</text>
-  <text x="238" y="326.3" font-size="12.5" fill="#525252" text-anchor="middle">沉淀数据与认知</text>
+  <text x="238" y="308.2" font-size="14" fill="#12263a" font-weight="600" text-anchor="middle">暂不加码</text>
+  <text x="238" y="326.3" font-size="12.5" fill="#525252" text-anchor="middle">按第 9.6 节评审延期或退出</text>
   </g>
 </svg>

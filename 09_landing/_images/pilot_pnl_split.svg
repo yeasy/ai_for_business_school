@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 206" width="720" height="206" role="img" aria-labelledby="title desc" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#12263a">
-<title id="title">面向具体任务的生成式 AI 工具：评估、试点与成功落地的机构占比</title>
-<desc id="desc">占全部受访机构的比例：评估过 60%，进入试点 20%，成功落地 5%。只看进入试点的机构，成功的约四分之一。</desc>
+<title id="title">专用生成式 AI 工具的评估、试点与落地比例</title>
+<desc id="desc">访谈估计值分别为评估过 60%、进入试点 20%、成功落地 5%。各类别样本量不同。</desc>
 <rect width="720" height="206" fill="#ffffff"/>
-<text x="118" y="24" font-size="13" fill="#525252">占全部受访机构的比例</text>
+<text x="118" y="24" font-size="13" fill="#525252">访谈估计值</text>
 <text x="104" y="63" text-anchor="end">评估过</text>
 <rect x="118" y="44" width="574" height="28" fill="#eef1f5"/>
 <path d="M118 44H458.4Q462.4 44 462.4 48V68Q462.4 72 458.4 72H118Z" fill="#8493a3"/>
@@ -15,7 +15,7 @@
 <rect x="118" y="148" width="574" height="28" fill="#eef1f5"/>
 <path d="M118 148H142.7Q146.7 148 146.7 152V172Q146.7 176 142.7 176H118Z" fill="#1f3b5c"/>
 <text x="156.7" y="168" font-size="16" font-weight="600">5%</text>
-<text x="194.7" y="167" font-size="13">约为进入试点机构的四分之一</text>
+<text x="194.7" y="167" font-size="13">落地也包括持续提高生产率</text>
 <text x="118" y="196" font-size="12" fill="#525252">0</text>
 <text x="692" y="196" text-anchor="end" font-size="12" fill="#525252">100%</text>
 </svg>

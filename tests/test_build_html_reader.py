@@ -29,6 +29,13 @@ output.write_text(
 
 
 class BuildHtmlReaderTests(unittest.TestCase):
+    def test_case_answer_link_preserves_the_exercise(self):
+        from tools.build_html_reader import process_file
+
+        path = "13_appendix/quantitative_case_answers.md"
+        link = process_file(f"[答案]({path}#tco-01)", "", [], {path: "p3"})
+        self.assertEqual(link, '[答案](#tco-01){data-page="p3"}')
+
     def test_finished_sidebar_preserves_all_four_summary_parts(self):
         with tempfile.TemporaryDirectory() as tmp:
             temp = Path(tmp)

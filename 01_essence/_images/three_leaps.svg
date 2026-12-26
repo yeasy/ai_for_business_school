@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="366" viewBox="0 0 720 366" role="img" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14">
   <title>AI 能力三级跳</title>
-  <desc>三级台阶：会看、会写、会干活。前两级改变机器有多聪明，人仍是执行中枢；第三级改变成本结构与组织结构，人转向定义任务、验收结果、承担责任。</desc>
+  <desc>三级台阶：会看、会写、会干活。前两级可改变单个环节的成本与分工，第三级可接手跨环节任务，人转向定义任务、验收结果、承担责任。</desc>
   <defs>
     <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7d8b99"/></marker>
     <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f3b5c"/></marker>
@@ -33,9 +33,9 @@
   <path d="M20 280H700" stroke="#e3e8ee" stroke-width="1"/>
   <text x="20" y="327" font-size="13" font-weight="600" fill="#425466" text-anchor="start">改变什么</text>
   <rect x="100" y="292" width="397" height="60" rx="6" fill="#ffffff" stroke="#a9b4c0" stroke-width="1"/>
-  <text x="298.5" y="317" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">机器有多聪明</text>
+  <text x="298.5" y="317" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">单个环节的成本与分工</text>
   <text x="298.5" y="337" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">人仍是执行中枢</text>
   <rect x="506" y="292" width="194" height="60" rx="6" fill="#e8eef5" stroke="#1f3b5c" stroke-width="2"/>
-  <text x="603" y="317" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">成本结构与组织结构</text>
+  <text x="603" y="317" font-size="14" font-weight="600" fill="#12263a" text-anchor="middle">跨环节的成本与分工</text>
   <text x="603" y="337" font-size="13" font-weight="400" fill="#425466" text-anchor="middle">人转向定义任务、验收、担责</text>
 </svg>

@@ -59,7 +59,9 @@ Four cost categories, in no fixed order of size:
 
 Three types of benefits, in increasing order of potential value: **Cost savings** materialize fastest and make a good first objective and a useful benchmark for cutting losses. **Faster turnaround** often delivers more value than labor savings. To see that value, translate shorter cycles into business outcomes such as close rates or loss exposure. **Revenue growth and stronger competitive barriers** offer the greatest upside and take the longest to achieve. Once realized, they are the hardest for competitors to match.
 
-Two principles for running the numbers: Use a full life-cycle view (calculate cumulative results over roughly three years and avoid extrapolating from the first month). Distinguish expenses from assets (data governance investments can serve multiple use cases, so the cost allocated to each falls as the number of use cases grows). Three common errors are comparing cost savings with initial implementation costs alone (which systematically overstates ROI), omitting operating costs, and assigning zero cost to risk. After launch, review the **cost per accepted outcome** every month: the sum of all four cost categories divided by the number of business outcomes that passed acceptance review in the same period.
+Use a common time horizon. For positive costs, ROI = (benefits − costs) / costs. Omitting costs alone overstates ROI. Omitting benefits alone understates it. When both are missing, the bias can go either way. A typical three-year review includes operations and risk and allocates shared assets across the uses that benefit.
+
+Divide the four cost categories for a period by the number of accepted outcomes to get the **cost per accepted outcome**. With no accepted outcomes, leave the unit cost undefined. Record spending, the cause, and the duration of the gap, and start a review immediately.
 
 Quick reference for the three budget tiers (rough benchmarks as of mid-2026 for enterprise projects in China built on existing foundation models. Do not use these figures as the basis for a quote):
 
@@ -69,7 +71,7 @@ Quick reference for the three budget tiers (rough benchmarks as of mid-2026 for 
 | Expansion | Hundreds of thousands to millions of yuan | Often more than 9 months at large enterprises; about 90 days at the best-performing midsize companies (interview sample) | Data governance, process redesign, security, evaluation |
 | Deployment at scale | Millions to tens of millions of yuan per year | Ongoing operations | Platform, dedicated teams, ongoing evaluation and compliance |
 
-Each transition requires a review. From pilot to expansion, ask, “Can we measure the benefits? Are the data gaps known and fixable within the Tier 2 budget?” From expansion to deployment at scale, ask, “Do the unit economics work? Can we reuse these capabilities across use cases?” This step also requires the three signals in [10.5](../10_strategy/10.5_pacing_reporting.md). If the project fails a review, follow the [exit procedure](../09_landing/9.6_exit_discipline.md).
+Moving from pilot to expansion requires targets met, no stop condition, measurable benefits, and known data gaps that fit the Tier 2 budget. Scaling requires sound unit economics, reusable capabilities, and all three signals in [10.5](../10_strategy/10.5_pacing_reporting.md). If a gate fails, withhold additional funding and review whether to extend or exit under [9.6](../09_landing/9.6_exit_discipline.md).
 
 Three budget questions: Can you derive model API fees from task volume, tokens per task, and unit price, and how does the total change if usage doubles? Are data engineering and staffing listed separately, with a named owner for each? Do the costs of moving from pilot to production (security hardening, compliance reviews, and evaluation systems) and of ongoing operations each have an amount? If model and software licenses dominate the budget, check for omissions first.
 
@@ -142,17 +144,17 @@ Source: [9.6 The Discipline of Cutting Losses](../09_landing/9.6_exit_discipline
 
 Set the following terms at project approval, when everyone is most likely to be objective:
 
-- [ ] Time limit: Fix the duration of the experiment (e.g., 2–6 weeks) and the review intervals in advance. Require a review at the end. A pilot that misses its target but is still improving steadily may be extended once. If it misses again, stop. If the target is unmet and results are no longer improving, stop even if the KPI is above its floor.
+- [ ] Set a time limit (e.g., 2–6 weeks) and review intervals. At the deadline, allow one extension if the pilot falls short but keeps improving and no stop condition applies. Stop if progress stalls below target or the pilot misses again.
 - [ ] KPI floor: Using the measurable targets set in [9.4](../09_landing/9.4_five_steps.md), specify the performance threshold below which a review for possible termination is required.
 - [ ] Cost limit: Set a ceiling on the cost per accepted outcome, generally no higher than the cost of having people do the same work. For projects aimed at speed or revenue, base it on the expected incremental gross profit.
 - [ ] Contract terms with any outside vendor: Establish data ownership, require delivery of project assets (prompts, evaluation sets, and process documentation), and include a penalty-free exit clause.
 - [ ] Explicitly assign the authority to stop the project to the business owner. Neither the vendor nor the project team with the most invested in the effort should hold that authority.
 
-Three stop signals (initiate the exit procedure if any one appears. After a serious incident or a breach of a compliance red line, reduce authority or suspend the system without waiting for a review):
+Check these three signals at each review. After a serious incident or a compliance breach, reduce authority or suspend the system immediately.
 
 | Signal | How to assess it |
 |---|---|
-| Costs remain out of control | The cost per accepted outcome exceeds its limit and does not fall for two consecutive review periods. Isolated overruns do not count. |
+| Persistent cost overrun | Review immediately if no outcomes pass or if unit costs exceed the ceiling without falling for two periods. Compare adjacent periods only when both have accepted outcomes. Compare future net benefits of continuing, switching, and exiting. Include migration costs and recoverable value. Exclude unrecoverable past expenses. Stop on cost grounds only if a better option meets quality and compliance requirements. |
 | Quality falls short with no sign of a turnaround | KPIs fall below the floor, or pass rates on evaluation sets or spot checks ([6.5](../06_ecosystem/6.5_evaluation.md)) fall below the acceptance threshold, with no improvement for two consecutive review periods. |
 | The assumptions behind the use case change | The business changes direction, new regulations change compliance costs, or an upgrade to a general-purpose product covers what the custom solution was built to do. |
 
@@ -167,7 +169,7 @@ Sources: The reporting guidelines come from [10.5 Pacing Investment and Explaini
 | Problem | The business problem the investment addresses, the portfolio’s current stage (pilot, expansion, or deployment at scale), the corresponding budget range ([7.4](../07_value/7.4_budget.md)), and the modest, measurable target and baseline for this stage | Focus on the pace of investment rather than the vision. Specific targets make progress auditable. |
 | Pilots | A portfolio view showing how many pilots are underway and where each falls in the 2×2 matrix ([10.4](../10_strategy/10.4_decision_matrix.md)) | Make multiple small, reversible bets. Be cautious with large, irreversible commitments. |
 | Data | Present the numbers using [four cost categories and three types of benefits](../07_value/7.3_cost_benefit.md). Agree on definitions and calculation methods with the CFO beforehand. | Distinguish figures already reflected in the income statement from operating metrics. Do not assign a dollar value to hours saved until they translate into changes in headcount, capacity, or revenue. |
-| Next steps | Invest more or stop. Moving from pilot to expansion requires only the first review. Deployment at scale also requires all three signals: numbers that work, with a cost per accepted outcome below the human baseline or incremental gross profit that covers all costs (verified by the CFO), a working use case (verified by the business owner), and data readiness (verified by the data owner). Follow the predefined signals for stopping ([9.6](../09_landing/9.6_exit_discipline.md)). | Describe decisions to stop in portfolio terms: “Of seven pilots, we stopped three based on predefined signals, retained the data and evaluation sets, and concentrated resources on the two that proved viable. The other two are still in their trial period.” |
+| Next steps | Move from pilot to expansion only with targets met, no stop condition, and the first budget gate passed. Deployment at scale also requires all three signals: numbers that work, with a cost per accepted outcome below the human baseline or incremental gross profit that covers all costs (verified by the CFO), a working use case (verified by the business owner), and data readiness (verified by the data owner). Follow the predefined signals for stopping ([9.6](../09_landing/9.6_exit_discipline.md)). | Describe decisions to stop in portfolio terms: “Of seven pilots, we stopped three based on predefined signals, retained the data and evaluation sets, and concentrated resources on the two that proved viable. The other two are still in their trial period.” |
 
 An AI portfolio in which no project has ever been stopped should concern the board. It usually means no one is rigorously verifying the results.
 

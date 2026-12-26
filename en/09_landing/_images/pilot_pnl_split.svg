@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 206" width="720" height="206" role="img" aria-labelledby="title desc" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#12263a">
-<title id="title">Task-specific generative AI tools: share of organizations that evaluated, piloted, and succeeded</title>
-<desc id="desc">Share of all organizations studied: evaluated 60%, reached a pilot 20%, succeeded in production 5%. Among those that ran a pilot, about one in four succeeded.</desc>
+<title id="title">Evaluation, pilots, and implementation of task-specific AI tools</title>
+<desc id="desc">Interview estimates were 60% for evaluation, 20% for pilots, and 5% for implementation. Sample sizes vary by category.</desc>
 <rect width="720" height="206" fill="#ffffff"/>
-<text x="190" y="24" font-size="13" fill="#525252">Share of all organizations studied</text>
+<text x="190" y="24" font-size="13" fill="#525252">Estimates from interviews</text>
 <text x="176" y="63" text-anchor="end">Evaluated</text>
 <rect x="190" y="44" width="502" height="28" fill="#eef1f5"/>
 <path d="M190 44H487.2Q491.2 44 491.2 48V68Q491.2 72 487.2 72H190Z" fill="#8493a3"/>
@@ -15,7 +15,7 @@
 <rect x="190" y="148" width="502" height="28" fill="#eef1f5"/>
 <path d="M190 148H211.1Q215.1 148 215.1 152V172Q215.1 176 211.1 176H190Z" fill="#1f3b5c"/>
 <text x="225.1" y="168" font-size="16" font-weight="600">5%</text>
-<text x="263.1" y="167" font-size="13">About one in four of those that ran a pilot</text>
+<text x="263.1" y="167" font-size="13">Sustained productivity gains count too</text>
 <text x="190" y="196" font-size="12" fill="#525252">0</text>
 <text x="692" y="196" text-anchor="end" font-size="12" fill="#525252">100%</text>
 </svg>

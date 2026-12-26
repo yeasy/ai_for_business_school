@@ -8,9 +8,9 @@ From [common misconceptions](01_essence/1.4_misconceptions.md) in Chapter 1 thro
 
 If you take just three ideas away from this book, I would choose these.
 
-First, **an assistant can answer questions. An employee must deliver results.** This is the first test of any AI project. A digital employee changes staffing, workflows, and the cost structure only when it takes on an entire task and someone reviews and signs off on the outcome.
+First, **an assistant can answer questions. An employee must deliver results.** This is the first test of any AI project. Automating a single step can already reduce staffing needs. When a digital employee takes on a whole assignment, decide who delegates the work, signs off on the result, and remains accountable.
 
-Second, **what people overestimate is how easy it is to succeed with AI, not AI itself.** One study found that about 95% of enterprise pilots had no measurable impact on profits. This book’s view is that most of the reasons lie in the organization rather than in model capabilities. The data is not ready, workflows are disconnected, and objectives are undefined. In the same study, about 5% of organizations earned returns, and the difference lay mainly in their methods. The [productivity J-curve](09_landing/9.1_why_fail.md) offers one explanation. Returns appear only after companies make complementary investments in areas such as process redesign and data governance.
+Second, **what people overestimate is how easy it is to succeed with AI, not AI itself.** Productivity gains from a pilot can take time to reach the income statement. This book’s view is that most of the reasons lie in the organization rather than in model capabilities. The data is not ready, workflows are disconnected, and objectives are undefined. The [productivity J-curve](09_landing/9.1_why_fail.md) offers one explanation. Returns appear only after companies make complementary investments in areas such as process redesign and data governance.
 
 Third, **AI won’t put your company out of business, but a competitor that uses it well will.** The risks are asymmetric. Start early, and the cost is a few small experiments that you can reverse and verify. Start late, and you have to catch up with the data, methods, and talent a competitor has already accumulated, all of which take time and real business activity to build.
 

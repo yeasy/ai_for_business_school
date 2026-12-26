@@ -176,6 +176,7 @@ Open-source projects and product homepages (all accessed mid-2026; for a systema
 
 ### Chapter 9 Implementing AI: From Pilot to Scale
 
+- [Institution] HM Treasury. *The Green Book*, 2026, para. 6.32. <https://assets.publishing.service.gov.uk/media/6ae0ba897b7111c482d80a3b/The_Green_Book_2026.pdf#page=43>
 - [Paper] Brynjolfsson, E., Rock, D., & Syverson, C. “The Productivity J-Curve: How Intangibles Complement General Purpose Technologies.” American Economic Journal: Macroeconomics, 2021. <https://www.aeaweb.org/articles?id=10.1257/mac.20180386>
 - [Institution] Gartner. “The 2025 Hype Cycle for Artificial Intelligence Goes Beyond GenAI” (archived), 2025. For the 2026 Hype Cycle for agentic AI, see [Gartner’s website](https://www.gartner.com/en/articles/hype-cycle-for-agentic-ai). <https://web.archive.org/web/20251231151227/https://www.gartner.com/en/articles/hype-cycle-for-artificial-intelligence>
 - [Media] Fortune. “MIT report: 95% of generative AI pilots at companies are failing,” 2025. <https://fortune.com/2025/08/18/mit-report-95-percent-generative-ai-pilots-at-companies-failing-cfo/>
